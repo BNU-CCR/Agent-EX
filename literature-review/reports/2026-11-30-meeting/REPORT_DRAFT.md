@@ -4,7 +4,7 @@
 
 汇报日期：2026年11月30日  
 材料更新至：2026年11月29日  
-版本：工作稿 v0.7.2（第三节精简为20篇代表研究，完整文献索引分设子页；5.1折叠展示稿）
+版本：工作稿 v0.7.3（5.1四篇完整英文摘要及中文全文翻译；第三节精简与完整文献索引）
 
 > 第1节沿用用户定稿；第2节保留既有文字并加入概念图；第3节为四类研究进展与20篇代表研究，完整136篇文献清单另见四类子页，第5节为24篇LLM多智能体逐篇讨论，5.1已结合精读更新为展示稿。第7节沿用实际发布N500结果。[写作与续接指引](CONTINUATION_GUIDE.md)
 
@@ -279,13 +279,21 @@ LLM进入社会模拟，首先改变了主体行为的表示方式：主体可�
 | 文章信息 | 内容 |
 |---|---|
 | **作者** | Joon Sung Park; Lindsay Popowski; Carrie J. Cai; Meredith Ringel Morris; Percy Liang; Michael S. Bernstein |
-| **发表期刊／会议** | Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology（UIST 2022，国际学术会议） |
+| **发表年份** | 2022 |
+| **发表期刊／会议** | Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology |
+| **卷期／页码** | Pages 1-18 |
+| **发表日期** | published-online: 2022-10-28; published-print: 2022-10-29 |
 | **DOI** | [10.1145/3526113.3545616](https://doi.org/10.1145/3526113.3545616) |
-| **原文摘要** | [查看原文摘要](https://hci.stanford.edu/publications/paper.php?id=467) |
+| **摘要版本** | 正式出版版本（Stanford 托管的 UIST 正式 PDF） |
+| **摘要来源** | [https://hci.stanford.edu/publications/2022/Park_SocialSimulacra_UIST22.pdf](https://hci.stanford.edu/publications/2022/Park_SocialSimulacra_UIST22.pdf) |
 
-**摘要（中文概述）**
+**Abstract（英文原文）**
 
-社会计算系统在设计阶段通常只能借助少量用户测试，而许多社会行为问题只有在用户规模扩大后才会出现。研究提出 Social Simulacra 原型技术，将社区目标、规则和成员画像转化为模拟帖子、回复及潜在反社会行为，支持设计变化与干预情景的比较。作者发现，生成内容可以在一定程度上呈现真实社区行为的特征，并帮助设计者改进社区方案。
+Social computing prototypes probe the social behaviors that may arise in an envisioned system design. This prototyping practice is currently limited to recruiting small groups of people. Unfortunately, many challenges do not arise until a system is populated at a larger scale. Can a designer understand how a social system might behave when populated, and make adjustments to the design before the system falls prey to such challenges? We introduce social simulacra, a prototyping technique that generates a breadth of realistic social interactions that may emerge when a social computing system is populated. Social simulacra take as input the designer’s description of a community’s design—goal, rules, and member personas—and produce as output an instance of that design with simulated behavior, including posts, replies, and anti-social behaviors. We demonstrate that social simulacra shift the behaviors that they generate appropriately in response to design changes, and that they enable exploration of “what if?” scenarios where community members or moderators intervene. To power social simulacra, we contribute techniques for prompting a large language model to generate thousands of distinct community members and their social interactions with each other; these techniques are enabled by the observation that large language models’ training data already includes a wide variety of positive and negative behavior on social media platforms. In evaluations, we show that participants are often unable to distinguish social simulacra from actual community behavior and that social computing designers successfully refine their social computing designs when using social simulacra.
+
+**摘要（中文全文翻译）**
+
+社会计算系统的原型旨在探索预期系统设计中可能出现的社会行为。目前，这种原型设计实践仅限于招募小规模人群。然而，许多挑战只有在系统拥有较大规模的用户群体之后才会出现。设计者能否了解一个社会系统在有用户参与时可能如何运行，并在系统陷入这些困境之前调整设计？我们提出社会拟像（social simulacra），这是一种原型设计技术，能够生成社会计算系统有用户参与后可能涌现的多种逼真的社会互动。社会拟像以设计者对社区设计的描述——目标、规则和成员画像——为输入，输出包含模拟行为的该设计的具体实例，其中包括帖子、回复和反社会行为。我们证明，社会拟像能够根据设计变化恰当地调整其生成的行为，并支持探索社区成员或版主采取干预措施的“如果……会怎样？”（what if?）情景。为了实现社会拟像，我们提出了通过提示大语言模型生成数千名不同的社区成员及其相互间社会互动的技术；这些技术之所以可行，是因为我们观察到，大语言模型的训练数据已经包含社交媒体平台上多种多样的积极与消极行为。在评估中，我们发现参与者往往无法区分社会拟像与真实社区行为，社会计算系统的设计者也能够借助社会拟像成功改进其系统设计。
 
 **研究问题：** 社交平台上线之前，设计者能否借助生成式模型观察社区可能出现的讨论、规范冲突与不良互动？
 
@@ -316,13 +324,21 @@ LLM进入社会模拟，首先改变了主体行为的表示方式：主体可�
 | 文章信息 | 内容 |
 |---|---|
 | **作者** | Gregor Betz |
-| **发表期刊／会议** | Journal of Artificial Societies and Social Simulation（JASSS），25(1), Article 2；2022-01-31 |
+| **发表年份** | 2022 |
+| **发表期刊／会议** | Journal of Artificial Societies and Social Simulation |
+| **卷期／页码** | Volume 25; Issue 1; Article 2 |
+| **发表日期** | Published: 2022-01-31 |
 | **DOI** | [10.18564/jasss.4725](https://doi.org/10.18564/jasss.4725) |
-| **原文摘要** | [查看原文摘要](https://www.jasss.org/25/1/2.html) |
+| **摘要版本** | 正式出版版本（JASSS 正文页面） |
+| **摘要来源** | [https://www.jasss.org/25/1/2.html](https://www.jasss.org/25/1/2.html) |
 
-**摘要（中文概述）**
+**Abstract（英文原文）**
 
-研究构建直接处理自然语言论据的基于主体的论证模型，使人工论辩主体具有简化的信念系统，并能够生成新的讨论内容。实验以此检验既有符号式论证模型的稳健性。被动交换论据时，确认偏误与同质性更新可以形成极化；允许主体主动生成新论据后，语言生成特征成为讨论演化的重要决定因素。作者据此强调新论据的产生对于理解集体论辩过程的重要性。
+This paper develops a natural-language agent-based model of argumentation (ABMA). Its artificial deliberative agents (ADAs) are constructed with the help of so-called neural language models recently developed in AI and computational linguistics. ADAs are equipped with a minimalist belief system and may generate and submit novel contributions to a conversation. The natural-language ABMA allows us to simulate collective deliberation in English, i.e. with arguments, reasons, and claims themselves — rather than with their mathematical representations (as in symbolic models). This paper uses the natural-language ABMA to test the robustness of symbolic reason-balancing models of argumentation (Mäs & Flache 2013; Singer et al. 2019): First of all, as long as ADAs remain passive, confirmation bias and homophily updating trigger polarization, which is consistent with results from symbolic models. However, once ADAs start to actively generate new contributions, the evolution of a conversation is dominated by properties of the agents as authors. This suggests that the creation of new arguments, reasons, and claims critically affects a conversation and is of pivotal importance for understanding the dynamics of collective deliberation. The paper closes by pointing out further fruitful applications of the model and challenges for future research.
+
+**摘要（中文全文翻译）**
+
+本文构建了一种基于主体的自然语言论辩模型（ABMA）。其中的人工审议主体（ADAs）借助人工智能和计算语言学领域近年来发展的神经语言模型构建。人工审议主体具有一个极简的信念系统，能够生成新的论辩内容并将其加入对话。自然语言ABMA使我们能够直接使用英语模拟集体审议过程，即直接使用论据、理由和主张，而无须像符号模型那样使用它们的数学表征。本文利用自然语言ABMA检验符号化论辩理由权衡模型（Mäs & Flache 2013；Singer et al. 2019）的稳健性。首先，只要人工审议主体保持被动，确认偏误与同质性更新就会引发极化，这与符号模型的结果一致。然而，一旦人工审议主体开始主动生成新的论辩内容，对话的演化便主要由主体作为内容创作者的特性所决定。这表明，新论据、新理由和新主张的生成对对话产生关键影响，对于理解集体审议的动力学过程至关重要。文章最后指出了该模型其他具有潜力的应用方向，以及未来研究面临的挑战。
 
 **研究问题：** 传统意见动力学通常交换数值意见；如果主体能够生成新论据，原有社会影响机制还会产生相同的群体结果吗？
 
@@ -357,14 +373,22 @@ LLM进入社会模拟，首先改变了主体行为的表示方式：主体可�
 
 | 文章信息 | 内容 |
 |---|---|
-| **作者** | Joon Sung Park; Joseph C. O'Brien; Carrie J. Cai; Meredith Ringel Morris; Percy Liang; Michael S. Bernstein |
-| **发表期刊／会议** | Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology（UIST 2023，国际学术会议） |
+| **作者** | Joon Sung Park; Joseph O'Brien; Carrie Jun Cai; Meredith Ringel Morris; Percy Liang; Michael S. Bernstein |
+| **发表年份** | 2023 |
+| **发表期刊／会议** | Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology |
+| **卷期／页码** | Pages 1-22 |
+| **发表日期** | published-online: 2023-10-29; published-print: 2023-10-29 |
 | **DOI** | [10.1145/3586183.3606763](https://doi.org/10.1145/3586183.3606763) |
-| **原文摘要** | [查看原文摘要](https://arxiv.org/abs/2304.03442v2) |
+| **摘要版本** | 作者公开版本 arXiv:2304.03442v2（2023-08-06）；正式 UIST 摘要未取得 |
+| **摘要来源** | [https://arxiv.org/abs/2304.03442v2](https://arxiv.org/abs/2304.03442v2) |
 
-**摘要（中文概述）**
+**Abstract（英文原文）**
 
-研究提出能够表现可信人类行为的生成式智能体，将自然语言形式的经历记录、记忆检索、高层反思和行为规划结合起来。作者在包含25个智能体的交互式虚拟小镇中实现该架构，展示个体日常活动及信息扩散、聚会协调等社会行为，并通过消融比较观察、规划和反思对行为可信度的贡献。该研究为交互应用中的持续性行为模拟提供了主体架构与交互模式。
+Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. In this paper, we introduce generative agents--computational software agents that simulate believable human behavior. Generative agents wake up, cook breakfast, and head to work; artists paint, while authors write; they form opinions, notice each other, and initiate conversations; they remember and reflect on days past as they plan the next day. To enable generative agents, we describe an architecture that extends a large language model to store a complete record of the agent's experiences using natural language, synthesize those memories over time into higher-level reflections, and retrieve them dynamically to plan behavior. We instantiate generative agents to populate an interactive sandbox environment inspired by The Sims, where end users can interact with a small town of twenty five agents using natural language. In an evaluation, these generative agents produce believable individual and emergent social behaviors: for example, starting with only a single user-specified notion that one agent wants to throw a Valentine's Day party, the agents autonomously spread invitations to the party over the next two days, make new acquaintances, ask each other out on dates to the party, and coordinate to show up for the party together at the right time. We demonstrate through ablation that the components of our agent architecture--observation, planning, and reflection--each contribute critically to the believability of agent behavior. By fusing large language models with computational, interactive agents, this work introduces architectural and interaction patterns for enabling believable simulations of human behavior.
+
+**摘要（中文全文翻译）**
+
+可信的人类行为模拟体能够为多种交互式应用提供支持，从沉浸式环境、人际沟通演练空间到原型设计工具。本文提出生成式智能体（generative agents），即能够模拟可信人类行为的计算软件智能体。生成式智能体会起床、做早餐并前往工作场所；艺术家绘画，作家写作；它们形成意见、留意彼此并主动发起对话；它们在规划次日活动的同时，记忆并反思过去的经历。为了实现生成式智能体，我们描述了一种扩展大语言模型的架构，使其能够以自然语言存储智能体经历的完整记录，随着时间推移将这些记忆综合为更高层次的反思，并动态检索这些记忆以规划行为。我们在一个受到《模拟人生》（The Sims）启发的交互式沙盒环境中部署生成式智能体，最终用户可以通过自然语言与一个由25名智能体组成的小镇互动。在评估中，这些生成式智能体表现出可信的个体行为及涌现的社会行为。例如，研究者仅由用户指定一名智能体想要举办情人节聚会的初始意图，智能体便在随后两天自主传播聚会邀请、结识新朋友、相互发出约会邀请以结伴参加聚会，并协调彼此在适当的时间共同到场。我们通过消融实验表明，智能体架构的各个组成部分——观察、规划和反思——都对智能体行为的可信度作出了关键贡献。通过将大语言模型与计算式、可交互的智能体相融合，本研究提出了实现可信人类行为模拟的架构与交互模式。
 
 **研究问题：** 如何使语言主体在持续的社会活动中记住既有经历、理解情境，并形成相互协调的行动？
 
@@ -395,13 +419,21 @@ LLM进入社会模拟，首先改变了主体行为的表示方式：主体可�
 | 文章信息 | 内容 |
 |---|---|
 | **作者** | Navid Ghaffarzadegan; Aritra Majumdar; Ross Williams; Niyousha Hosseinichimeh |
-| **发表期刊／会议** | System Dynamics Review，40(1), e1761；2024-01-10 首次在线发表 |
+| **发表年份** | 2024 |
+| **发表期刊／会议** | System Dynamics Review |
+| **卷期／页码** | Volume 40; Issue 1; Article e1761 |
+| **发表日期** | published-online: 2024-01-10; published-print: 2024-01 |
 | **DOI** | [10.1002/sdr.1761](https://doi.org/10.1002/sdr.1761) |
-| **原文摘要** | [查看原文摘要](https://onlinelibrary.wiley.com/doi/full/10.1002/sdr.1761) |
+| **摘要版本** | 正式出版记录的完整出版商登记摘要（Crossref） |
+| **摘要来源** | [https://api.crossref.org/works/10.1002/sdr.1761](https://api.crossref.org/works/10.1002/sdr.1761) |
 
-**摘要（中文概述）**
+**Abstract（英文原文）**
 
-研究介绍生成式主体建模（GABM），将预训练大语言模型与描述主体互动的机制模型耦合，以表示社会情境中的个体决策。作者通过组织内部着装规范扩散的简化案例说明模型构建过程，并比较不同情景和提示变化下的模拟结果。论文以教学和方法示范为主要目的，为构建包含人类推理与决策的动态社会系统模型提供实现指南。
+We discuss the emerging new opportunity for building feedback‐rich computational models of social systems using generative artificial intelligence. Referred to as generative agent‐based models (GABMs), such individual‐level models utilize large language models to represent human decision‐making in social settings. We provide a GABM case in which human behavior can be incorporated into simulation models by coupling a mechanistic model of human interactions with a pre‐trained large language model. This is achieved by introducing a simple GABM of social norm diffusion in an organization. For educational purposes, the model is intentionally kept simple. We examine a wide range of scenarios and the sensitivity of the results to several changes in the prompt. We hope the article and the model serve as a guide for building useful dynamic models of various social systems that include realistic human reasoning and decision‐making.
+
+**摘要（中文全文翻译）**
+
+我们讨论了利用生成式人工智能构建具有丰富反馈机制的社会系统计算模型这一新兴机遇。这类个体层面的模型被称为生成式主体模型（generative agent-based models，GABMs），它们利用大语言模型表征社会情境中的人类决策。我们提供了一个GABM案例，通过将人类互动的机制模型与预训练大语言模型耦合，把人类行为纳入模拟模型。具体而言，我们构建了一个描述组织内部社会规范扩散的简单GABM。出于教学目的，该模型有意保持简洁。我们考察了多种情景，以及模拟结果对提示词若干变化的敏感性。我们希望本文及其模型能够为构建各种具有实际用途、包含贴近现实的人类推理与决策的社会系统动态模型提供指导。
 
 **研究问题：** 怎样将LLM生成的个体决策嵌入传统ABM的社会反馈结构？
 
@@ -434,7 +466,7 @@ LLM进入社会模拟，首先改变了主体行为的表示方式：主体可�
 
 **生成式主体拓展了社会模拟的行为表示与互动方式，也使语言生成本身成为影响群体演化的研究变量。** 接下来的研究开始进一步考察：群体共识、意见分化等结果，究竟来自社会互动、模型自身的生成倾向，还是两者共同作用？
 
-[完整精读及引用笔记：24篇专题研究](LLM_MULTIAGENT_DEEP_READING_2026-11-29.md)
+[完整精读及引用笔记：24篇专题研究](LLM_MULTIAGENT_DEEP_READING_2026-11-29.md) · [英文摘要与书目核验来源](LLM_MULTIAGENT_ABSTRACTS_2026-11-29.md)
 
 ### 5.2 意见演化、说服与模型偏向
 
