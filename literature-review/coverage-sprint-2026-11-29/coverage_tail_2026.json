@@ -1,0 +1,732 @@
+{
+  "commit": "1011fa51f5bbd74d209bfb9eee71ff5e298777b9",
+  "scope": "Existing repository issue-level evidence only; no external lookup; counts are source-visible, not actual publication counts.",
+  "journals": [
+    {
+      "venue_id": "CNJ001",
+      "journal": "编辑学报",
+      "source": "Journal official public archive",
+      "issues_2026": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "visible_issue_count_2026": 5,
+      "max_numeric_issue_2026": 5,
+      "issues_2025": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "visible_issue_count_2025": 6,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/other_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核后续期目/首发；不能按月刊方式解释第5期",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ002",
+      "journal": "编辑之友",
+      "source": "NSSD public returned-issue set",
+      "issues_2026": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "visible_issue_count_2026": 10,
+      "max_numeric_issue_2026": 10,
+      "issues_2025": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/nssd_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核第10期后的来源末端",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ003",
+      "journal": "出版发行研究",
+      "source": "CNKI-hosted official journal portal",
+      "issues_2026": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ],
+      "visible_issue_count_2026": 10,
+      "max_numeric_issue_2026": 10,
+      "issues_2025": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/portal_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核第10期后的来源末端",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ004",
+      "journal": "出版科学",
+      "source": "NSSD public returned-issue set",
+      "issues_2026": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "visible_issue_count_2026": 4,
+      "max_numeric_issue_2026": 4,
+      "issues_2025": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "visible_issue_count_2025": 6,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/nssd_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "优先桥接第4期以后；上年同源6期",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ005",
+      "journal": "传媒观察",
+      "source": "CNKI-hosted official journal portal",
+      "issues_2026": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ],
+      "visible_issue_count_2026": 10,
+      "max_numeric_issue_2026": 10,
+      "issues_2025": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/portal_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核第10期后的来源末端",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ006",
+      "journal": "当代传播",
+      "source": "NSSD public returned-issue set",
+      "issues_2026": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "visible_issue_count_2026": 5,
+      "max_numeric_issue_2026": 5,
+      "issues_2025": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "visible_issue_count_2025": 6,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/nssd_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核后续期目/首发；上年同源6期",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ007",
+      "journal": "国际新闻界",
+      "source": "Journal official public archive",
+      "issues_2026": [
+        "1"
+      ],
+      "visible_issue_count_2026": 1,
+      "max_numeric_issue_2026": 1,
+      "issues_2025": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/cjjc_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "高优先：仅第1期，上年同源12期",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ008",
+      "journal": "科技与出版",
+      "source": "National Science and Technology Journal Platform",
+      "issues_2026": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009"
+      ],
+      "visible_issue_count_2026": 9,
+      "max_numeric_issue_2026": 9,
+      "issues_2025": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "010",
+        "011",
+        "012",
+        "0S1"
+      ],
+      "visible_issue_count_2025": 13,
+      "partial_issue_2026": [
+        "009"
+      ],
+      "source_closed": false,
+      "evidence": [
+        "chinese/other_issue_manifest.json"
+      ],
+      "scope_note": "2026#009: advertised4 TOC pages, request page2/page3 return the same article set; only22 unique records obtained from this issue. Two bounded alternative prePage requests still duplicated/skipped. Missing independent page segment unresolved; do not infer zero methods.",
+      "next_action": "第9期分页仍缺；另核第9期以后的末端",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ009",
+      "journal": "全球传媒学刊",
+      "source": "CNKI-hosted official journal portal",
+      "issues_2026": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "visible_issue_count_2026": 5,
+      "max_numeric_issue_2026": 5,
+      "issues_2025": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "visible_issue_count_2025": 6,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/portal_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核后续期目/首发；上年同源6期",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ010",
+      "journal": "现代出版",
+      "source": "NSSD public returned-issue set",
+      "issues_2026": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "visible_issue_count_2026": 10,
+      "max_numeric_issue_2026": 10,
+      "issues_2025": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/nssd_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核第10期后的来源末端",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ011",
+      "journal": "现代传播（中国传媒大学学报）",
+      "source": "NSSD public returned-issue set",
+      "issues_2026": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "visible_issue_count_2026": 8,
+      "max_numeric_issue_2026": 8,
+      "issues_2025": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/nssd_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "优先桥接第8期以后；上年同源12期",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ012",
+      "journal": "新闻大学",
+      "source": "NSSD public returned-issue set",
+      "issues_2026": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "visible_issue_count_2026": 7,
+      "max_numeric_issue_2026": 7,
+      "issues_2025": [],
+      "visible_issue_count_2025": 0,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/coverage.csv source_scope + blocked_segment"
+      ],
+      "scope_note": "NSSD currently exposes 2026#1-7 only; subsequent publisher issues/online-first unverified. Two tested article-detail URLs returned generic/login shell, so abstracts remain missing.",
+      "next_action": "高优先：返回集合仅1–7期",
+      "issues_2025_note": "Not read at issue level in this narrow check; use coverage.csv for 2026 endpoint."
+    },
+    {
+      "venue_id": "CNJ013",
+      "journal": "新闻记者",
+      "source": "publisher-group reposted TOCs",
+      "issues_2026": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "visible_issue_count_2026": 4,
+      "max_numeric_issue_2026": 9,
+      "issues_2025": [],
+      "visible_issue_count_2025": 0,
+      "partial_issue_2026": [],
+      "source_closed": false,
+      "evidence": [
+        "chinese/coverage.csv source_scope"
+      ],
+      "scope_note": "Official xinwenjizhe.cn HTTP502/HTTPSreset; CQVIP search412; stable NSSD gch not found.2022-2025 and2026#1-5,#10+ and online-first not covered.",
+      "next_action": "高优先：2022–2025未覆盖；2026也仅6–9期",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ014",
+      "journal": "新闻界",
+      "source": "CNKI-hosted official journal portal",
+      "issues_2026": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "visible_issue_count_2026": 8,
+      "max_numeric_issue_2026": 8,
+      "issues_2025": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/portal_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "优先桥接第8期以后；上年同源12期",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ015",
+      "journal": "新闻与传播评论",
+      "source": "CNKI-hosted official journal portal",
+      "issues_2026": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "visible_issue_count_2026": 6,
+      "max_numeric_issue_2026": 6,
+      "issues_2025": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "visible_issue_count_2025": 6,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/portal_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "当前可见6期与上年同源期量相当；核首发/补刊",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ016",
+      "journal": "新闻与传播研究",
+      "source": "NSSD public returned-issue set",
+      "issues_2026": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "visible_issue_count_2026": 10,
+      "max_numeric_issue_2026": 10,
+      "issues_2025": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/nssd_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核第10期后的来源末端",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ017",
+      "journal": "新闻与写作",
+      "source": "CNKI-hosted official journal portal",
+      "issues_2026": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ],
+      "visible_issue_count_2026": 10,
+      "max_numeric_issue_2026": 10,
+      "issues_2025": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/portal_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核第10期后的来源末端",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ018",
+      "journal": "中国编辑",
+      "source": "CNKI-hosted official journal portal",
+      "issues_2026": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ],
+      "visible_issue_count_2026": 10,
+      "max_numeric_issue_2026": 10,
+      "issues_2025": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12"
+      ],
+      "visible_issue_count_2025": 12,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/portal_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "核第10期后的来源末端",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ019",
+      "journal": "中国出版",
+      "source": "NSSD public returned-issue set",
+      "issues_2026": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "visible_issue_count_2026": 11,
+      "max_numeric_issue_2026": 11,
+      "issues_2025": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "visible_issue_count_2025": 24,
+      "partial_issue_2026": [],
+      "source_closed": true,
+      "evidence": [
+        "chinese/nssd_issue_manifest.json"
+      ],
+      "scope_note": "No missing pages within the selected saved source set; publisher-only/online-first or records absent from this source remain outside scope.",
+      "next_action": "高优先：只有1–11期；上年同源1–24期",
+      "issues_2025_note": ""
+    },
+    {
+      "venue_id": "CNJ020",
+      "journal": "中国科技期刊研究",
+      "source": "official and public alternate sources attempted",
+      "issues_2026": [],
+      "visible_issue_count_2026": 0,
+      "max_numeric_issue_2026": null,
+      "issues_2025": [],
+      "visible_issue_count_2025": 0,
+      "partial_issue_2026": [],
+      "source_closed": false,
+      "evidence": [],
+      "scope_note": "cjstp.cn official archive HTTP502/HTTPS proxy errors; Crossref journal1001-7143 returns404; NSSD97176X returns generic homepage, not journal.2022-2026 all issue sets unresolved; existing discovery queue candidate retained separately.",
+      "next_action": "高优先：2022–2026新题录集合均未取得",
+      "issues_2025_note": ""
+    }
+  ]
+}
