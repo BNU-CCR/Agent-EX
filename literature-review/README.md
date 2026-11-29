@@ -1,5 +1,7 @@
 # 当前交付：社会模拟领域地图与方法专题库
 
+- **覆盖范围必读：[期刊逐项查验与未完成原因（2026-11-29）](reports/journal_coverage_accountability_2026-11-29.md)**。没有完成新闻传播SSCI／CSSCI全刊系统遍历；公开主题补查、目录身份核实、单篇阅读及发表地图分别记账。
+
 - **组会先读：[社会模拟领域文献地图](SOCIAL_SIMULATION_FIELD_MAP.md)**：发展、10个研究板块、近期代表研究、期刊与共同体；项目定位在末尾。
 - [12页／约20分钟组会讲述底稿](reports/social_simulation_group_meeting_outline.md)｜[概念地图SVG](exports/social_simulation_field_map.svg)。
 - [29项代表来源与阅读范围](data/social_simulation_field_sources.csv)｜[10主题矩阵](data/social_simulation_field_map.csv)｜[本次检索与覆盖缺口](reports/social_simulation_field_map_search_2026-11-28.md)。
