@@ -1,5 +1,7 @@
 # 当前交付：社会模拟领域地图与方法专题库
 
+- **11月30日汇报写作（当前）**：[写作与续接指引](reports/2026-11-30-meeting/CONTINUATION_GUIDE.md)｜[汇报正文工作稿](reports/2026-11-30-meeting/REPORT_DRAFT.md)。已采用七节正文及三个附录的工作结构；开场与检索范围已有初稿，其他章节逐一讨论填充。核心文献数量、具体名单与期刊等级口径保持待讨论。
+
 - **11月30日收尾版**：[最新汇报](coverage-sprint-2026-11-29/REPORT_FOR_2026-11-30.md)｜[20刊末端对账](coverage-sprint-2026-11-29/closing/tails/chinese_tail_audit.csv)｜[59项方法证据](coverage-sprint-2026-11-29/closing/method_evidence_59.csv)｜[按用途重排期刊](coverage-sprint-2026-11-29/closing/journals/JOURNAL_PRIORITIES_BY_USE.md)。净补259题录；中文16,443。43项本版方法谱系可用／6待核／10背景，非43个独立模型或验证研究；核心79不变。下述初版广度计数保留为1011fa5基线。
 
 - **11月30日汇报广度版**：[短报告](coverage-sprint-2026-11-29/REPORT_FOR_2026-11-30.md)｜[113刊四层覆盖表](coverage-sprint-2026-11-29/coverage_113_current.csv)｜[整合方法／边界池](data/method_breadth_candidates_2026-11-29.csv)｜[方法—投稿期刊长名单](coverage-sprint-2026-11-29/METHOD_JOURNAL_LONGLIST.md)。新任务按固定93＋20刊推进来源集合获取和初筛；全文核心库与候选池分开，不把公开查询或来源集合闭合称全领域查全。
