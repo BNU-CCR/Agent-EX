@@ -4,9 +4,9 @@
 
 汇报日期：2026年11月30日  
 材料更新至：2026年11月29日  
-版本：工作稿 v0.7.1（5.1展示稿增加完整书目、摘要与折叠；其余专题及第4、6、7节待完善）
+版本：工作稿 v0.7.2（第三节精简为20篇代表研究，完整文献索引分设子页；5.1折叠展示稿）
 
-> 第1节沿用用户定稿；第2节保留既有文字并加入概念图；第3节为四类主体文献，第5节为24篇LLM多智能体逐篇讨论，5.1已结合精读更新为展示稿。第7节沿用实际发布N500结果。[写作与续接指引](CONTINUATION_GUIDE.md)
+> 第1节沿用用户定稿；第2节保留既有文字并加入概念图；第3节为四类研究进展与20篇代表研究，完整136篇文献清单另见四类子页，第5节为24篇LLM多智能体逐篇讨论，5.1已结合精读更新为展示稿。第7节沿用实际发布N500结果。[写作与续接指引](CONTINUATION_GUIDE.md)
 
 ## 0. 本次汇报要回答的问题
 
@@ -87,193 +87,139 @@ Mou等（2026）在 *ACM Computing Surveys* 发表的综述 *From Individual to 
 
 **新闻传播学已有明确的社会模拟研究传统。** *Communication Methods and Measures* 在2021年组织了主体建模专题，讨论意义形成、政治讨论、信息扩散、媒介使用与社会影响等问题，强调通过计算模型将传播理论形式化并探索传播现象的生成机制（Waldherr、Hilbert & González-Bailón，2021）。
 
-## 三、2022—2026年社会模拟研究的主要进展与代表文献
+## 三、2022—2026年社会模拟研究的主要进展
 
-以研究目的与知识贡献划分四类。不同建模技术横贯各类，LLM多智能体社会互动与演化作为重点专题，在第五节逐篇展开。
+依据研究目的与知识贡献，将社会模拟研究划分为四类。经过文献检索、筛选与分类，纳入136篇主体研究。
 
 ![社会模拟研究的总体框架](figures/social_simulation_framework.svg)
 
-464条工作记录（原457＋已有领域锚点4＋定向补查3），136篇主体文献：理论与机制50、系统与政策24、行为与情境17、方法论45。原118篇均保留，恢复11篇，补入7篇。详见[四类逐篇分类总表](SCREENING_FOUR_PATHS_2026-11-29.csv)。以下为完整主体清单；正文表为查阅材料，第五节专门细读24篇。分类以主贡献为准，专题标签不重复计数。摘要与既有阅读卡均按实际证据呈现；不是对全球社会模拟研究的计量抽样。
+四类研究分别纳入50、24、17和45篇主体文献，基于464条工作记录形成。完整分类及证据见[四类逐篇分类总表](SCREENING_FOUR_PATHS_2026-11-29.csv)。以下每类选取五篇代表研究，完整清单另见各类文献索引。第五节专题展开24篇LLM多智能体研究。
 
-### 3.1 社会现象的理论建模与机制解释（50篇）
+### 3.1 社会现象的理论建模与机制解释
 
-社会模拟将社会理论转化为可运行的机制，比较不同条件下的群体现象。研究从社会影响、身份与网络结构的作用，扩展到公开表达和私人态度的分离、社会规范、集体合作与制度反馈。经验资料既可约束理论机制，也可帮助模型发现值得进一步检验的新命题。
+**50篇主体文献**
 
-- **竞争性机制解释**：Steiglechner等（2023）发现身份偏向的作用取决于网络聚类；Sohn（2025）将私人态度与公开意见分开，揭示公开意见分化不要求强说服。
-- **模拟与经验研究相互推进**：Keijzer等（2024）将真人意见实验估计的影响函数回填模型；Deffuant（2023）由模型提出新的认知偏向问题，并联系真人实验检验。
-- **LLM多智能体互动**：自然语言生成、记忆及动态关系成为主体互动的组成部分；模型固有偏向与互动作用的区分成为重要问题。完整专题见第五节。
+社会模拟通过将社会理论转化为可运行的模型，考察不同社会机制及其作用条件，解释社会现象的形成与变化。近年来的研究主要体现出三个方面的进展：
 
-|ID|作者／年份、论文|发表载体|研究问题／主要贡献|证据|
-|---|---|---|---|---|
-|CN002|王晗啸等（2022），[“双重意见气候”下社交机器人舆论干预影响研究——基于ABM仿真模拟沉默螺旋效应](https://www.sohu.com/a/625961161_121124722)|新闻大学|将沉默螺旋、多重意见气候、社交机器人、媒体及同质网络机制纳入同一ABM。|摘要/片段核验|
-|CN015|雷蕾（2022），[基于演化博弈的互联网广告流量欺诈现象的仿真实验与治理启示](https://doi.org/10.13495/j.cnki.cjjc.2022.04.007)|国际新闻界|把个体交易策略与市场均衡及治理情景联系|摘要/片段|
-|M069|Felix Kopecky（2022），[Arguments as Drivers of Issue Polarisation in Debates Among Artificial Agents](https://doi.org/10.18564/jasss.4767)|JASSS|把论证内容约束与社会影响分开，提供群体分化的替代生成机制。|摘要/片段|
-|M070|Hendrik Nunner等（2022），[The Role of Reinforcement Learning in the Emergence of Conventions: Simulation Experiments with the Repeated Volunteer’s Dilemma](https://doi.org/10.18564/jasss.4771)|JASSS|以竞争学习机制解释隐式协调及群体惯例。|摘要/片段|
-|M072|Rei England等（2022），[An Agent-Based Model of Motor Insurance Customer Behaviour in the UK with Word of Mouth](https://doi.org/10.18564/jasss.4768)|JASSS|解释信息流怎样形成市场路径依赖，并比较价格规制情景。|摘要/片段|
-|M074|Woi Sok Oh等（2022），[On the Interplay Among Multiple Factors: Effects of Factor Configuration in a Proof-Of-Concept Migration Agent-Based Model](https://doi.org/10.18564/jasss.4793)|JASSS|把因素如何组合提升为可检验的结构建模问题|摘要/片段|
-|M081|Marco A. Janssen等（2022），[An Agent-Based Model of the Interaction Between Inequality, Trust, and Communication in Common Pool Experiments](https://doi.org/10.18564/jasss.4922)|JASSS|把实验行为资料、信任反馈和理论机制连接。|摘要/片段|
-|★ R006|Gregor Betz（2022），[Natural-Language Multi-Agent Simulations of Argumentative Opinion Dynamics](https://doi.org/10.18564/jasss.4725)|JASSS|连接符号论辩与语言生成，显示生成规则影响宏观结果。|既有全文卡|
-|BREADTH-3101275dbaab|Xuanjun Gong等（2023），[Broadcast information diffusion processes on social media networks: exogenous events lead to more integrated public discourse](https://doi.org/10.1093/joc/jqad014)|JOURNAL OF COMMUNICATION|区分网络内同伴与外生信息驱动，解释公共话语时变结构。|摘要/片段|
-|BREADTH-6be995bfdc76|Manuela López等（2023），[The Effect of Message Repetition on Information Diffusion on Twitter: An Agent-Based Approach](https://doi.org/10.1109/tpc.2023.3260449)|IEEE Transactions on Professional Communication|将重复曝光行为依据带入扩散模型，连接心理机制与网络结果。|摘要/片段|
-|M090|Alejandro Dinkelberg等（2023），[Dyadic Interaction Shapes Social Identity in the Axelrod Model Using Empirical Data](https://doi.org/10.18564/jasss.4992)|JASSS|用经验反证检查理论构件是否真正增加解释力。|摘要/片段|
-|M094|Chathika Gunaratne等（2023），[Generating Mixed Patterns of Residential Segregation: An Evolutionary Approach](https://doi.org/10.18564/jasss.5081)|JASSS|通过规则组合扩展经典隔离生成解释。|摘要/片段|
-|M098|Dino Carpentras等（2023），[How Polarization Extends to New Topics: An Agent-Based Model Derived from Experimental Data](https://doi.org/10.18564/jasss.5105)|JASSS|以行为实验支持微观规则并显示不含排斥也可极化|摘要/片段|
-|M099|Daniel Reisinger等（2023），[On the Interplay of Gullibility, Plausibility, and Criticism: A Computational Model of Epistemic Vigilance](https://doi.org/10.18564/jasss.5136)|JASSS|将言语认知理论操作化并区分不同信息核查机制。|摘要/片段|
-|M101|Martina Testori等（2023），[What Matters Most in Supporting Cooperation, the Gossip Content or the Gossiper’s Intention? Simulating Motive Interpretation in Gossip Dynamics](https://doi.org/10.18564/jasss.5194)|JASSS|区分消息内容、传播者可靠性与行动声誉|摘要/片段|
-|M102|Rainer Hegselmann（2023），[Bounded Confidence Revisited: What We Overlooked, Underestimated, and Got Wrong](https://doi.org/10.18564/jasss.5257)|JASSS|纠正经典模型的直觉与数值理解，说明实现精度可能改变理论结论。|摘要/片段|
-|M103|Guillaume Deffuant（2023），[Opinion Dynamics Model Revealing Yet Undetected Cognitive Biases](https://doi.org/10.18564/jasss.5196)|JASSS|展示模型→新经验现象→实验检验的社会科学发现路径。|摘要/片段核验|
-|R007|Peter Steiglechner等（2023），[Social identity bias and communication network clustering interact to shape patterns of opinion dynamics](https://doi.org/10.1098/rsif.2023.0372)|Journal of the Royal Society Interface|显示身份偏向效应对网络结构具有条件性。|已有全文证据/新核|
-|EN01|Mark Pogson等（2024），[Agent-based modeling of diversity, new information and minority groups in opinion formation](https://doi.org/10.5117/CCR2024.1.3.POGS)|Computational Communication Research|以微观倾向和少数协调解释宏观公众意见。|既有全文卡|
-|EN08|Jeremy Foote等（2024），[Motivations to use multifunctional public goods in organizations: using agent-based modeling to explore differential uses of enterprise social media](https://doi.org/10.1093/hcr/hqad029)|Human Communication Research|把公共品理论、局部活动感知和集体采纳联系|已有全文证据/新核|
-|EN09|Christopher J. Carpenter等（2024），[Expansion and Exploration of the Superdiffuser Model With Agent-Based Modeling](https://doi.org/10.1177/00936502241285574)|Communication Research|把传播理论转成主体特征与网络调节的可比较命题。|摘要/片段|
-|M025|Francesco Renzini等（2024），[Status, cognitive overload, and incomplete information in advice-seeking networks: An agent-based model](https://doi.org/10.1016/j.socnet.2023.09.001)|Social Networks|以多规则比较连接组织理论与经验网络结构。|既有全文卡|
-|M114|Patrick Grim等（2024），[The Epistemic Role of Diversity in Juries: An Agent-Based Model](https://doi.org/10.18564/jasss.5304)|JASSS|区分多样性的多种认识机制，形成可比较的制度假说。|摘要/片段|
-|M116|Jonas Stein等（2024），[Talk Less to Strangers: How Homophily Can Improve Collective Decision-Making in Diverse Teams](https://doi.org/10.18564/jasss.5224)|JASSS|揭示同质性与决策准确性间可能的条件性反转|摘要/片段|
-|M117|Simon Schweighofer等（2024），[Raising the Spectrum of Polarization: Generating Issue Alignment with a Weighted Balance Opinion Dynamics Model](https://doi.org/10.18564/jasss.5323)|JASSS|把人际情感与多议题立场共同演化连接起来。|摘要/片段|
-|M123|Marijn Keijzer等（2024），[Polarization on Social Media: Micro-Level Evidence and Macro-Level Implications](https://doi.org/10.18564/jasss.5298)|JASSS|将相竞争微观机制与实验资料及宏观预测连接。|摘要/片段核验|
-|M125|David Chavalarias等（2024），[Can a Single Line of Code Change Society? Optimizing Engagement in Recommender Systems Necessarily Entails Systemic Risks for Global Information Flows, Opinion Dynamics and Social Structures](https://doi.org/10.18564/jasss.5203)|JASSS|将推荐目标同极化、毒性影响力和负性曝光联系|摘要/片段|
-|M130|Louise Dupuis de Tarlé等（2024），[An Agent-Based Model of MySide Bias in Scientific Debates](https://doi.org/10.18564/jasss.5413)|JASSS|把“更少极化”与“更接近真相”分开。|摘要/片段|
-|★ R001|Yun-Shiuan Chuang等（2024），[Simulating Opinion Dynamics with Networks of LLM-based Agents](https://doi.org/10.18653/v1/2024.findings-naacl.211)|Findings of NAACL|把生成偏向与群体结果放在同一控制设计中检验。|既有全文卡|
-|★ SEED-20261129-05|Giorgio Piatti等（2024），[Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents](https://doi.org/10.52202/079017-3548)|Advances in Neural Information Processing Systems 37|把群体合作失败关联到交流与长期后果推理，形成可操纵的机制比较。|摘要/片段|
-|BREADTH-4e8f69bb5fdc|Dongyoung Sohn（2025），[When Opinions Polarize Without Persuasion: Modeling the Dynamics of Attitude-Opinion Convergence and Decoupling](https://doi.org/10.1177/00936502251362278)|COMMUNICATION RESEARCH|将表达选择与态度变化分离，提出宏观分化替代机制|摘要/片段|
-|M136|Tanzhe Tang等（2025），[An Empirical and Simulation Investigation of Bounded Confidence and Negative Influence in Opinion Dynamics Using Stochastic Actor-Oriented Modelling](https://doi.org/10.18564/jasss.5566)|JASSS|将微观影响证据和宏观极化之间关系进行经验检验。|摘要/片段|
-|M141|Jacob Borodovsky（2025），[Explaining “U-Shaped” Distributions of Population Substance Use with a Simple Computational Approach](https://doi.org/10.18564/jasss.5586)|JASSS|将同一宏观图形的多种生成结构显式比较。|摘要/片段|
-|M143|Pedro Ávila等（2025），[An Agent-Based Model of Issue Alignment and Polarization Based on the Menu-Independent and Menu-Dependent Influences Model](https://doi.org/10.18564/jasss.5597)|JASSS|显示无需显式同质、排斥或互动屏障也可出现极化|摘要/片段|
-|★ R002|Erica Cau等（2025），[Selective agreement, not sycophancy: investigating opinion dynamics in LLM interactions](https://doi.org/10.1140/epjds/s13688-025-00579-1)|EPJ Data Science|把采纳与拒绝的方向性和总体分散度分开，推进趋同机制解释|既有全文卡|
-|★ R003|Bailu Jin等（2025），[Synthetic Social Media Influence Experimentation Via an Agentic Reinforcement Learning Large Language Model Bot](https://doi.org/10.18564/jasss.5726)|JASSS|结合公开发帖、意见提取与关系反馈，展示混合环境。|既有全文卡|
-|★ R009|Ariel Flint Ashery等（2025），[Emergent social conventions and collective bias in LLM populations](https://doi.org/10.1126/sciadv.adu9368)|Science Advances|区分个体偏好与群体反馈，提供规范涌现证据。|既有全文卡|
-|★ R018|Chenhao Gu等（2025），[Large Language Model Driven Agents for Simulating Echo Chamber Formation](https://arxiv.org/abs/2502.18138)|arXiv|为固定图模型增加关系演化的应用对照。|摘要/片段核验|
-|★ R020|Bowen Zhang等（2025），[SPARK: Simulating the Co-evolution of Stance and Topic Dynamics in Online Discourse with LLM-based Agents](https://doi.org/10.18653/v1/2025.emnlp-main.1176)|EMNLP|拓展固定议题假设，纳入议题共同演化|摘要/片段核验|
-|BREADTH-8ed445a941de|Stuart Soroka等（2026），[Political polarization as a co-adaptive process](https://doi.org/10.1093/joc/jqag001)|JOURNAL OF COMMUNICATION|将传播与公众的反馈结构纳入极化解释。|摘要/片段|
-|CN019|李丹珉（2026），[集体把关：竞争传播环境和意见交互阈值的作用](https://doi.org/10.14086/j.cnki.xwycbpl.2026.02.008)|新闻与传播评论|将传播把关理论转译成环境—互动阈值机制。|摘要/片段|
-|★ EN03|Ming Huang等（2026），[Influence in Motion: Tracing Persuasive Dynamics via Multi‐Agent Networks](https://doi.org/10.5117/CCR2026.2.9.HUAN)|Computational Communication Research|将话语互动与网络结构变化联结。|摘要/片段核验|
-|EN13|Homero Gil de Zúñiga等（2026），[Selective Exposure to News, Homogeneous Political Discussion Networks, and Affective Political Polarization: An Agent-Based Modeling of Minimal versus Strong Communication Effects](https://doi.org/10.1177/08944393251387282)|Social Science Computer Review|检验强弱传播效果与极化形成的条件关系。|摘要/片段|
-|M159|Sophia Horn等（2026），[Success-Driven User Activity Contributes to Online Polarization](https://doi.org/10.18564/jasss.5947)|JASSS|将活动内生反馈作为群体分化的独立机制。|摘要/片段|
-|M162|Aytalina Kulichkina等（2026），[Online Protest and Repression in Authoritarian Settings](https://doi.org/10.18564/jasss.5960)|JASSS|分开公开行为与潜在状态，揭示沉默与蓄积并存。|摘要/片段|
-|M169|Marco Civico（2026），[From Population Diversity to Contact Diversity: A Network-Based Generalization of the Greenberg Index](https://doi.org/10.18564/jasss.6155)|JASSS|把人口组成、结构曝光与沟通重合分开。|摘要/片段|
-|M170|Ruiqian Li（2026），[Will China Become a Christian-Majority Nation? Regulation, Demand, and an Agent-Based Test of the Supply-Side Theory](https://doi.org/10.18564/jasss.6237)|JASSS|对理论内在充分性作压力测试，而非只拟合增长曲线|摘要/片段|
-|★ R004|Vincent C. Brockers等（2026），[Disentangling interaction and bias effects in opinion dynamics of large language models](https://doi.org/10.1038/s41467-026-77340-3)|Nature Communications|以参数分解约束互动机制归因。|已有全文证据/新核|
-|★ R013|Jinghua Piao等（2026），[Emergence of polarization in networks of large language model agents](https://doi.org/10.1038/s41467-026-78228-y)|Nature Communications|把关系结构和语言主体立场放入共同演化过程。|既有全文卡|
-|★ R014|Erica Coppolillo等（2026），[Unmasking conversational bias in AI multiagent systems](https://doi.org/10.1371/journal.pone.0355458)|PLOS ONE|指出互动环境与孤立测量检出的偏向可能不同|既有全文卡|
+- **从单一机制走向竞争性机制解释。** 研究者比较社会认同、网络结构、选择性接触、意见表达等机制及其交互作用，考察相同社会现象背后的不同形成路径。
+- **模拟与经验研究相互推进。** 利用真人实验、访谈等经验资料构建和检验理论模型，同时通过模拟发现新的理论命题与经验研究问题。
+- **从规则主体走向生成式主体。** 大语言模型将自然语言表达、记忆、情境理解和行为决策纳入社会互动过程，拓展了意见演化、社会规范与集体行为研究。
 
-### 3.2 社会系统的动态模拟与政策评估（24篇）
+**代表性研究**
 
-这一方向围绕具体社会系统的运行、变化及干预后果展开。系统动力学关注反馈、累积和时滞；微观模拟关注人口状态转移与分配结果；离散事件模拟关注服务流程及资源约束；ABM和混合模型也可用于系统重现、条件预测与政策情景比较。
+| 论文 | 发表载体 | 研究方法 | 核心发现与贡献 |
+|---|---|---|---|
+| [Steiglechner等（2023）](https://doi.org/10.1098/rsif.2023.0372)：社会认同偏向与网络聚类 | Journal of the Royal Society Interface | ABM、贝叶斯意见更新 | 社会认同偏向在随机网络中阻碍共识，在高聚类网络中却可能促进共识，揭示理论机制的结构条件 |
+| [Deffuant（2023）](https://doi.org/10.18564/jasss.5196)：意见动力学与认知偏误 | JASSS | 意见动力学、数学推导、真人实验 | 通过模拟发现自我评价与他人评价中的认知偏向，并进一步开展经验检验 |
+| [Foote等（2024）](https://doi.org/10.1093/hcr/hqad029)：企业社交媒体使用 | Human Communication Research | 访谈、公共品理论、ABM | 将组织传播理论转化为行为规则，解释不同媒介功能的互补性及集体使用机制 |
+| [Sohn（2025）](https://doi.org/10.1177/00936502251362278)：无说服条件下的意见极化 | Communication Research | 态度形成与沉默螺旋ABM | 公开意见可以发生明显分化，而私人态度仍保持相对温和，揭示极化的替代性解释 |
+| [Ashery等（2025）](https://doi.org/10.1126/sciadv.adu9368)：LLM群体的社会规范与集体偏向 | Science Advances | LLM多智能体协调博弈 | 局部社会互动可以形成集体规范与偏向，即使孤立主体未表现出显著偏向 |
 
-- **具体系统与经验资料**：国际政策扩散（M127）、城市活动与出行（F07）、教师质量差距（M183）将经验信息与动态过程连接。
-- **政策后果和资源约束**：医疗融资（M139）、税收微观模拟（GAP-MS）、住房市场反馈（GAP-SD）、无家可归人口住房服务（GAP-DES），比较制度和资源安排可能带来的变化。
-- **跨系统反馈与共同学习**：气候与宏观金融耦合（F06）、冲突信息与疫情反馈（M083）、参与式治理（M140/M152）说明模拟也可用于认识系统关系与讨论政策。情景推演为条件性证据，不等同于实际政策因果效应。
+**核心问题：社会现象为什么发生？社会模拟如何帮助研究者发现、比较和发展理论机制？**
 
-|ID|作者／年份、论文|发表载体|研究问题／主要贡献|证据|
-|---|---|---|---|---|
-|M083|Asmeret Naugle等（2022），[Conflicting Information and Compliance with COVID-19 Behavioral Recommendations](https://doi.org/10.18564/jasss.4911)|JASSS|将信息矛盾、来源信任和行为反馈连接|摘要/片段|
-|GAP-20261129-DES|Dashi I. Singham等（2023），[Discrete-event simulation modeling for housing of homeless populations](https://doi.org/10.1371/journal.pone.0284336)|PLOS ONE|以社会服务流程与资源约束而非主体意见互动建模；补足DES。|摘要/片段核验|
-|GAP-20261129-SD|Katherine E. Marçal等（2023），[Feedback dynamics of the low-income rental housing market: exploring policy responses to COVID-19](https://doi.org/10.1002/sdr.1746)|System Dynamics Review|补足不以主体互动为中心的系统反馈与政策模拟。|摘要/片段核验|
-|M183|Dan Goldhaber等（2023），[How did it get this way? Disentangling the sources of teacher quality gaps through agent-based modeling](https://doi.org/10.1016/j.ssresearch.2023.102941)|Social Science Research|用实际过程率把不平等来源拆解并比较机制情景。|既有全文卡|
-|BREADTH-4aec4b14473f|赵汗青, 葛岩, 印闯, 秦裕林（2024），[疫情信息怎样影响疫情演化：一个计算实验模型](https://cjjc.ruc.edu.cn/CN/Y2024/V46/I5/133)|国际新闻界|把疫情信息与其他防控过程联合建模，识别交互及非线性问题|摘要/片段|
-|F10|Green等（2024），[Using system dynamics to support a functional exercise for pandemic preparedness and response](https://doi.org/10.1002/sdr.1786)|System Dynamics Review|非ABM系统动力学和社会学习先例；Notes and Insights，不是随机效果检验。|摘要/片段核验|
-|GAP-20261129-MS|Eric Toder（2024），[The Use of Microsimulation Models to Inform US Tax Policymaking](https://doi.org/10.34196/ijm.00314)|International Journal of Microsimulation|补足不依赖主体互动的成熟社会政策模拟应用；非新独立实验。|摘要/片段核验|
-|M127|Yannick Oswald等（2024），[An Agent-Based Model of the 2020 International Policy Diffusion in Response to the COVID-19 Pandemic with Particle Filter](https://doi.org/10.18564/jasss.5342)|JASSS|将在线数据同化引入国际社会政策扩散。|摘要/片段|
-|M129|Kang Gao等（2024），[High-Frequency Financial Market Simulation and Flash Crash Scenarios Analysis: An Agent-Based Modelling Approach](https://doi.org/10.18564/jasss.5403)|JASSS|联结市场微观机制、经验校准和危机场景分析。|摘要/片段|
-|M132|Cheick Amed Diloma Gabriel Traoré等（2024），[An Agent-Based Model of Transhumant Decision-Making Processes in Senegal](https://doi.org/10.18564/jasss.5445)|JASSS|把社会决策、网络与环境多尺度资料整合成经验模型。|摘要/片段|
-|★ SEED-20261129-06|Nian Li等（2024），[EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities](https://doi.org/10.18653/v1/2024.acl-long.829)|ACL2024 Long Papers:15523–15536|把语言模型决策与内生经济环境连接，提供混合行为表示的可比较实例。|摘要/片段|
-|★ SEED-20261129-07|Xinyi Mou等（2024），[Unveiling the Truth and Facilitating Change: Towards Agent-based Large-scale Social Movement Simulation](https://doi.org/10.18653/v1/2024.findings-acl.285)|Findings of ACL2024:4789–4809|对行为细节与扩展成本作主体分工，连接触发事件、互动响应与经验评价。|摘要/片段|
-|BREADTH-f97461da931e|Davide Morselli等（2025），[The Covid-19 Information Void: How Pro-Vaccination Voices Lost the Narrative in South Africa](https://doi.org/10.17645/mac.10462)|Media and Communication|将真实传播变化与反事实机制探索结合。|摘要/片段|
-|CN013|张凯航等（2025），[基于LLM增强主题分析与主体建模的国产大模型舆情动态演化模拟](https://doi.org/10.3969/j.issn.1002-1965.2026.01.013)|情报杂志|以LLM增强BERTopic/情感分析提取经验特征用于ABM；体现LLM辅助建模与LLM直接充当主体的区别。|摘要/片段核验|
-|EN11|Anna Gausen等（2025），[An approach to sociotechnical transparency of social media algorithms using agent-based modelling](https://doi.org/10.1007/s43681-024-00527-1)|AI and Ethics|把算法、用户与环境联合建模以发展社会技术透明性|既有全文卡|
-|M139|Adrienne Propp等（2025），[The Longitudinal Health, Income, and Employment Model (LHIEM): A Discrete-Time Microsimulation Model for Policy Analysis](https://doi.org/10.18564/jasss.5591)|JASSS|把路径依赖引入长期健康融资后果建模。|摘要/片段|
-|M140|Léo Biré等（2025），[RÁC: A Serious Agent-Based Simulation Game to Drive Discussion on Waste Management in Vietnamese Irrigation Systems](https://doi.org/10.18564/jasss.5617)|JASSS|将可运行生态社会模型用于参与式协商|摘要/片段|
-|M152|Etienne Delay等（2025），[From Local Actors to Leaf Carers: Companion Modeling for Rethinking Tree Protection in Senegal’s Groundnut Basin](https://doi.org/10.18564/jasss.5740)|JASSS|把本地生计、燃料需求和树木恢复纳入参与式情景|摘要/片段|
-|M153|Abdullah Alibrahim等（2025），[Agent-Based Modeling as an Evaluation Tool to Understand the Mechanisms of a Financial Incentives Scheme for Maternal and Child Health in Tanzania](https://doi.org/10.18564/jasss.5793)|JASSS|将政策评价资料转为机制重构并观察系统涌现和限制。|摘要/片段|
-|★ EN04|Xinyi Li等（2026），[Large Language Model-driven Multi-Agent Simulation for Fake News Diffusion Under Different Network Structures](https://doi.org/10.5117/CCR2026.2.8.LI)|Computational Communication Research|把语言决策嵌入传播网络并比较干预条件。|既有全文卡|
-|F05|Stewart等（2026），[Towards socially robust policy modelling: scoping review of public involvement in computational policy modelling](https://doi.org/10.1186/s12961-026-01473-6)|Health Research Policy and Systems|补充社会学习与模型治理用途；不是单一ABM效果研究。|摘要/片段核验|
-|F06|Fierro等（2026），[Safeguarding macro-financial stability under carbon pricing and rapid energy transition](https://doi.org/10.1038/s43247-026-03209-4)|Communications Earth & Environment|跨系统耦合的政策传导及条件情景；不作真实政策效果。|摘要/片段核验|
-|F07|Reia等（2026），[Towards universal urban patterns-of-life simulation](https://doi.org/10.1038/s44260-026-00083-1)|npj Complexity|补城市系统描述与经验模式比较；不外推所有城市或政策。|摘要/片段核验|
-|M166|Giuseppe Alessandro Veltri（2026），[S-Frame Vs. I-Frame Interventions: The Transformation-Robustness Trade-off in Behavioural Policy](https://doi.org/10.18564/jasss.6041)|JASSS|将政策效果与下行风险并列，而非只比较平均采用。|摘要/片段|
+[完整文献索引：理论建模与机制解释（50篇）](literature_index/01_THEORY_AND_MECHANISM.md)
 
-### 3.3 人类行为与社会情境模拟（17篇）
+LLM多智能体互动与群体演化研究将在第五节作为专题进一步展开。
 
-计算主体被用来模拟人类回答、判断、选择及具体人际交往。研究从总体回答分布拓展至条件关系、群体异质性、处理效应与任务迁移。
+---
 
-- **调查与实验**：Argyle等（2023）的硅基样本、Bisbee等（2024）的统计推断反证、Ashokkumar等（2026）的处理效应预测，以及周葆华、方园（2026）的思维链提示比较。
-- **态度与行为**：Markowitz与Levine（2025）区分真假判断准确率与判断偏向；Ziaei等（2026）关注跨文化差异压缩。
-- **人际情境**：信任游戏（M037）、多轮说服（M050）。SOTOPIA及信息可见性评价（M036/M033）以方法评价为主，主要归入第四类，同时属于情境模拟。
+### 3.2 社会系统的动态模拟与政策评估
 
-|ID|作者／年份、论文|发表载体|研究问题／主要贡献|证据|
-|---|---|---|---|---|
-|BREADTH-a94bfdf8e2b2|Gabriel Miao Li等（2022），[Do you prefer Obamacare or the affordable care act? Simulating an informed public to improve survey measurement](https://doi.org/10.1093/ijpor/edac029)|INTERNATIONAL JOURNAL OF PUBLIC OPINION RESEARCH|用真实实验支持反事实回答估计，扩展个体行为模拟的经验路径。|摘要/片段|
-|M040|Gati V Aher等（2023），[Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies](https://proceedings.mlr.press/v202/aher23a.html)|Proceedings of the 40th International Conference on Machine Learning, PMLR202:337–371|提出可跨任务检验的合成人类实验范式并暴露系统失真。|既有全文卡|
-|SEED-20261129-01|Lisa P. Argyle等（2023），[Out of One, Many: Using Language Models to Simulate Human Samples](https://doi.org/10.1017/pan.2023.2)|Political Analysis 31(3):337–351|提出algorithmic fidelity与silicon sampling，将人口条件化和分布对应转成可检验命题。|摘要/片段|
-|M037|Chengxing Xie等（2024），[Can Large Language Model Agents Simulate Human Trust Behavior?](https://doi.org/10.52202/079017-0501)|Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Main Conference Track|区分方向性行为复现、分布等价与机制解释。|既有全文卡|
-|M182|Yuan Yuan等（2024），[Generating Daily Activities with Need Dynamics](https://doi.org/10.1145/3637493)|ACM Transactions on Intelligent Systems and Technology|把理论需要构件与经验行为序列生成联系|既有全文卡|
-|R010|Lindia Tjuatja等（2024），[Do LLMs Exhibit Human-like Response Biases? A Case Study in Survey Design](https://doi.org/10.1162/tacl_a_00685)|Transactions of the Association for Computational Linguistics|区分分布拟合与测量行为的有效性。|既有全文卡|
-|R017|James Bisbee等（2024），[Synthetic Replacements for Human Survey Data? The Perils of Large Language Models](https://doi.org/10.1017/pan.2024.5)|Political Analysis|提供均值、变异、回归及跨时复现的多层反证|既有全文卡|
-|M026|Yilei Wang等（2025），[Evaluating the ability of large language models to emulate personality](https://doi.org/10.1038/s41598-024-84109-5)|Scientific Reports|将内部一致、收敛、结构及外部效标分开评价|既有全文卡|
-|M049|David M Markowitz等（2025），[The (in)efficacy of AI personas in deception detection experiments](https://doi.org/10.1093/joc/jqaf034)|Journal of Communication|把总体准确率、判断基率和条件响应分开检验。|已有全文证据/新核|
-|M180|Bolei Ma等（2025），[Algorithmic Fidelity of Large Language Models in Generating Synthetic German Public Opinions: A Case Study](https://doi.org/10.18653/v1/2025.acl-long.90)|Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)|连接自由文本测量链、人口分布及时间有效性。|既有全文卡|
-|BREADTH-176bff178cbb|Taewoo Kang等（2026），[Going with the Mainstream: Exploring GPT Representation of Journalistic Culture](https://doi.org/10.1177/19401612261442761)|International Journal of Press-Politics|把合成回答代表性扩展到具体职业文化。|摘要/片段|
-|BREADTH-418ff5f66deb|Alice Malmberg（2026），[Investigating the Utility of LLM-Based “Silicon Samples” in Political Science Conjoint Experiments](https://doi.org/10.1093/poq/nfag069)|PUBLIC OPINION QUARTERLY|提供实验选择层面的条件效果反证|摘要/片段|
-|BREADTH-c8e13abf1c32|周葆华等（2026），[思维链的影响：大语言模型模拟民意的实证研究](https://www.sohu.com/a/1036378362_121124803)|新闻大学|比较提示策略、群体差异与生成推理的实际效果，为中文民意模拟提供方法实证。|摘要/片段核验|
-|M050|Jared Moore等（2026），[A Model of Multi-turn Human Persuadability Using Probabilistic Belief Tracing](https://doi.org/10.48550/arXiv.2606.05330)|arXiv|把人类目标复现与策略排序对模拟器的依赖联系|既有全文卡|
-|M178|Rojin Ziaei（2026），[The Limits of Simulated Societies: How Post-Training and Survey Fine-Tuning Erase Cross-Cultural Variance](https://doi.org/10.18653/2026.aacl-long.144)|Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)|区分个体匹配、群体方差和分布距离，约束“更准更像人”。|既有全文卡|
-|SEED-20261129-03|Ashwini Ashokkumar等（2026），[Large language models can predict the results of social science experiments](https://doi.org/10.1038/s41586-026-10742-x)|Nature 656:115–122|把合成回答评价推进至实验处理效应，并明确相关性与效应量校准的分离。|摘要/片段|
-|SEED-20261129-04|Joon Sung Park等（2026），[AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion](https://doi.org/10.48550/arXiv.2411.10109)|arXiv:2411.10109v4 (preprint)|把人物资料的丰富度与个体准确度、样本统计失真分开检验，显示资料锚定的收益和行为边界。|作者稿摘要/片段|
+**24篇主体文献**
 
-### 3.4 社会模拟的建模方法与有效性（45篇）
+社会模拟被广泛用于描述具体社会系统的运行过程、预测不同情景下的发展趋势，以及比较制度安排和政策干预的潜在后果。
 
-社会模拟的理论、数据、规则、语言主体和评价过程都可以成为方法研究对象。近期研究一方面探索构模与推断方式，另一方面检验不同模拟方法能够支持的研究主张。
+这一方向涉及系统动力学、微观模拟、离散事件模拟、主体建模等不同方法，主要形成三个研究重点：
 
-- **构建与校准**：THEMP（M013）区分理论与经验在建模中的作用；M082从实验数据导出行为规则；Epstein（M063）将微观规则搜索作为逆向问题；M053/M058/M163区分拟合、识别和不确定性。
-- **主体架构与评价**：R016、R008构建生成式主体架构及反馈环境；M036/M033评价具体社会交往任务与信息结构。
-- **经验有效性及复现**：M005检验规范效应复现，M006/M021比较模拟平台与经验资料，M007检验语言和任务匹配；ODD、RAT-RS及ODD+LLM等关注透明报告、经验资料角色与可重构性。
+- **社会系统的描述与重现。** 利用现实资料构建人口、组织、城市及社会系统模型，理解其动态变化。
+- **情景推演与政策评估。** 比较不同政策、资源配置与外部冲击条件下的社会后果，识别反馈机制与非线性效应。
+- **参与式建模与社会学习。** 将社会模拟作为利益相关者共同认识复杂问题、讨论治理方案和形成决策的工具。
 
-|ID|作者／年份、论文|发表载体|研究问题／主要贡献|证据|
-|---|---|---|---|---|
-|M010|Sebastian Achter等（2022），[RAT-RS: a reporting standard for improving the documentation of data use in agent-based modelling](https://doi.org/10.1080/13645579.2022.2049511)|International Journal of Social Research Methodology|连接理论、资料、构模、校准和验证的使用角色。|既有全文卡|
-|M017|Emanuele Borgonovo等（2022），[Sensitivity analysis of agent-based models: a new protocol](https://doi.org/10.1007/s10588-021-09358-5)|Computational and Mathematical Organization Theory|将非参数程序结构纳入敏感性分析，解释模型为何生成结果|既有全文卡|
-|M058|Josie McCulloch等（2022），[Calibrating Agent-Based Models Using Uncertainty Quantification Methods](https://doi.org/10.18564/jasss.4791)|JASSS|把效率与不确定性代价纳入同一校准比较。|既有全文卡|
-|M059|Kevin Chapuis等（2022），[Generation of Synthetic Populations in Social Simulations: A Review of Methods and Practices](https://doi.org/10.18564/jasss.4762)|JASSS|把经验人口表示放回社会模拟方法基础|摘要/片段|
-|M078|Florian Kotthoff等（2022），[Calibrating Agent-Based Models of Innovation Diffusion with Gradients](https://doi.org/10.18564/jasss.4861)|JASSS|把个体采用机制与可计算梯度联结，并暴露拟合和识别的不同。|既有全文卡|
-|M082|Dino Carpentras等（2022），[Deriving an Opinion Dynamics Model from Experimental Data](https://doi.org/10.18564/jasss.4947)|JASSS|把经验微观规律转成生成宏观多样/极化的规则。|摘要/片段|
-|★ R019|Joon Sung Park等（2022），[Social Simulacra: Creating Populated Prototypes for Social Computing Systems](https://doi.org/10.1145/3526113.3545616)|UIST|2022年生成式社区原型与干预情景探索；连接后续持续互动主体架构R016。|摘要/片段核验|
-|M060|Özge Dilaver等（2023），[Unpacking a Black Box: A Conceptual Anatomy Framework for Agent-Based Social Simulation Models](https://doi.org/10.18564/jasss.4998)|JASSS|连接能动性—结构理论与模型说明。|既有全文卡|
-|M062|Nicolas Mauhe等（2023），[Social Simulation Models as Refuting Machines](https://doi.org/10.18564/jasss.5076)|JASSS|将模拟价值从拟真转向可反驳的理论后果|摘要/片段|
-|M063|Joshua M. Epstein（2023），[Inverse Generative Social Science: Backward to the Future](https://doi.org/10.18564/jasss.5083)|JASSS|将手工设计规则转为多个生成解释的搜索逆问题。|摘要/片段|
-|M084|Vittorio Nespeca等（2023），[A Methodology to Develop Agent-Based Models for Policy Support Via Qualitative Inquiry](https://doi.org/10.18564/jasss.5014)|JASSS|明确从质性证据到理论和经验模型的转译路径。|摘要/片段|
-|M088|Lux Miranda等（2023），[Evolutionary Model Discovery of Human Behavioral Factors Driving Decision-Making in Irrigation Experiments](https://doi.org/10.18564/jasss.5069)|JASSS|将理论竞争扩展为可解释行为规则空间搜索。|摘要/片段|
-|M091|Tuong Manh Vu等（2023），[Can Social Norms Explain Long-Term Trends in Alcohol Use? Insights from Inverse Generative Social Science](https://doi.org/10.18564/jasss.5077)|JASSS|将多目标结构搜索与保留时间资料及理论解释并置。|既有全文卡|
-|M093|Geeske Scholz等（2023），[Social Agents? A Systematic Review of Social Identity Formalizations](https://doi.org/10.18564/jasss.5066)|JASSS|盘点社会心理理论转译的实际难点与多种实现。|摘要/片段|
-|M100|Inês Lobo等（2023），[When "I" Becomes "We": Modelling Dynamic Identity on Autonomous Agents](https://doi.org/10.18564/jasss.5146)|JASSS|把社会身份理论转为可复用的显著性机制。|摘要/片段|
-|M111|Martin Gestefeld等（2023），[Calibrating an Opinion Dynamics Model to Empirical Opinion Distributions and Transitions](https://doi.org/10.18564/jasss.5204)|JASSS|将分布匹配与个体转变放到同一评价链，保留失败区域。|摘要/片段|
-|★ R016|Joon Sung Park等（2023），[Generative Agents: Interactive Simulacra of Human Behavior](https://doi.org/10.1145/3586183.3606763)|UIST|提出支持持续社会互动的记忆—反思—规划架构。|既有全文卡|
-|M033|Xuhui Zhou等（2024），[Is this the real life? Is this just fantasy? The Misleading Success of Simulating Social Interactions With LLMs](https://doi.org/10.18653/v1/2024.emnlp-main.1208)|Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing|揭示信息可见性会改变任务及模拟成功含义。|既有全文卡|
-|M036|Xuhui Zhou等（2024），[SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/b3075b88e583a0e98d8b24338a613060-Abstract-Conference.html)|International Conference on Learning Representations (ICLR 2024)|建立互动与多维评价的典型平台。|既有全文卡|
-|M119|Sven Banisch等（2024），[Validating Argument-Based Opinion Dynamics with Survey Experiments](https://doi.org/10.18564/jasss.5305)|JASSS|把互动规则和群体输出双层检验联系|摘要/片段核验|
-|★ R008|Navid Ghaffarzadegan等（2024），[Generative agent-based modeling: an introduction and tutorial](https://doi.org/10.1002/sdr.1761)|System Dynamics Review|明确GABM构件及可操作反馈过程，连接传统ABM和语言决策|既有全文卡|
-|★ M005|Logan Cross等（2025），[Validating Generative Agent-Based Models of Social Norm Enforcement: From Replication to Novel Predictions](https://doi.org/10.48550/arXiv.2507.22049)|arXiv|连结外部效应、组件消融和可检验新命题，保留失败。|既有全文卡|
-|M023|Sining Wang（2025），[Classifying heterogeneous cooperation in social dilemmas: experimental evidence and simulation insights](https://doi.org/10.1007/s11403-025-00451-5)|Journal of Economic Interaction and Coordination|将真人行为异质性转译为可运行规则并分析情景|既有全文卡|
-|M137|Wander Jager等（2025），[HUMAT: An Integrated Framework for Modelling Individual Motivations, Social Exchange and Network Dynamics](https://doi.org/10.18564/jasss.5611)|JASSS|整合动机、个体社会决策策略和网络影响|摘要/片段|
-|M154|Eric Dignum等（2025），[Empirically Estimating an Agent-Based Model of School Choice on Household-Level Register Data](https://doi.org/10.18564/jasss.5798)|JASSS|把家庭级资料用于似然难解ABM估计和规则比较。|摘要/片段|
-|M003|Nuno Fachada等（2026），[Can large language models implement agent-based models? An ODD-based replication study](https://doi.org/10.1016/j.ecolmodel.2026.111624)|Ecological Modelling|分离语法、运行与动力学忠实性，提供实现检验方法|既有全文卡|
-|M004|Patrick Taillandier等（2026），[From the fluency fallacy to the micro-to-macro validity gap: opportunities and pitfalls of LLMs in social simulation](https://doi.org/10.3389/frai.2026.1988865)|Frontiers in Artificial Intelligence|系统区分语言表现、行为有效性与跨层解释风险。|既有全文卡|
-|★ M006|Aleksandar Tomašević等（2026），[Towards operational validation of LLM-agent social simulations: a replicated study of a Reddit-like technology forum](https://doi.org/10.1140/epjds/s13688-026-00674-x)|EPJ Data Science|分开成功与失败维度，避免用单一有效率掩盖偏差。|已有全文证据/新核|
-|M007|Simon Münker等（2026），[Don’t Trust Generative Agents to Mimic Communication on Social Networks Unless You Benchmarked their Empirical Realism](https://doi.org/10.18653/v1/2026.eacl-long.51)|Proceedings of EACL 2026, Volume1: Long Papers|将行为组件和平台层效度分开，并保留迁移失败。|既有全文卡|
-|M008|Sneheel Sarangi等（2026），[EASE Configuration Facilitates A Reproducible Science of LLM Social Simulations](https://doi.org/10.48550/arXiv.2605.30258)|arXiv|展示动作预算、现实化提示等设计可遮蔽或改变差异|既有全文卡|
-|M013|Nanda Wijermans等（2026），[Harmonising Theory and Empirics: The THEMP Approach for Developing, Testing and Exploring Social Simulation Models](https://doi.org/10.18564/jasss.6211)|JASSS|区分characterisation与calibration，系统追踪构件选择与经验赋值。|既有全文卡|
-|★ M021|Elisa Composta等（2026），[Simulating Online Social Media Conversations on Controversial Topics Using AI Agents Calibrated on Real-World Data](https://doi.org/10.1609/icwsm.v20i1.42655)|Proceedings of the International AAAI Conference on Web and Social Media|联结生成式互动和真实资料，明确不同评价终点。|既有全文卡|
-|★ M022|Hanzhong Zhang等（2026），[Computational Multi-Agent Society Experiments: Social Modeling Framework Based on Generative Agents](https://doi.org/10.1145/3860291)|ACM Transactions on Social Computing|展示过程证据不能被主体事后回忆替代。|既有全文卡|
-|M030|T. J. Sego等（2026），[EFECT enables reliable and reproducible stochastic simulations across disciplines](https://doi.org/10.1038/s44260-026-00094-y)|npj Complexity|把分布复现和单次轨迹相同区别。|既有全文卡|
-|★ M052|Shuhan Zhang等（2026），[GPLab: A Generative Agent-Based Framework for Policy Simulation and Evaluation](https://doi.org/10.18564/jasss.5933)|JASSS|展示跨域政策模块与语言决策的系统连接。|已有全文证据/新核|
-|M053|Francesco Renzini（2026），[Assessing Parameter Identifiability in Agent-Based Models with Bayesian Amortized Inference](https://doi.org/10.18564/jasss.6393)|JASSS|将参数恢复、自一致性和经验有效性分层|已有全文证据/新核|
-|M158|Emma Von Hoene等（2026），[All Models Are Wrong, but Can They Be Useful? Lessons from COVID-19 Agent-Based Models: A Systematic Review](https://doi.org/10.18564/jasss.5937)|JASSS|用多项用途标准系统呈现方法实践缺口|摘要/片段|
-|M163|Deborah Olukan等（2026），[Heterogeneity in Agent-Based Models](https://doi.org/10.18564/jasss.5872)|JASSS|将描述真实度和可靠推断之间的权衡具体化。|摘要/片段|
-|M174|Tiancheng Hu等（2026），[SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2fc4d6a6400addda7493b9db258c34e0-Abstract-Conference.html)|International Conference on Learning Representations|统一分布比较并揭示规模、对齐、引出方式和群体条件的权衡。|既有全文卡|
-|M176|Pei Wang等（2026），[Understanding Reliability in LLM-based Human Behavior Simulation](https://doi.org/10.18653/2026.emnlp-main.1269)|Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing|分离个体准确、群体分布和人口抽样三个评价层次|既有全文卡|
-|★ R012|Gian Marco Orlando等（2026），[Validating generative agent-Based modeling in social media simulations through the lens of the friendship paradox](https://doi.org/10.1016/j.ipm.2026.104636)|Information Processing & Management|把网络层规律作为生成式模拟的评价靶点。|摘要/片段核验|
-|R015|Maik Larooij等（2026），[Validation is the central challenge for generative social simulation: a critical review of LLMs in agent-based modeling](https://doi.org/10.1007/s10462-025-11412-6)|Artificial Intelligence Review|明确内部核验与外部人类行为效度的差别。|既有全文卡|
-|R021|Justin Downes等（2026），[ODD+LLM: Specifying LLM-Agent Behavior for Reproducible Social Simulation](https://arxiv.org/abs/2611.08932)|arXiv|提出逐调用输入、提示、状态、解析和失败传播的报告约定。|既有全文卡|
-|SEED-20261129-02|Xinyi Mou等（2026），[From Individual to Society: A Survey on Social Simulation Driven by Large Language Model-based Agents](https://doi.org/10.1145/3800683)|ACM Computing Surveys 58(11), Article 280|提供跨个体到社会的术语和来源地图，便于对照不同模拟对象和评价靶点。|作者稿摘要/片段|
-|M012|Volker Grimm等（2027），[Twenty years of the ODD protocol: development, usage, extensions, and lessons learned about modelling standards development](https://doi.org/10.1016/j.envsoft.2026.107203)|Environmental Modelling & Software|区分模型描述、生命周期责任及规范功效证据|既有全文卡|
+**代表性研究**
+
+| 论文 | 发表载体 | 研究方法 | 核心发现与贡献 |
+|---|---|---|---|
+| [Marçal等（2023）](https://doi.org/10.1002/sdr.1746)：低收入住房市场的动态反馈 | System Dynamics Review | 系统动力学 | 将租金支付、驱逐、住房流动与无家可归过程纳入反馈系统，用于比较疫情期间的住房政策 |
+| [Singham等（2023）](https://doi.org/10.1371/journal.pone.0284336)：无家可归人口的住房援助 | PLOS ONE | 离散事件模拟 | 比较住房资源配置方案，揭示长期住房投资与初期庇护供给的作用 |
+| [赵汗青等（2024）](https://cjjc.ruc.edu.cn/CN/Y2024/V46/I5/133)：疫情信息怎样影响疫情演化 | 国际新闻界 | 人工社会、计算实验 | 揭示疫情信息传播与医疗资源、防控措施之间的交互及非线性效应 |
+| [Propp等（2025）](https://doi.org/10.18564/jasss.5591)：健康、收入与就业的动态模拟 | JASSS | 动态微观模拟 | 通过逐年追踪个体健康、就业和经济状态，分析医疗融资政策的长期后果 |
+| [Biré等（2025）](https://doi.org/10.18564/jasss.5617)：灌溉系统废物治理 | JASSS | ABM、参与式模拟游戏 | 将计算模型转化为农民和村庄管理者共同讨论公共资源治理的工具 |
+
+**核心问题：社会系统如何运行和演化？不同政策或干预条件会产生怎样的社会后果？**
+
+[完整文献索引：社会系统动态模拟与政策评估（24篇）](literature_index/02_SYSTEM_AND_POLICY.md)
+
+---
+
+### 3.3 人类行为与社会情境模拟
+
+**17篇主体文献**
+
+生成式人工智能拓展了计算模型对人类态度、判断、选择及社会交往行为的模拟能力。相关研究逐渐从考察模型回答是否与人类相似，转向研究模型能否再现群体差异、统计关系、社会科学实验效应及具体互动过程。
+
+主要包括：
+
+- **个体态度与行为模拟。** 考察计算主体对人类判断、价值观、态度与行为选择的表征能力。
+- **社会调查与实验模拟。** 利用合成受访者开展民意模拟、问卷调查、实验复现及处理效应预测。
+- **人际互动与社会情境模拟。** 在具体社会情境中模拟信任、说服、合作与协商等人际交往过程。
+
+**代表性研究**
+
+| 论文 | 发表载体 | 研究方法 | 核心发现与贡献 |
+|---|---|---|---|
+| [Argyle等（2023）](https://doi.org/10.1017/pan.2023.2)：硅基样本 | Political Analysis | LLM人口属性条件化、真人调查比较 | 提出硅基抽样与算法保真度，探索利用LLM模拟不同人口群体的政治态度 |
+| [Bisbee等（2024）](https://doi.org/10.1017/pan.2024.5)：合成调查的统计推断风险 | Political Analysis | 合成受访者与真实调查比较 | 合成样本的均值可能接近真人样本，但方差、变量关系及跨时间稳定性仍存在差异 |
+| [Xie等（2024）](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1cb57fcf7ff3f6d37eebae5becc9ea6d-Abstract-Conference.html)：LLM能否模拟人类信任行为 | NeurIPS | 信任博弈、真人实验比较 | LLM能够复现部分人类信任行为的方向性规律，但行为效应幅度存在差异 |
+| [Markowitz与Levine（2025）](https://doi.org/10.1093/joc/jqaf034)：AI角色的欺骗判断 | Journal of Communication | 12项研究、AI persona、历史真人实验比较 | AI角色在不同情境中表现出真假判断偏向，揭示总体准确率与条件化行为之间的差别 |
+| [Ashokkumar等（2026）](https://doi.org/10.1038/s41586-026-10742-x)：LLM预测社会科学实验结果 | Nature | 70项调查实验、469个处理效应比较 | LLM能够预测部分社会科学实验效应，但系统性高估效应大小 |
+
+**核心问题：计算主体能够在多大程度上模拟人类行为？这种模拟可以承担哪些社会科学研究任务？**
+
+[完整文献索引：人类行为与社会情境模拟（17篇）](literature_index/03_HUMAN_BEHAVIOR.md)
+
+---
+
+### 3.4 社会模拟的建模方法与有效性
+
+**45篇主体文献**
+
+随着社会模拟的应用范围不断扩大，研究者开始更加系统地关注理论如何转化为计算模型、经验资料如何约束模拟过程，以及模拟结果能够支持怎样的科学解释。
+
+相关研究主要围绕四个方面展开：
+
+- **理论转译与模型构建：** 社会理论如何转化为主体行为规则、互动机制与系统结构。
+- **经验驱动与参数校准：** 如何利用实际资料确定模型构件、估计行为参数及比较竞争性模型。
+- **模型检验与经验效度：** 如何评价微观行为、互动过程及宏观结果与真实社会的对应关系。
+- **可复现性与研究规范：** 如何完整报告模型设定、实验条件、数据来源及验证过程。
+
+**代表性研究**
+
+| 论文 | 发表载体 | 研究方法 | 核心发现与贡献 |
+|---|---|---|---|
+| [Epstein（2023）](https://doi.org/10.18564/jasss.5083)：逆向生成式社会科学 | JASSS | 逆向建模、进化计算 | 从待解释的宏观现象出发，搜索能够生成该现象的不同微观行为规则 |
+| [Banisch与Shamon（2024）](https://doi.org/10.18564/jasss.5305)：利用调查实验验证意见动力学 | JASSS | 调查实验、ABM、微观与宏观比较 | 将真人论据接触后的意见变化与群体分布共同纳入模型校准和检验 |
+| [Wijermans等（2026）](https://doi.org/10.18564/jasss.6211)：THEMP建模方法 | JASSS | 理论与经验结合的建模框架 | 区分经验资料在模型构件选择与参数赋值中的作用，建立更系统的理论建模流程 |
+| [Renzini（2026）](https://doi.org/10.18564/jasss.6393)：ABM参数可识别性 | JASSS | 贝叶斯推断、合成数据实验 | 即使模型能够较好拟合观测轨迹，部分参数仍可能难以准确识别，揭示拟合与机制识别的区别 |
+| [Tomašević等（2026）](https://doi.org/10.1140/epjds/s13688-026-00674-x)：生成式论坛的经验验证 | EPJ Data Science | LLM多智能体、真实论坛数据比较 | 模拟论坛与真实论坛在总体活动规模上可能接近，但在参与集中度、网络结构和内容特征上存在差异 |
+
+**核心问题：社会模拟如何获得可信的理论解释力与经验有效性？**
+
+[完整文献索引：建模方法与有效性（45篇）](literature_index/04_METHOD_AND_VALIDATION.md)
+
+---
+
+### 3.5 小结：社会模拟的四种研究目的
+
+| 研究方向 | 主要解决的问题 | 社会模拟承担的角色 |
+|---|---|---|
+| 理论建模与机制解释 | 社会现象为什么发生？ | 理论探索与机制解释工具 |
+| 社会系统动态模拟与政策评估 | 社会系统如何变化？干预会带来什么后果？ | 系统认识与决策支持工具 |
+| 人类行为与社会情境模拟 | 计算主体能够模拟哪些人类行为？ | 行为表征与社会科学实验工具 |
+| 建模方法与有效性 | 如何建立可信的社会模拟？ | 方法论研究对象 |
+
+生成式人工智能的引入，使社会模拟能够更加丰富地表示人类语言、认知决策与社会交往行为，也推动研究者重新思考理论机制、经验有效性与模型设定之间的关系。
+
+其中，**LLM多智能体互动与群体演化**尤其值得关注：它延续了传统社会模拟对于社会影响、群体行为和宏观演化的研究，同时将信息生成、传播内容、意见表达与社会关系纳入更加具体的互动过程。
 
 ## 四、不同发表共同体关注怎样的研究贡献？
 
