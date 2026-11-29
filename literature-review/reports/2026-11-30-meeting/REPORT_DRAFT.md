@@ -4,9 +4,9 @@
 
 汇报日期：2026年11月30日  
 材料更新至：2026年11月29日  
-版本：工作稿 v0.3
+版本：工作稿 v0.4
 
-> 第1节已确定；第2节为待讨论初稿。第0节及其余章节逐一完善。[写作与续接指引](CONTINUATION_GUIDE.md)
+> 第1节沿用用户定稿；第2节按最新讨论整合进本主稿（可继续细节修订）。下一步进入第3节。[写作与续接指引](CONTINUATION_GUIDE.md)
 
 ## 0. 本次汇报要回答的问题
 
@@ -18,43 +18,70 @@
 
 ## 二、社会模拟的总体图景
 
-### 2.1 基本认识
+### 2.1 社会模拟的定义与主要建模方式
 
-**社会模拟通过可运行的计算模型表示社会过程，研究行为、互动、制度与环境如何共同影响社会结果。** 主要用途包括解释机制、检验理论推论、比较情景与探索政策后果。其中，基于主体的建模（ABM）尤其关注微观行动与互动如何形成群体现象。[概念框架：Dilaver与Gilbert，2023](https://www.jasss.org/26/1/4.html)
+**社会模拟是通过构建并运行社会系统或社会过程的计算模型，开展虚拟实验与情景分析，以理解社会现象及其可能变化的一类研究方法**（Cioffi-Revilla，2017）。其研究范围涵盖个体、群体、组织与制度等不同层次，既可以模拟社会系统的整体变化，也可以表示行动者的行为与互动（Gilbert & Troitzsch，2005）。
 
-### 2.2 主要方法路线
+随着计算社会科学的发展，社会模拟成为研究复杂社会系统的重要方法。通过将社会现象转化为可运行的计算模型，研究者能够分析个体行为与社会互动的动态过程、探索群体演化规律，并比较不同环境条件、制度安排与干预措施可能产生的结果（朴景华等，2025）。
 
-|方法路线|怎样表示社会过程|常见研究用途|
+**主要建模方式。** Gilbert与Troitzsch（2005）在《Simulation for the Social Scientist》中系统介绍了系统动力学、微观模拟、元胞自动机和多主体模型等方法。结合不同方法的建模特点，可归纳为以下几种常见方式：
+
+| 建模方式 | 基本做法 | 主要适用情形 |
 |---|---|---|
-|**基于主体的建模（ABM）**|设置具有不同属性与行为规则的主体，让其在环境中互动|合作、规范、组织行为与集体结果|
-|**网络、演化博弈与意见动力学**|描述关系结构、策略选择和意见更新|扩散、协调、合作与意见分化|
-|**系统动力学**|用存量、流量、反馈和时滞表示系统变化|资源配置、长期政策与风险演化|
-|**微观模拟**|跟踪个人或家庭属性及状态变化|人口、迁移与政策分配后果|
-|**混合与耦合模拟**|连接不同模型及其所描述的过程|经济—能源—环境等跨系统问题|
+| **系统动力学**（System Dynamics，SD） | 通过存量、流量、反馈回路及时间延迟，描述社会系统中变量之间的动态关系 | 研究系统整体变化、反馈机制与长期演化趋势 |
+| **基于主体的建模**（Agent-based Modeling，ABM） | 为个体、群体或组织设置异质属性与行为规则，通过主体之间以及主体与环境之间的互动，模拟宏观社会现象的形成 | 研究异质个体行为、社会互动与群体涌现机制 |
+| **微观模拟**（Microsimulation） | 以个体或家庭等微观单位为基础，根据状态转移、统计模型或政策规则，推演个体状态及总体分布的变化 | 研究人口与个体状态变化、群体差异及政策的分配影响 |
+| **其他模拟方式** | 包括以事件驱动系统状态变化的离散事件模拟、基于局部邻域规则的元胞自动机，以及结合多种方法的混合模拟 | 研究服务流程、空间变化、资源配置和跨系统动态过程 |
 
-这些路线可以组合。**LLM为主体的行为生成提供了新的方式**：将自然语言交流、记忆、计划和情境判断纳入ABM，与既有规则共同构成模拟过程。[生成式ABM综述：Larooij与Törnberg，2025](https://doi.org/10.1007/s10462-025-11412-6)
+上述归纳服务于社会科学方法介绍，方法之间可以交叉、组合，属于**有文献依据的说明性分类**，并非互斥、穷尽的统一标准（Gilbert & Troitzsch，2005；Macal & North，2010）。
 
-### 2.3 主要研究问题
+**案例：地铁票价上涨如何影响公众意见？** 假设某市拟将地铁起步价由3元上调至4元，引发支持、反对和观望等不同意见。研究者希望了解公众态度及讨论过程如何变化。不同方法可以这样展开：
 
-|研究方向|主要关心的问题|
-|---|---|
-|**合作、制度与社会结构**|信任与规范如何形成？制度安排怎样影响合作和不平等？|
-|**经济、组织与公共政策**|市场与组织怎样运行？政策怎样影响不同群体及资源分配？|
-|**城市、人口与空间行为**|个体活动、迁移与人口变化怎样形成城市和区域格局？|
-|**环境、资源与转型**|公共资源怎样治理？气候与能源政策怎样影响社会经济系统？|
-|**健康、风险与应急**|行为与接触怎样影响风险传播？干预与医疗资源怎样协同？|
-|**传播与公共讨论**|意见如何形成和表达？信息、关系与传播环境怎样影响群体过程？|
+- **系统动力学（SD）：** 将公众分为支持、反对、观望三类，设置初始比例和态度转变速率，建立媒体报道、公众关注与意见变化之间的反馈关系。模拟政策公布后30天的变化，比较政府及时解释与延迟回应两种情景，**得到不同条件下总体支持率、反对率的变化曲线**。
+- **基于主体的建模（ABM）：** 创建1000名具有不同收入、出行频率、初始立场和社交关系的模拟用户，让他们每天接触信息、讨论并更新意见。比较同质群体交流与跨立场交流两种网络条件，**观察个体互动如何形成意见趋同、分化或极化，以及这些群体结果依赖哪些互动机制**。
+- **微观模拟（Microsimulation）：** 根据调查数据构建1000名具有不同人口属性的模拟居民，依据各类人群的态度转变概率，推演票价调整或补贴政策后的意见变化，**得到不同收入、年龄和出行群体的支持率及态度转变分布**。
+- **其他模拟方式：** 离散事件模拟可模拟公众意见提交、审核和政府回应的工作流程，分析处理时间及资源瓶颈；元胞自动机可将城市划分为空间网格，根据邻近区域意见状态的更新规则，**模拟不同立场在城市空间中的扩散与聚集**。
 
-*以上按研究问题归纳，具体应用与原始来源见[领域地图](../../SOCIAL_SIMULATION_FIELD_MAP.md)及[代表文献表](../../data/social_simulation_field_sources.csv)。*
+*注：以上为解释建模差别的假想研究，初始人数、条件与模型规则均为示意，未开展实际模拟。*
 
-### 2.4 近期值得关注的发展
+社会模拟可用于理论探索、机制解释、经验描述、预测与社会学习等不同目的。模型的构建与评价方式需要与其具体研究目的相匹配（Edmonds等，2019）。
 
-从本次整理的代表研究中，可以看到四个方向：
+### 2.2 大语言模型对社会模拟方法的拓展
 
-- **理论与经验资料结合。** 将行为理论与实验、调查等资料共同用于构建和校准模型。例如，JASSS（2022）的公共资源模型用实验资料研究不平等、信任与沟通对合作的作用。[论文](https://www.jasss.org/25/4/3.html)
-- **模型之间的耦合。** 将多个系统连接起来研究政策传导。例如，Communications Earth & Environment（2026）将能源与宏观金融模型结合，考察转型情景中的就业、通胀与分配风险。[论文](https://www.nature.com/articles/s43247-026-03209-4)
-- **语言主体扩展行为表示。** 计算机与NLP相关研究将自然语言互动、记忆和计划引入模拟，为论辩、协商与情境化决策提供新的表示方式。[综述](https://doi.org/10.1007/s10462-025-11412-6)
-- **评价更加关注经验对应。** 将模拟与真实社会过程进行多维比较。例如，EPJ Data Science（2026）的论坛研究同时比较活动、互动网络与文本特征，呈现模型的匹配表现和系统差异。[论文](https://doi.org/10.1140/epjds/s13688-026-00674-x)
+传统社会模拟通常依靠研究者设定的行为规则、参数化模型或统计关系描述个体行为。大语言模型为主体提供了语言理解、角色扮演、情境推理和行为生成能力，使研究者能够模拟不同人群的行为反应，也能够构建具有记忆和持续互动能力的社会智能体（Gao等，2024；朴景华等，2025）。
+
+Mou等（2026）在 *ACM Computing Surveys* 发表的综述 *From Individual to Society: A Survey on Social Simulation Driven by Large Language Model-based Agents* 中，依据模拟对象和研究目标，将LLM驱动的模拟划分为**个体模拟（Individual Simulation）、情境模拟（Scenario Simulation）和社会模拟（Society Simulation）**三个方向。
+
+**主要研究方向与代表文献**
+
+| 研究方向 | 主要做法与研究问题 | 代表研究及具体研究点 |
+|---|---|---|
+| **个体模拟**（Individual Simulation） | 依照个人画像、人口特征和情境信息生成态度、判断与行为反应，关注合成受访者与真实人类结果的对应关系 | **Argyle等（2023），*Political Analysis***：提出 *Silicon Sampling*，让GPT-3在不同人口背景条件下生成政治态度回答，检验其与真实受访者群体分布的一致性。**Ashokkumar等（2026），*Nature***：整理70项预注册调查实验，用LLM模拟受访者面对实验刺激的反应并预测处理效应，比较其与真实实验结果的对应程度。 |
+| **情境模拟**（Scenario Simulation） | 在指定社会或任务情境中组织多个智能体进行角色扮演、协商、合作或竞争，关注交互和任务完成能力 | **Li等（2023），NeurIPS**：提出CAMEL，通过角色扮演与自动对话探索语言智能体的合作及任务完成。**Zhou等（2024），ICLR**：提出SOTOPIA，在多种社交情境中模拟智能体和人类的互动，评价其社会智能、交往表现与目标完成能力。 |
+| **社会模拟**（Society Simulation） | 构建具有差异化属性和社会关系的智能体群体，通过持续互动与环境反馈，研究群体行为和社会系统演化 | **Park等（2023），ACM UIST**：提出Generative Agents，将记忆、反思和规划整合进智能体，在25个角色组成的虚拟小镇中模拟日常活动与社交互动。**Ghaffarzadegan等（2024），*System Dynamics Review***：提出生成式主体建模（GABM），通过LLM生成办公室成员对着装的选择，演示群体规范如何扩散。**Chuang等（2024），NAACL Findings**：构建LLM主体网络开展意见演化模拟，发现模型自身的准确性偏好容易推动共识，而引入确认偏误后出现意见分化。 |
+
+*分类来源：Mou等（2026）。合成受访者侧重个体反应，情境模拟侧重具体场景的多主体协作，社会模拟侧重社会互动及群体演化；三类并非严格互斥。*
+
+大模型还可辅助模型开发、规则构建与分析，或与传统模拟方法结合。这些属于**跨越上述研究方向的技术实现方式**，不作为与三种模拟对象并列的第四类（Ghaffarzadegan等，2024）。
+
+**近期研究进一步关注的议题**包括：个体模拟与真实人群反应的一致性、语言智能体的记忆和持续互动能力、群体结果的生成机制，以及提示词、模型固有偏好和实验设定对结果的影响（Argyle等，2023；Park等，2023；Chuang等，2024；Larooij & Törnberg，2025）。
+
+### 2.3 主要学科应用与研究问题
+
+社会模拟具有跨学科的应用基础。经济学、社会学、心理学、公共政策、新闻传播学及计算机科学等领域，围绕各自的理论问题使用计算模拟方法，研究个体行为、群体互动、组织运行与社会系统演化。
+
+| 学科或领域 | 主要关注的问题 | 代表研究与发表场所 |
+|---|---|---|
+| **经济学与金融学** | 市场运行、宏观经济波动、金融风险，以及异质个体行为产生的经济结果 | **Axtell与Farmer（2025）**综述ABM在经济与金融领域的应用，涵盖市场、劳动力、宏观经济等，发表于 *Journal of Economic Literature*。 |
+| **社会学** | 个体行为与社会结构的关系、群体分化、社会不平等的形成和维持 | **Goldhaber等（2023）**通过模拟教师离职、流动和招聘，分析教师质量差距的形成，发表于 *Social Science Research*。 |
+| **心理学，尤其社会心理学** | 社会影响、群体决策、集体记忆，以及群体状态的持续与改变 | **Sznajd-Weron等（2024）**利用主体模型讨论社会滞后现象，解释外部条件变化后群体状态为何仍可能持续，发表于 *Perspectives on Psychological Science*。 |
+| **公共政策与公共管理** | 政策调整对不同群体的影响、分配后果与方案评估 | **Toder（2024）**梳理微观模拟在美国税收政策制定中的应用，发表于 *International Journal of Microsimulation*。 |
+| **新闻传播学** | 意见形成、社会影响、媒介使用、组织传播及传播过程中的集体结果 | **Foote等（2024）**用ABM研究企业社交媒体的使用动机和使用过程，发表于 *Human Communication Research*；**Pogson与Nicholls（2024）**模拟观点多样性、新信息和少数群体对意见形成的影响，发表于 *Computational Communication Research*。 |
+| **计算机、人工智能与人机交互** | 智能体架构、记忆与决策、社会交互能力、模拟环境与评测方法 | **Park等（2023）**的Generative Agents发表于ACM UIST；**Zhou等（2024）**的SOTOPIA发表于ICLR。 |
+
+不同学科的研究侧重有所差异：经济学与社会学重视微观行为和宏观结构之间的关系，心理学关注决策与社会影响，公共政策侧重条件情景和分配后果，计算机与人工智能领域则推动行为生成、系统架构和评价工具发展。
+
+**新闻传播学已有明确的社会模拟研究传统。** *Communication Methods and Measures* 在2021年组织了主体建模专题，讨论意义形成、政治讨论、信息扩散、媒介使用与社会影响等问题，强调通过计算模型将传播理论形式化并探索传播现象的生成机制（Waldherr、Hilbert & González-Bailón，2021）。
 
 ## 3. 社会模拟在新闻传播研究中的位置
 
@@ -137,12 +164,37 @@
 
 ### C.3 正文参考文献
 
-<!-- 第二节：定义、方法与代表研究的来源。后续随新增正文增补。 -->
+**社会模拟定义与方法**
 
-- Dilaver, Ö., & Gilbert, N. (2023). [Unpacking a Black Box: A Conceptual Anatomy Framework for Agent-Based Social Simulation Models](https://www.jasss.org/26/1/4.html). *Journal of Artificial Societies and Social Simulation, 26*(1), 4.
-- Janssen, M. A., DeCaro, D., & Lee, A. (2022). [An Agent-Based Model of the Interaction Between Inequality, Trust, and Communication in Common Pool Experiments](https://www.jasss.org/25/4/3.html). *Journal of Artificial Societies and Social Simulation, 25*(4), 3.
-- Fierro et al. (2026). [Safeguarding macro-financial stability under carbon pricing and rapid energy transition](https://www.nature.com/articles/s43247-026-03209-4). *Communications Earth & Environment, 7*, 482.
-- Tomašević et al. (2026). [Towards operational validation of LLM-agent social simulations: a replicated study of a Reddit-like technology forum](https://doi.org/10.1140/epjds/s13688-026-00674-x). *EPJ Data Science, 15*, 72.
-- Larooij, M., & Törnberg, P. (2025，2026卷年). [Validation is the central challenge for generative social simulation: a critical review of LLMs in agent-based modeling](https://doi.org/10.1007/s10462-025-11412-6). *Artificial Intelligence Review, 59*, 15.
-- Green et al. (2024). [Using system dynamics to support a functional exercise for pandemic preparedness and response](https://doi.org/10.1002/sdr.1786). *System Dynamics Review*.
-- Løkken et al. (2025). [Microsimulation of multi-regional population projections with immigrant characteristics](https://www.ssb.no/en/befolkning/befolkningsframskrivinger/artikler/microsimulation-of-multi-regional-population-projections-with-immigrant-characteristics). *Statistics Norway, Documents 2025/40*. 机构技术报告。
+- Cioffi-Revilla, C.（2017）. *Introduction to Computational Social Science: Principles and Applications*. Springer. https://link.springer.com/book/10.1007/978-3-319-50131-4
+- Gilbert, N., & Troitzsch, K. G.（2005）. *Simulation for the Social Scientist* (2nd ed.). Open University Press. https://cress.soc.surrey.ac.uk/s4ss/S4SS-sample-chapter.pdf
+- Macal, C. M., & North, M. J.（2010）. *Tutorial on Agent-Based Modelling and Simulation*. *Journal of Simulation*. https://doi.org/10.1057/jos.2010.3
+- Edmonds, B., et al.（2019）. *Different Modelling Purposes*. *JASSS*, 22(3), 6. https://www.jasss.org/22/3/6.html
+- 朴景华等（2025）。《大型社会模拟器：前沿与展望》。《系统仿真学报》，37(7)，1770–1790。DOI：10.16182/j.issn1004731x.joss.25-0135
+
+**大模型与社会模拟**
+
+- Mou, X., et al.（2026）. *From Individual to Society: A Survey on Social Simulation Driven by Large Language Model-based Agents*. *ACM Computing Surveys*. https://doi.org/10.1145/3800683
+- Argyle, L. P., et al.（2023）. *Out of One, Many: Using Language Models to Simulate Human Samples*. *Political Analysis*. https://doi.org/10.1017/PAN.2023.2
+- Ashokkumar, A., et al.（2026）. *Large Language Models Can Predict the Results of Social Science Experiments*. *Nature*. https://www.nature.com/articles/s41586-026-10742-x
+- Li, G., et al.（2023）. *CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society*. NeurIPS. https://proceedings.neurips.cc/paper/2023/hash/a3621ee907def47c1b952ade25c67698-Abstract-Conference.html
+- Zhou, X., et al.（2024）. *SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents*. ICLR. https://proceedings.iclr.cc/paper_files/paper/2024/hash/b3075b88e583a0e98d8b24338a613060-Abstract-Conference.html
+- Park, J. S., et al.（2023）. *Generative Agents: Interactive Simulacra of Human Behavior*. UIST. https://doi.org/10.1145/3586183.3606763
+- Ghaffarzadegan, N., et al.（2024）. *Generative Agent-based Modeling: An Introduction and Tutorial*. *System Dynamics Review*. https://doi.org/10.1002/sdr.1761
+- Chuang, Y.-S., et al.（2024）. *Simulating Opinion Dynamics with Networks of LLM-based Agents*. Findings of NAACL. https://aclanthology.org/2024.findings-naacl.211/
+- Gao, C., et al.（2024）. *Large Language Models Empowered Agent-Based Modeling and Simulation: A Survey and Perspectives*. *Humanities and Social Sciences Communications*. https://www.nature.com/articles/s41599-024-03611-3
+- Larooij, M., & Törnberg, P.（2025年在线／2026年卷期）. *Validation is the Central Challenge for Generative Social Simulation*. *Artificial Intelligence Review*. https://doi.org/10.1007/s10462-025-11412-6
+
+**跨学科应用与传播学入口**
+
+- Axtell, R. L., & Farmer, J. D.（2025）. *Agent-Based Modeling in Economics and Finance: Past, Present, and Future*. *Journal of Economic Literature*. https://doi.org/10.1257/jel.20221319
+- Goldhaber, D., et al.（2023）. *How Did It Get This Way? Disentangling the Sources of Teacher Quality Gaps Through Agent-Based Modeling*. *Social Science Research*. https://doi.org/10.1016/j.ssresearch.2023.102941
+- Sznajd-Weron, K., et al.（2024）. *Toward Understanding of the Social Hysteresis: Insights From Agent-Based Modeling*. *Perspectives on Psychological Science*. https://doi.org/10.1177/17456916231195361
+- Toder, E.（2024）. *The Use of Microsimulation Models to Inform US Tax Policymaking*. *International Journal of Microsimulation*. https://microsimulation.pub/articles/00314
+- Foote, J., et al.（2024）. *Motivations to Use Multifunctional Public Goods in Organizations*. *Human Communication Research*. https://doi.org/10.1093/hcr/hqad029
+- Pogson, M., & Nicholls, T.（2024）. *Agent-Based Modeling of Diversity, New Information and Minority Groups in Opinion Formation*. *Computational Communication Research*. https://doi.org/10.5117/CCR2024.1.3.POGS
+- Waldherr, A., Hilbert, M., & González-Bailón, S.（2021）. *Worlds of Agents: Prospects of Agent-Based Modeling for Communication Research*. *Communication Methods and Measures*. https://doi.org/10.1080/19312458.2021.1986478
+
+### C.4 方法论讨论记录
+
+- [涌现、模型设定与理论验证：完整讨论笔记](EMERGENCE_AND_VALIDATION_DISCUSSION_2026-11-29.md)。用于后续第6节的机制解释、条件设定、结果验证与研究证据讨论；与第2节正文分开保存。
