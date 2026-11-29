@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-29",
+  "baseline_commit": "1011fa51f5bbd74d209bfb9eee71ff5e298777b9",
+  "records": 22,
+  "baseline_A": 13,
+  "baseline_B": 9,
+  "method_confirmed_minimum_evidence": 19,
+  "title_supported_abstract_pending": 3,
+  "core_inclusion_changed": false,
+  "scope": "六项最小证据处置；确认方法存在不等于六字段全部已知、通过验证或完成全文阅读"
+}

@@ -1,0 +1,25 @@
+{
+  "source_url": "https://mp.weixin.qq.com/s/_dQTdTHK2qbhzkUbkJe0qQ",
+  "publication_date": "2026-10-28",
+  "image_records": [
+    {
+      "index": 3,
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/QrE1A1tpsqPUyYHI25nWQncbfWb1cEt1UQ5lH0kuhEEgorQibBEMBF3oNd8UaRdGcYEFGejJrI0drFpvLaDbXBLqc10bOmibFDOBHpUeXnrnU/640?wx_fmt=jpeg&from=appmsg",
+      "status": 200,
+      "bytes": 183091,
+      "sha256": "6ee14f4dee29ccf5b3b22562c55d883a6b16ee2df0fbaeb0633ec6fa7ab18eab",
+      "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\modern10_extra\\image_3.jpg"
+    },
+    {
+      "index": 4,
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/QrE1A1tpsqNRiaeW7NjMahypgPMqnibib7fuicOQkewhjbjtP5KuDAdpsdA7biccHyghJIic9e55atgiaRVicowuSSXfibvHjdVrPJmIT9hkClJePSEM/640?wx_fmt=jpeg&from=appmsg",
+      "status": 200,
+      "bytes": 194452,
+      "sha256": "53c60fc8d45616087640f048caea6803782683a3469e78b22820186fc6562129",
+      "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\modern10_extra\\image_4.jpg"
+    }
+  ],
+  "records_transcribed": 16,
+  "actual_reading": "Viewed image_3.jpg and image_4.jpg; titles/start pages, not article abstracts or bodies",
+  "scope": "Two readable contents images; two author names explicitly unresolved; no claim about covers/inserts"
+}

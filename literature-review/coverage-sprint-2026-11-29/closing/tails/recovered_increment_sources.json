@@ -1,0 +1,102 @@
+[
+  {
+    "venue_id": "CNJ007",
+    "issue": "2026#2",
+    "source_url": "https://www.cqvip.com/journal/8720471/8720471",
+    "expected_count": 8,
+    "retrieved_count": 8,
+    "source_issue_set_complete": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_vip_issue2.state.json",
+    "sha256": "cf727e61ee2c158250cc3652001fe5f158928d0960f2baf3706692f99bc79f0b"
+  },
+  {
+    "venue_id": "CNJ007",
+    "issue": "2026#3",
+    "source_url": "https://www.cqvip.com/journal/8732038/8732038",
+    "expected_count": 8,
+    "retrieved_count": 8,
+    "source_issue_set_complete": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_vip_issue3.state.json",
+    "sha256": "7309dd46ba1b65cff18a7df9343d4f8591982f8781718dee7b5c5cd832d15f37"
+  },
+  {
+    "venue_id": "CNJ007",
+    "issue": "2026#4",
+    "source_url": "https://www.cqvip.com/journal/8744601/8744601",
+    "expected_count": 8,
+    "retrieved_count": 8,
+    "source_issue_set_complete": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_vip_issue4.state.json",
+    "sha256": "db84f9fc8d615e3cacd860ea2a3bd81fbc5ce0beb004ff2d2587744b43548532"
+  },
+  {
+    "venue_id": "CNJ007",
+    "issue": "2026#5",
+    "source_url": "https://www.cqvip.com/journal/8752735/8752735",
+    "expected_count": 8,
+    "retrieved_count": 8,
+    "source_issue_set_complete": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_vip_issue5.state.json",
+    "sha256": "7556a6caaa36acfcc64dc2bdbeabd584242934c9e119e7fc83cd981b0c94ab61"
+  },
+  {
+    "venue_id": "CNJ007",
+    "issue": "2026#6",
+    "source_url": "https://www.cqvip.com/journal/8756892/8756892",
+    "expected_count": 9,
+    "retrieved_count": 9,
+    "source_issue_set_complete": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_vip_issue6.state.json",
+    "sha256": "17fb9518257bbd8a294f1b30a0f1783006d6f99cfc4f473f221e264b56bfaf12"
+  },
+  {
+    "venue_id": "CNJ007",
+    "issue": "2026#7",
+    "source_url": "https://www.cqvip.com/journal/None/8765665",
+    "expected_count": 10,
+    "retrieved_count": 10,
+    "source_issue_set_complete": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_vip.state.json",
+    "sha256": "b2b3a409689be5b461c79563c4febb8fe2421f6b979355c35b705909c0fdd1a4"
+  },
+  {
+    "venue_id": "CNJ004",
+    "issue": "2026#5",
+    "source_url": "https://www.cqvip.com/journal/None/8771098",
+    "expected_count": 13,
+    "retrieved_count": 13,
+    "source_issue_set_complete": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ004_vip_extra.state.json",
+    "sha256": "b919a12bc34d09953f78b740b56bc2a0958d5ea0807b3307355639b421d2c8ca"
+  },
+  {
+    "venue_id": "CNJ011",
+    "issue": "2026#9",
+    "source_url": "https://www.cqvip.com/journal/None/8770265",
+    "expected_count": 16,
+    "retrieved_count": 16,
+    "source_issue_set_complete": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ011_vip_extra.state.json",
+    "sha256": "21280a39b8e75204d569e97a7f99441d2f2d9b2518d1a8f8a2eced3bcff5a1ba"
+  },
+  {
+    "venue_id": "CNJ019",
+    "issue": "2026#12",
+    "source_url": "https://www.cqvip.com/journal/None/8769770",
+    "expected_count": 13,
+    "retrieved_count": 13,
+    "source_issue_set_complete": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ019_vip_extra.state.json",
+    "sha256": "5d89c2dd7edd76276cac1d1dd1aca5bc99e81d1317eebe6f44de822107d41de8"
+  },
+  {
+    "venue_id": "CNJ008",
+    "issue": "2026#9",
+    "source_url": "https://www.cqvip.com/journal/None/8763746",
+    "expected_count": 32,
+    "retrieved_count": 20,
+    "source_issue_set_complete": false,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ008_vip.state.json",
+    "sha256": "b737a055a45942a9a6f5851e56ab1dbea450bfbe972e03f77788552e5bcdb236"
+  }
+]

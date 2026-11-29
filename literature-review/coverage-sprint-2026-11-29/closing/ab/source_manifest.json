@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-29",
+  "scope": "A13+B9 minimum evidence only; no parameter/code/supplement/replication audit",
+  "cache_sources": [
+    {
+      "file": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_ab\\crossref_target_abstracts.json",
+      "bytes": 19476,
+      "sha256": "7f6d7c4bbe56a502911802d61e339b1963c0786ff3eb71d9ab14914dee3250bc",
+      "source": "Extracted from existing current-run raw metadata; not a new retrieval"
+    },
+    {
+      "file": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_ab\\chinese_targets.json",
+      "bytes": 10657,
+      "sha256": "679d6b3e19e911e1b28490ab6de3c107ac1cedd479a73e92197cd572f783d8f7",
+      "source": "Extracted from existing current-run raw metadata; not a new retrieval"
+    }
+  ],
+  "new_public_acquisition": [
+    {
+      "id": "TPC_author",
+      "url": "https://www.pleger.cl/cv-pleger/papers/lopezAl-TPC2023.pdf",
+      "status": 200,
+      "bytes": 3208444,
+      "sha256": "f21b8c6fcc2fb1541ad5acf276b2de80652316974eb5099505ac13a80569251e"
+    },
+    {
+      "id": "TPC_official_abstract",
+      "url": "https://procomm.ieee.org/wp-content/uploads/2023/09/Lopez-et-al.pdf",
+      "status": 200,
+      "bytes": 178897,
+      "sha256": "6a84b6c492e324caf95e7b5d968bbfe65cf653142d3d16b91308a1d3090d43ca"
+    }
+  ],
+  "pending_primary_abstract_attempts": [
+    {
+      "id": "CN002_nssd",
+      "url": "https://m.ncpssd.cn/Literature/articleinfo?id=XWDX2022012007&type=journalArticle&nav=1&langType=1",
+      "status": 200,
+      "bytes": 21476,
+      "sha256": "9edee9b9c9501b3dac6822bd6f54d63838c0f628b6a8723a36773a309ce4361a",
+      "contains_title": false,
+      "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_ab\\CN002_nssd.html"
+    },
+    {
+      "id": "sugar_nssd",
+      "url": "https://m.ncpssd.cn/Literature/articleinfo?id=XDCBZGCMDXXB2023006009&synUpdateType=&type=journalArticle&nav=1&langType=1",
+      "status": 200,
+      "bytes": 21484,
+      "sha256": "ca1f964bf13f4a531c9cb363c5ddeb12e85fb5ba9bb3571f4f5789a16b92b198",
+      "contains_title": false,
+      "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_ab\\sugar_nssd.html"
+    },
+    {
+      "id": "cot_nssd",
+      "url": "https://m.ncpssd.cn/Literature/articleinfo?id=XWDX2026004001&type=journalArticle&nav=1&langType=1",
+      "status": 200,
+      "bytes": 21476,
+      "sha256": "d71ecdd8c7fc9f760fbaf63a0cf93a8ad5438abc09ef8520efb8d45b16c67b47",
+      "contains_title": false,
+      "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_ab\\cot_nssd.html"
+    },
+    {
+      "id": "sugar_author",
+      "url": "https://faculty.csu.edu.cn/yilong/zh_CN/lwcg/90406/content/50189.htm",
+      "status": 200,
+      "bytes": 16370,
+      "sha256": "30cf6e50f796b121907fb655c9030e10cefa8bd7add19917d14d9a381b413a94",
+      "contains_title": true,
+      "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_ab\\sugar_author.html"
+    }
+  ],
+  "primary_web_reading": [
+    {
+      "url": "https://www.tandfonline.com/doi/full/10.1080/1369118X.2026.2695177",
+      "read_scope": "Official indexed/readable §2.1 model overview, no full-paper audit"
+    },
+    {
+      "url": "https://durham-repository.worktribe.com/output/5825240",
+      "read_scope": "Institutional abstract and publication identity"
+    }
+  ],
+  "not_used_as_primary_evidence": [
+    {
+      "title": "新闻大学2026年第4期转载摘要",
+      "url": "https://www.sohu.com/a/1036378362_121124803",
+      "reason": "第三方转载；不能替代正式摘要确认思维链研究细节"
+    },
+    {
+      "title": "双重意见气候摘要第三方记录",
+      "url": "https://journal.yuanpingjia.com.cn/Journal/ArticleDetails/1387740",
+      "reason": "第三方导航，未用于填充未核方法或真人角色"
+    }
+  ],
+  "reused_cards": [
+    "literature-review/reading-cards/EN08.md",
+    "literature-review/reading-cards/M049.md"
+  ],
+  "cards_not_found_no_fullread_claim": [
+    "EN09",
+    "CN015",
+    "CN019",
+    "CN002"
+  ]
+}

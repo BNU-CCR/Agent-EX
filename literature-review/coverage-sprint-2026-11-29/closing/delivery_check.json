@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-11-29",
+  "status": "passed",
+  "audit_journals": 20,
+  "joined_coverage": 113,
+  "increment_source_unique": 269,
+  "old_matches": 10,
+  "net_added": 259,
+  "current_chinese": 16443,
+  "baseline_pool": 219,
+  "baseline_tiers_preserved": true,
+  "method_rows": 59,
+  "map_materials_usable": 43,
+  "pending": 6,
+  "general_background": 10,
+  "grouped_priority_journals": 13,
+  "formal_included_unchanged": 79,
+  "boundary": "计数／ID／本地链接对账，不是独立人类双筛、出版／首发绝对查全或验证通过认证"
+}

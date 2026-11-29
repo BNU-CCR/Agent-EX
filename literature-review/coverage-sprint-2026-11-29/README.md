@@ -1,5 +1,11 @@
 # 2026-11-29 新闻传播期刊广度补查与接续
 
+## 当前：补尾收口版（2026-11-29）
+
+[最新汇报](REPORT_FOR_2026-11-30.md)｜[收尾全部入口](closing/README.md)｜[113刊来源基线＋末端表](closing/coverage_113_with_tails.csv)。本轮净补259条、中文累计16,443；20刊末端均有处置，但来源可见下限、出版实际末期、首发全集并不等同。
+
+[59项方法证据](closing/method_evidence_59.csv)为43本版方法谱系可用／6待核／10一般背景；[用途期刊表](closing/journals/JOURNAL_PRIORITIES_BY_USE.md)按三种用途分13项，原12优先标记只作基线。核心79不变。以下保留上一轮广度版数字与过程。
+
 ## 最新交付：11月30日汇报可用版（11月29日生成）
 
 - [短报告与具体缺口](REPORT_FOR_2026-11-30.md)｜[113刊逐刊四层状态CSV](coverage_113_current.csv)｜[本批对账](delivery_check.json)。

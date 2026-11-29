@@ -1,0 +1,116 @@
+[
+  {
+    "probe_id": "CNJ020_vip",
+    "label": "中国科技期刊研究维普",
+    "url": "https://www.cqvip.com/journal/97176X/97176X/2026",
+    "final_url": "https://www.cqvip.com/journal/97176X/97176X/2026",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ020_vip.html",
+    "sha256": "4b6dcb44240a106772bd63bc76023c372f963b054522cc85854b0510cc1e1d29",
+    "bytes": 141850,
+    "title": "中国科技期刊研究 | 期刊-维普官网",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "版文献 期刊详情 新发布(2025版) 分析评价 篇名 作者 无数据 2026 2026 8 7 6 5 4 3 2 1 2025 2025 2024 2024 202",
+      " 1991 1991 1990 1990 1 2 3 4 目录 封面 2026年8期 共：17篇 卓越行动计划人才荟专题 李娜 刘洋 赵娜 李玉乐 董哲 李慧文 108",
+      " 朱岚 张迪 时小莹 1234-1242 陈卫静 1243-1254 2026年8期 2026年8期 关于维普 公司介绍 产品服务 联系我们 问题帮助 使用帮助 常见问"
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "/journal/97176X/97176X/2026"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ014_vip",
+    "label": "新闻界维普",
+    "url": "https://www.cqvip.com/journal/81149X/81149X",
+    "final_url": "https://www.cqvip.com/journal/81149X/81149X",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ014_vip.html",
+    "sha256": "1993072c48518ca8914b958e9eb3f9b1da9340100b94c078269819ac7bb27171",
+    "bytes": 113845,
+    "title": "新闻界 | 期刊-维普官网",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "版文献 期刊详情 新发布(2025版) 分析评价 篇名 作者 无数据 2026 2026 8 7 6 5 4 3 2 1 2025 2025 2024 2024 202",
+      "986 1986 1985 1985 1 2 3 4 5 目录 封面 2026年8期 共：13篇 前沿视点·AI新闻创新的深度视觉化 常江 李想 4-14 姬德强 郭雅",
+      "0003 孙稳 F0003-F0003 马莎 F0003-F0003 2026年8期 2026年8期 关于维普 公司介绍 产品服务 联系我们 问题帮助 使用帮助 常见问"
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "/journal/81149X/81149X/2026"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ007_vip",
+    "label": "国际新闻界维普",
+    "url": "https://www.cqvip.com/journal/81752X/81752X",
+    "final_url": "https://www.cqvip.com/journal/81752X/81752X",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_vip.html",
+    "sha256": "a07beae20057b8bbe1a0f5e1aa1af2ae410bc65ac4d389c760f7b619a7b0408c",
+    "bytes": 103723,
+    "title": "国际新闻界 | 期刊-维普官网",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "版文献 期刊详情 新发布(2025版) 分析评价 篇名 作者 无数据 2026 2026 7 6 5 4 3 2 1 2025 2025 2024 2024 2023 ",
+      "81 1980 1980 1979 1979 1 2 3 目录 封面 2026年7期 共：10篇 本期话题/自动驾驶中的人机关系与能动性研究 张昱辰 喻蒙 6-25 孔",
+      "术访谈 刘洁 刘战伟 邱林川 158-176 F0002-F0002 2026年7期 2026年7期 关于维普 公司介绍 产品服务 联系我们 问题帮助 使用帮助 常见问"
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "/journal/81752X/81752X/2026"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ011_issue10",
+    "label": "现代传播10期官方发布",
+    "url": "https://mp.weixin.qq.com/s/_dQTdTHK2qbhzkUbkJe0qQ",
+    "final_url": "https://mp.weixin.qq.com/s/_dQTdTHK2qbhzkUbkJe0qQ",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ011_issue10.html",
+    "sha256": "c9667de40b112391ec9a0378d29ef7143cb2417920b6602507d95a3f933acc2e",
+    "bytes": 3854531,
+    "title": "",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "《现代传播》2026年第10期目录 中国传媒大学学报 中国传媒大学学报 现代传播 在小说阅读器读本章 去阅读 "
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ007_owner",
+    "label": "国际新闻界公众号镜像",
+    "url": "https://www.jintiankansha.me/column/6bIhsvfoFt",
+    "final_url": "https://www.jintiankansha.me/column/6bIhsvfoFt",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_owner.html",
+    "sha256": "499eb7d6ac21aca305c40b1ff92a91e74acacc952ffa2be21145d7bd077ce342",
+    "bytes": 98922,
+    "title": "国际新闻界 - 公众号 - 文章列表 - 历史文章",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "                          · 《国际新闻界》2026年第10期 国际新闻界 · 公众号 · 科研 · ",
+      "                          · 《国际新闻界》2026年第9期 国际新闻界 · 公众号 · 科研 · ",
+      "                          · 《国际新闻界》2026年第8期 国际新闻界 · 公众号 · 科研 · ",
+      "号rss, 微信rss, 微信公众号rss订阅, 稳定的RSS源 © 2026 ~ 沪ICP备11025650号"
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  }
+]

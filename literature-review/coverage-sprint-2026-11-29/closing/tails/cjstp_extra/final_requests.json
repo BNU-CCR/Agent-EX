@@ -1,0 +1,73 @@
+[
+  {
+    "issue": "8",
+    "issue_id": "8766859",
+    "url": "https://www.cqvip.com/journal/97176X/97176X/2026",
+    "status": 200,
+    "state_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra\\2026_8.state.json",
+    "cached": true
+  },
+  {
+    "issue": "7",
+    "issue_id": "8755829",
+    "url": "https://www.cqvip.com/journal/97176X/8755829",
+    "status": 200,
+    "html_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra\\ua_2026_7.html",
+    "html_sha256": "29ae1cef9ebc57a4795bda0d9a2bfeb85445fc2a6adc972afd7330438295bdc7",
+    "cached": true
+  },
+  {
+    "issue": "6",
+    "issue_id": "8749203",
+    "url": "https://www.cqvip.com/journal/97176X/8749203",
+    "status": 200,
+    "html_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra\\ua_2026_6.html",
+    "html_sha256": "ac3e8d743752192f23c0a6403a74f6cde5096adb7c52bf9420a8ea3372400ae1",
+    "cached": false
+  },
+  {
+    "issue": "5",
+    "issue_id": "8744002",
+    "url": "https://www.cqvip.com/journal/97176X/8744002",
+    "status": 200,
+    "html_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra\\ua_2026_5.html",
+    "html_sha256": "de489bee8b44fe92dd5ea53ec42a329d44ec18f66bf30eea211daeb83b3ff6b4",
+    "cached": false
+  },
+  {
+    "issue": "4",
+    "issue_id": "8734140",
+    "url": "https://www.cqvip.com/journal/97176X/8734140",
+    "status": 200,
+    "html_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra\\ua_2026_4.html",
+    "html_sha256": "0db88d9d310839e2d6d212d1c5ebcafcc13d7b326934d9234088eca764393333",
+    "cached": false
+  },
+  {
+    "issue": "3",
+    "issue_id": "8725264",
+    "url": "https://www.cqvip.com/journal/97176X/8725264",
+    "status": 200,
+    "html_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra\\ua_2026_3.html",
+    "html_sha256": "4d110b76e207d223b99a17364c7e219d20924af1b7d305c98aa3c19c1ca87111",
+    "cached": false
+  },
+  {
+    "issue": "2",
+    "issue_id": "8718825",
+    "url": "https://www.cqvip.com/journal/97176X/8718825",
+    "status": 200,
+    "html_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra\\ua_2026_2.html",
+    "html_sha256": "14fadfe8dced9214adec8837228a86875ddb94fce5b82d8b6cd13c7a023fa131",
+    "cached": false
+  },
+  {
+    "issue": "1",
+    "issue_id": "8715336",
+    "url": "https://www.cqvip.com/journal/97176X/8715336",
+    "status": 200,
+    "html_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra\\ua_2026_1.html",
+    "html_sha256": "62c0c56073ab3a64a52e8b7356bb0621421807ab07c64716996727de58674d70",
+    "cached": false
+  }
+]

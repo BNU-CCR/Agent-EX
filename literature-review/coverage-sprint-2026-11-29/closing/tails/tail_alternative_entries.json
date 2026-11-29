@@ -1,0 +1,133 @@
+[
+  {
+    "probe_id": "CNJ007_issue2",
+    "label": "国际新闻界2期TOC",
+    "url": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2",
+    "final_url": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_issue2.html",
+    "sha256": "ba32bfe8cab7bb49475c273239f180befc18a18c4ecf7658b0bb45602a7d5b1f",
+    "bytes": 62929,
+    "title": "国际新闻界",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "阅 联系我们 English 投稿指南 格式规范 期刊首页 当期目录 2026年, 第48卷, 第2期 刊出日期：2026-02-23 封面文件 目录文件 全选 | 本",
+      "控社会实践与“情境主义技术信任”的生成 李宁馨, 熊慧 国际新闻界. 2026, 48(2): 6-25. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视化 ",
+      "妈的工作—家庭边界协商实践 曾丽红, 何镇辉, 张尚沐 国际新闻界. 2026, 48(2): 26-46. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视化",
+      "：智能家居技术如何重塑家庭性别分工? 万旭婷, 武靖宇 国际新闻界. 2026, 48(2): 47-69. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视化",
+      "话手表对儿童认知、角色与价值的双向调适 王朝阳, 牛凝 国际新闻界. 2026, 48(2): 70-91. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视化",
+      "”不息：超表征视野下数字地图的媒介实践 姜红, 徐梦丽 国际新闻界. 2026, 48(2): 92-114. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视",
+      "荐文本主观评价偏差的实验研究 张萌, 王靖凯, 杨家明 国际新闻界. 2026, 48(2): 115-137. 摘要 ( ) PDF全文 ( ) HTML ( ) 可",
+      "”：青年移动社交中的互动规范及其影响 李雪晴, 李耘耕 国际新闻界. 2026, 48(2): 138-162. 摘要 ( ) PDF全文 ( ) HTML ( ) 可",
+      "cott McQuire）共谈 胡康, 斯科特·麦夸尔 国际新闻界. 2026, 48(2): 163-176. 摘要 ( ) PDF全文 ( ) HTML ( ) 可"
+    ],
+    "links_2026": [
+      {
+        "text": "封面文件",
+        "href": "http://cjjc.ruc.edu.cn/fileup/1002-5685/COVER/20260427135344_coverfile_cn.jpg"
+      },
+      {
+        "text": "目录文件",
+        "href": "http://cjjc.ruc.edu.cn/fileup/1002-5685/COVER/20260427135344_directoryfile_cn.pdf"
+      },
+      {
+        "text": "照见“关系”之网：农村家庭监控社会实践与“情境主义技术信任”的生成",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/6"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/6"
+      },
+      {
+        "text": "母职何以赋能?数智技术环境下媒体妈妈的工作—家庭边界协商实践",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/26"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/26"
+      },
+      {
+        "text": "再性别化还是去性别化：智能家居技术如何重塑家庭性别分工?",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/47"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/47"
+      },
+      {
+        "text": "腕间社会化：电话手表对儿童认知、角色与价值的双向调适",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/70"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/70"
+      },
+      {
+        "text": "“湍流”不息：超表征视野下数字地图的媒介实践",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/92"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/92"
+      },
+      {
+        "text": "新闻消费中的算法厌恶：有关推荐文本主观评价偏差的实验研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/115"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/115"
+      },
+      {
+        "text": "“你有一条新消息”：青年移动社交中的互动规范及其影响",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/138"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/138"
+      },
+      {
+        "text": "嵌入“地理媒介”之中：“中国潮玩”空间传播的现实纹迹与学理可能——以泡泡玛特为个案与斯科特·麦夸尔（Scott McQuire）共谈",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/163"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/163"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ013_legacy",
+    "label": "新闻记者托管发现尝试",
+    "url": "https://xwjz.cbpt.cnki.net/WKD/WebPublication/index.aspx?mid=xwjz",
+    "final_url": "https://xwjz.cbpt.cnki.net/WKD/showValidateCode.aspx",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ013_legacy.html",
+    "sha256": "69d2fbe4d97d8b710158515d927ed45d681fdeb6af73749e3907c6416e39d533",
+    "bytes": 6198,
+    "title": "",
+    "portal_issues": [],
+    "year_issue_contexts": [],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ020_http_archive",
+    "label": "中国科技期刊研究HTTP归档",
+    "url": "http://www.cjstp.cn/CN/archive_by_issues",
+    "final_url": "https://www.cjstp.cn/CN/archive_by_issues",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ020_http_archive.html",
+    "sha256": "2725ce74a1c707c23c66b489b26113617cf607f6879976e861cf26b85d9fca8e",
+    "bytes": 398,
+    "title": "",
+    "portal_issues": [],
+    "year_issue_contexts": [],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-11-29",
+  "journals_disposed": 20,
+  "source_visible_tail_evidence": 19,
+  "tail_status_counts": {
+    "visible_tail_aligned": 17,
+    "higher_issue_lead_unconfirmed": 1,
+    "cross_source_count_aligned_pagination_unverified": 1,
+    "publication_tail_unconfirmed": 1
+  },
+  "journals_with_confirmed_baseline_tail_gap": 5,
+  "source_records_unique_this_round": 269,
+  "matched_old_records": 10,
+  "net_new_records": 259,
+  "current_chinese_records": 16443,
+  "new_records_with_abstract": 8,
+  "increment_candidate_counts": {
+    "D": 22
+  },
+  "increment_triage_counts": {
+    "U": 229,
+    "E": 8,
+    "D": 22
+  },
+  "current_formal_core": 79,
+  "no_new_core_inclusion": true,
+  "source_closure_boundary": "原17/20来源闭合保留为1011fa5基线，不转换为20刊实际出版末端闭合。"
+}

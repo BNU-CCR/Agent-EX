@@ -1,71 +1,59 @@
-# 11月30日汇报用：期刊广度补齐短报告
+# 11月30日汇报：广度收尾与有限方法综合
 
-实际执行与快照日期：2026-11-29（Asia/Shanghai）；供11月30日组会使用。
+实际更新：2026-11-29（Asia/Shanghai）。英文93刊、中文20刊的固定名录与前轮采集复用，本轮不重跑全库。
 
-## 本轮补了什么
+## 1. 分开五个层次
 
-原先固定SSCI Communication快照中有82刊没有逐刊公共查询；本轮继承已完成的113刊／246条基础查询，推进题录集合获取与初筛，没有重跑这些基础查询冒充新增覆盖。
+|层次|本版结果|
+|---|---|
+|前轮来源集合完成|英文93／93；中文17／20，仅指各自定义的API／官网返回集合|
+|中文出版末端对账|20刊全部有处置；19刊取得公开来源可核的末期下限，17刊对齐该可见末端。更晚期与首发不据此排除|
+|题录取得与规则处置|英文30,469条沿用；中文16,184条基线上净补259条，当前16,443条。增量均做题名／可用摘要处置|
+|59条方法方向的读取依据|46条有摘要、定向方法概览或既有全文卡依据；13条主要是题录／既有公共线索。不是46篇新增全文精读|
+|核心正式纳入|仍为79篇，主库241条；本轮不自动升级纳入或全文状态|
 
-|层次|英文93刊|中文20刊|
-|---|---:|---:|
-|固定名录／公共首轮|93/93|20/20|
-|所选来源限定集合取得闭合|93/93|17/20|
-|已取得集合完成规则初筛处置|93/93|19/20|
-|取得题录数|30469|16184|
-|完成题名初筛处置数|30469|16184|
+[113刊分层覆盖表](closing/coverage_113_with_tails.csv)保留baseline来源集合状态，另列出版末端、净新增、首发及历年缺口，避免把17刊来源闭合写成出版截止日期已齐全。
 
-上述是来源有界集合，不是WoS／CNKI授权检索或全领域绝对查全。‘初筛处置’包括规则阴性、方法候选、边界以及缺摘要待查，不表示每条都经助理深读摘要，更不表示人工独立双筛。
+## 2. 中文20刊确实补到了什么
 
-英文补齐180个纸本／电子ISSN接口，按DOI合并30,469条，较主ISSN增加243条；增量来自International Journal of Public Opinion Research的11→254条。可用摘要文本13,392条，缺17,077条；3条空白XML摘要未充当可用文本。
+本轮去重源记录269条，其中10条重遇旧集合，净新增259条，来自6刊：
 
-英文规则初筛及命中复判：A直接模型7、B效度7、C邻近形式模型／背景22、D边界111；另E规则阴性／组件等13,414、U缺摘要待查16,908。命中者进一步作助理语义复判，题名／触发片段判断和实际读到摘要者分开；规则阴性不是人工排除证明。规则版本2026-11-29-v1.1。
+|刊物|净补题录／实际范围|
+|---|---|
+|中国科技期刊研究|140条；2026第1—8期，2022—2025仍缺，不能写成完整2022+集合|
+|国际新闻界|51条；补齐可靠目录可核的2026第2—7期，8—10期还只有转载标题线索|
+|现代传播|32条；第9期16条＋第10期正式图片目录转写16条；个别作者字形待核|
+|出版科学|13条；第5期，原只到第4期|
+|中国出版|13条；第12期，期号不解释为月份|
+|科技与出版|净补10条；第9期跨源合并32条，与另一源声明32数量相符，单源分页／成员同口径未独立认证|
 
-## 方法池与发表地图
+这说明原来需要补尾的不是只有3个blocked刊。其他刊也逐一核了当前公开末期；没有按月刊或按2025期数推断2026必然缺刊。
 
-整合原30条发现、新取得题录及中文新结果后，工作池共219条，其中方法分层候选59条（A直接模型13、B效度9、C邻近形式模型／方法背景37），另D边界160条。其中10条匹配原主库ID，其余保留候选或边界，不自动纳入正式核心。主库241条、正式纳入79条不变。
+仍需明确：新闻记者现行末期未核，旧仅2026第6—9期28条且历年大部缺；国际新闻界更晚期线索未转成可靠原始目录；科技与出版数量对齐不冒充单源翻页闭合；全部20刊的完整在线首发集合未认证。
 
-[方法池CSV](../data/method_breadth_candidates_2026-11-29.csv)使用DOI／规范化题名去重和确定性ID；原队列ID与主库ID交叉保留。D为边界，不能混作人工社会或直接ABM。
+[20刊逐项末端表](closing/tails/chinese_tail_audit.csv)｜[增量去重与全部处置](closing/tails/added_records_screened.csv)｜[新增边界线索](closing/tails/added_candidates.csv)。增量中22条D边界另存，未强行扩入本轮固定AB22／C37。
 
-[投稿长名单](METHOD_JOURNAL_LONGLIST.md)有74个载体，其中12刊优先进一步评估。列表区分既有先例、方法匹配、当前身份2×网络3稿主题，以及人类资料／验证仍未知的要求；不排影响因子或承诺接收。
+## 3. 22＋37条转成可用的方法证据
 
-本轮发现支持三条并行路径：直接ABM与互动机制；合成参与者的任务效度与代表性；传播理论的形式化／动态模型。私人态度与公开意见解耦、组织传播ABM primer、中文疫情信息计算实验等，拓宽了对照与发表证据；它们不共享一个统一效度等级。
+- **A13＋B9**：22条均有六项处置；19条达到最小方法方向确认，3条仍缺正式摘要：双重意见气候、糖域／知沟、思维链模拟民意。未见的资料角色保留待核。
+- **C37**：13条形式方法（3条方法或日期仍待核）、14条方法议程／综述、10条一般AI／学科背景。可用于当前方法地图的24项含14项议程，其中部分只是题录入口，不称24项模型或验证研究。
+- **合并看59项**：43项可供本版方法谱系使用、6项待核、10项一般背景另置；原pool_id和A/B/C基线不改。不是43个独立模型或实验。
 
-## 尚未闭合的具体刊／集合
+四个值得组会讲清的判断：
 
-|期刊|尚缺范围／失败原因|证据账|
-|---|---|---|
-|科技与出版|2026年第9期目录声明4页，但第2／3页返回重复题录，该期只取得22条唯一记录，缺少的独立页段尚未闭合。其他已取得期目保留。|chinese/coverage.csv;chinese/portal_issue_manifest.json;cssci_screening.json|
-|新闻记者|只取得2026年第6—9期28条题录；2022—2025年各期、2026年第1—5期与第10期以后、在线首发尚缺。官网及备用完整目录入口受阻。|chinese/coverage.csv;chinese/portal_issue_manifest.json;cssci_screening.json|
-|中国科技期刊研究|2022—2026完整题录集合未取得：官网连接错误，备用登记／导航未形成可用集合。既有单篇公开发现候选仍保留。|chinese/coverage.csv;chinese/portal_issue_manifest.json;cssci_screening.json|
+1. 主体互动、个体DDM和聚合SIR并非同一种模拟对象。JoC mood-management以三项决策实验连接理论与个体选择，不是多Agent社会。
+2. 真人／经验资料可以用于规则构建、初始化、校准或评价。TPC前置实验、ICS调查初始化、MAC经验推文＋反事实ABM承担不同责任。
+3. 合成受访者效度、专家报告评级和AI角色定性访谈不等价；原B9不能概括成9项真人替代验证。
+4. 教学primer与方法议程可供论证借鉴，但不证明新模型有效，也不免除当前稿的验证责任。
 
-三项英文指定种子及两项中文核心种子均查回。虚拟代理测试的方法信号也在新题录中检出并单列D；旧发现队列中的两个具体题名尚未查回，分别保留未覆盖期目或来源／年期未确认的缺口，不用其他论文替代原题名。详见中英文seed_checks.json。
+[方法谱系短综合](closing/METHOD_MAP_CLOSING.md)｜[59项证据表](closing/method_evidence_59.csv)｜[AB22六项表](closing/ab/ab22_minimal_evidence.csv)｜[C37分流](closing/c/c37_triage.csv)。
 
-即使集合闭合，Crossref未登记记录、NSSD／官网未呈现记录和缺失摘要仍可能漏研究；历年名录并集、CSSCI扩展／集刊不属于固定113分母。原始题录／摘要及网页放本地scratch，仓库保存可恢复脚本、分页／hash、计数和筛选账，不能凭manifest假装原始数据已在另一环境。
+## 4. 期刊按用途评估，不混成一个排序
 
-## 下一步阅读优先项
+当前重排原12刊并加入MAC，共13项：当前稿社会模拟／机制路径10刊；IJBC单列方法借鉴／组织商业传播条件；CMM与EPJ Data Science单列独立方法／经验评价路径。每刊有真实先例—方法关系—当前稿主题条件—仍缺证据四格；费用、周期与完整指南留待选定少数目标。
 
-这是后续阅读建议，不是本轮交付前置门槛。详细目标见[优先阅读CSV](priority_reading.csv)。
+**[按用途分组的当前优先表](closing/journals/JOURNAL_PRIORITIES_BY_USE.md)**｜[13项CSV](closing/journals/journal_priorities_by_use.csv)｜[74刊发现长名单](method_journal_longlist.csv)。
 
-|序号|材料|当前证据|
-|---|---|---|
-|1|S(t)imulating Interesting Business Communication Research: An Agent-Based Modeling Primer（International Journal of Business Communication）|publisher_title_date_abstract;title_and_registered_abstract|
-|2|When Opinions Polarize Without Persuasion: Modeling the Dynamics of Attitude-Opinion Convergence and Decoupling（COMMUNICATION RESEARCH）|title_and_registered_abstract|
-|3|The Effect of Message Repetition on Information Diffusion on Twitter: An Agent-Based Approach（IEEE Transactions on Professional Communication）|publisher_indexed_abstract_and_metadata;title_metadata_only|
-|4|The echoes from social media: modeling how filter bubbles and network structure shape echo chamber emergence（Information, Communication & Society）|publisher_indexed_abstract_and_metadata_plus_institutional_repository|
-|5|疫情信息怎样影响疫情演化：一个计算实验模型（国际新闻界）|journal_official_indexed_abstract_and_citation;abstract|
-|6|谁更像“人”？模型类型与人格设定对大语言模型复刻传播学实验准确率的影响（新闻与传播评论）|journal_official_abstract_and_pdf_indexed;abstract|
-|7|The Covid-19 Information Void: How Pro-Vaccination Voices Lost the Narrative in South Africa（Media and Communication）|title_and_registered_abstract|
-|8|Going with the Mainstream: Exploring GPT Representation of Journalistic Culture（International Journal of Press-Politics）|publisher_metadata_abstract_repository_abstract;title_and_registered_abstract|
-|9|Ideology and Policy Preferences in Synthetic Data: The Potential of LLMs for Public Opinion Analysis（Media and Communication）|publisher_date_verified;title_and_registered_abstract|
-|10|Computationally modeling mood management theory: a drift-diffusion model of people’s preferential choice for valence and arousal in media（JOURNAL OF COMMUNICATION）|publisher_metadata_abstract;title_and_registered_abstract|
-|11|Investigating the Utility of LLM-Based “Silicon Samples” in Political Science Conjoint Experiments（PUBLIC OPINION QUARTERLY）|title_and_registered_abstract|
-|12|Generative AI Are More Truth-Biased Than Humans: A Replication and Extension of Core Truth-Default Theory Principles（JOURNAL OF LANGUAGE AND SOCIAL PSYCHOLOGY）|title_and_registered_abstract|
-|13|Consider the time dimension: theorizing and formalizing sequential media selection（HUMAN COMMUNICATION RESEARCH）|title_and_registered_abstract|
-|14|Political polarization as a co-adaptive process（JOURNAL OF COMMUNICATION）|title_and_registered_abstract|
-|15|思维链的影响：大语言模型模拟民意的实证研究（新闻大学）|metadata|
+## 5. 本轮结束边界
 
-## 交付入口与完成边界
-
-[113刊逐刊覆盖表](coverage_113_current.csv)｜[逐刊摘要与类别计数](screening/english_screening_by_journal.csv)｜[英文采集manifest](acquisition/english_union_manifest.json)｜[中文覆盖账](chinese/coverage.csv)。
-
-只对第3层取得闭合且第4层初筛处置闭合的行，称该来源范围完成；仍有未闭合行时，本版为可汇报版本，不能声称113刊全范围检索完成。缺摘要U与其他待查不因交付冻结而消失。本轮没有新增全文阅读卡、第三方模型运行、参数审计或核心纳入升级。
+本轮广度补尾在已取得可用版本与具体缺口后收口，转入上述有限文献综合。19刊可见末期证据不是20刊绝对出版／首发全集证明；原始网页、图片与摘要缓存留本地，Git保存来源、hash、数量和自己撰写的处置表。本轮没有开展代码、参数、补充材料或复现深审计。

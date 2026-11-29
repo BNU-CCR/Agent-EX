@@ -1,0 +1,25 @@
+{
+  "probe_id": "CNJ008_vip",
+  "label": "科技与出版维普",
+  "url": "https://www.cqvip.com/journal/92078A/92078A",
+  "final_url": "https://www.cqvip.com/journal/92078A/92078A",
+  "status": 200,
+  "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ008_vip.html",
+  "sha256": "eaa1bfb7c4b2eaea8985d15d3fea7fc6a6c997cb021c310a48d0e7b6fe23ed48",
+  "bytes": 135061,
+  "title": "科技与出版 | 期刊-维普官网",
+  "portal_issues": [],
+  "year_issue_contexts": [
+    "版文献 期刊详情 新发布(2025版) 分析评价 篇名 作者 无数据 2026 2026 9 8 7 6 5 4 3 2 1 2025 2025 2024 2024 2",
+    " 1990 1990 1989 1989 1 2 3 4 目录 封面 2026年9期 共：32篇 特别策划·出版视域下数字教材建设的多维审视 庄红权 5-17 葛建平 ",
+    "F0003-F0003 徐易 陶雨霏 F0004-F0004 1 2 2026年9期 2026年9期 关于维普 公司介绍 产品服务 联系我们 问题帮助 使用帮助 常见问"
+  ],
+  "links_2026": [
+    {
+      "text": "2026",
+      "href": "/journal/92078A/92078A/2026"
+    }
+  ],
+  "attempts": 1,
+  "retrieved_date": "2026-11-29"
+}

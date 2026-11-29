@@ -1,0 +1,72 @@
+[
+  {
+    "ordinal": 1,
+    "pool_id": "BREADTH-2f9f66b8bc7d",
+    "url": "https://doi.org/10.1080/19312458.2025.2575468",
+    "evidence_level": "official_indexed_abstract",
+    "location": "出版社正式摘要及特刊议程段，2026-11-29定向阅读"
+  },
+  {
+    "ordinal": 6,
+    "pool_id": "BREADTH-e8e14f1c3bc7",
+    "url": "https://research-portal.uu.nl/en/publications/guidance-over-guidelines-unpacking-the-uses-and-concerns-of-gener/",
+    "evidence_level": "author_institution_abstract",
+    "location": "作者机构正式摘要，2026-11-29"
+  },
+  {
+    "ordinal": 7,
+    "pool_id": "BREADTH-5a2c85b39b1c",
+    "url": "https://pure.york.ac.uk/portal/en/publications/ai-synthetic-data-and-the-tensions-of-the-generative-gap/",
+    "evidence_level": "author_institution_abstract",
+    "location": "作者机构正式摘要，2026-11-29"
+  },
+  {
+    "ordinal": 12,
+    "pool_id": "BREADTH-ac57f51dc706",
+    "url": "https://dmitriwilliams.com/wp-content/uploads/2022/01/Social-Value-Journal-of-Advertising-opt.pdf",
+    "evidence_level": "author_hosted_formal_pdf_indexed_method_excerpt",
+    "location": "作者托管正式版方法概览的公开索引片段；非整篇精读"
+  },
+  {
+    "ordinal": 17,
+    "pool_id": "BREADTH-6676b337088c",
+    "url": "https://administracionyeconomia.udp.cl/cms/wp-content/uploads/2022/03/Politicians-willingness-to-agree-evidence-from-the-interactions-in-twitter-of-Chilean-deputies.pdf",
+    "evidence_level": "author_institution_pdf_indexed_method_excerpt",
+    "location": "作者机构稿Model parameters／Model simulation公开索引片段"
+  },
+  {
+    "ordinal": 24,
+    "pool_id": "BREADTH-3ef74b251159",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0363811124000092",
+    "evidence_level": "official_indexed_abstract_and_sections",
+    "location": "出版社Abstract、Data collection、Growth of topics节选；非全文"
+  },
+  {
+    "ordinal": 29,
+    "pool_id": "BREADTH-7e309f11805d",
+    "url": "https://docs.iza.org/dp14044.pdf",
+    "evidence_level": "author_working_paper_indexed_method_excerpt",
+    "location": "IZA作者工作论文方法概览片段；不作为2022正式全文"
+  },
+  {
+    "ordinal": 31,
+    "pool_id": "BREADTH-056f6874fbbd",
+    "url": "https://www.cjstp.cn/CN/Y2024/V35/I2",
+    "evidence_level": "official_indexed_structured_abstract",
+    "location": "正式期目页结构化摘要；文章直接入口502另记"
+  },
+  {
+    "ordinal": 35,
+    "pool_id": "BREADTH-d813c2e2826d",
+    "url": "https://search.napstic.cn/literature/oaj/xdcb?activeIssue=7&activeYear=2024&page=1",
+    "evidence_level": "national_bibliographic_indexed_abstract",
+    "location": "国家学术搜索已刊摘要片段；原NSSD期目核刊名题名"
+  },
+  {
+    "ordinal": 37,
+    "pool_id": "BREADTH-0686ab6e4ed7",
+    "url": "https://pssxiv.cn/user/search.htm?field=keywords&value=%E6%B3%95%E5%BE%8B%E7%BB%93%E6%9E%84",
+    "evidence_level": "journal_partner_platform_partial_abstract",
+    "location": "合作期刊预印本平台仅摘要首句；正式期目2025(4)已在原题录"
+  }
+]

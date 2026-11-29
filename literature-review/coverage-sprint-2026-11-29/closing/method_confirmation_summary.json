@@ -1,0 +1,22 @@
+{
+  "as_of": "2026-11-29",
+  "baseline_pool": 219,
+  "baseline_A": 13,
+  "baseline_B": 9,
+  "baseline_C": 37,
+  "AB_statuses": {
+    "method_confirmed_minimum_evidence": 19,
+    "title_supported_abstract_pending": 3
+  },
+  "C_groups": {
+    "方法议程/综述": 14,
+    "实质形式化方法": 13,
+    "一般AI/学科背景": 10
+  },
+  "map_usable": 43,
+  "pending": 6,
+  "background": 10,
+  "baseline_tiers_unchanged": true,
+  "master_inclusion_unchanged": true,
+  "unit_note": "材料及用途证据，非独立模型、实验数或验证通过数；AB已确认项也可能含未知字段"
+}

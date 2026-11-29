@@ -1,5 +1,7 @@
 # 当前交付：社会模拟领域地图与方法专题库
 
+- **11月30日收尾版**：[最新汇报](coverage-sprint-2026-11-29/REPORT_FOR_2026-11-30.md)｜[20刊末端对账](coverage-sprint-2026-11-29/closing/tails/chinese_tail_audit.csv)｜[59项方法证据](coverage-sprint-2026-11-29/closing/method_evidence_59.csv)｜[按用途重排期刊](coverage-sprint-2026-11-29/closing/journals/JOURNAL_PRIORITIES_BY_USE.md)。净补259题录；中文16,443。43项本版方法谱系可用／6待核／10背景，非43个独立模型或验证研究；核心79不变。下述初版广度计数保留为1011fa5基线。
+
 - **11月30日汇报广度版**：[短报告](coverage-sprint-2026-11-29/REPORT_FOR_2026-11-30.md)｜[113刊四层覆盖表](coverage-sprint-2026-11-29/coverage_113_current.csv)｜[整合方法／边界池](data/method_breadth_candidates_2026-11-29.csv)｜[方法—投稿期刊长名单](coverage-sprint-2026-11-29/METHOD_JOURNAL_LONGLIST.md)。新任务按固定93＋20刊推进来源集合获取和初筛；全文核心库与候选池分开，不把公开查询或来源集合闭合称全领域查全。
 
 - **广度优先接续（2026-11-29）：[给 Codex 的任务 MD](coverage-sprint-2026-11-29/CODEX_BREADTH_FIRST_PASS_2026-11-29.md)｜[本轮补查结果](coverage-sprint-2026-11-29/README.md)**。固定93本SSCI＋20本CSSCI，113刊公开首查完成；另取回93个主ISSN的30,226条Crossref题录，电子ISSN并集、摘要初筛和中文完整题录接续推进。

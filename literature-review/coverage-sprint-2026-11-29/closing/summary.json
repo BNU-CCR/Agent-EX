@@ -1,0 +1,63 @@
+{
+  "as_of": "2026-11-29",
+  "baseline_commit": "1011fa51f5bbd74d209bfb9eee71ff5e298777b9",
+  "joined_coverage_rows": 113,
+  "chinese_tail": {
+    "as_of": "2026-11-29",
+    "journals_disposed": 20,
+    "source_visible_tail_evidence": 19,
+    "tail_status_counts": {
+      "visible_tail_aligned": 17,
+      "higher_issue_lead_unconfirmed": 1,
+      "cross_source_count_aligned_pagination_unverified": 1,
+      "publication_tail_unconfirmed": 1
+    },
+    "journals_with_confirmed_baseline_tail_gap": 5,
+    "source_records_unique_this_round": 269,
+    "matched_old_records": 10,
+    "net_new_records": 259,
+    "current_chinese_records": 16443,
+    "new_records_with_abstract": 8,
+    "increment_candidate_counts": {
+      "D": 22
+    },
+    "increment_triage_counts": {
+      "U": 229,
+      "E": 8,
+      "D": 22
+    },
+    "current_formal_core": 79,
+    "no_new_core_inclusion": true,
+    "source_closure_boundary": "原17/20来源闭合保留为1011fa5基线，不转换为20刊实际出版末端闭合。"
+  },
+  "method_evidence": {
+    "as_of": "2026-11-29",
+    "baseline_pool": 219,
+    "baseline_A": 13,
+    "baseline_B": 9,
+    "baseline_C": 37,
+    "AB_statuses": {
+      "method_confirmed_minimum_evidence": 19,
+      "title_supported_abstract_pending": 3
+    },
+    "C_groups": {
+      "方法议程/综述": 14,
+      "实质形式化方法": 13,
+      "一般AI/学科背景": 10
+    },
+    "map_usable": 43,
+    "pending": 6,
+    "background": 10,
+    "baseline_tiers_unchanged": true,
+    "master_inclusion_unchanged": true,
+    "unit_note": "材料及用途证据，非独立模型、实验数或验证通过数；AB已确认项也可能含未知字段"
+  },
+  "journal_use_groups": {
+    "当前稿：社会模拟／机制路径": 10,
+    "方法借鉴／主题条件路径": 1,
+    "独立方法论文路径": 2
+  },
+  "master_records": 241,
+  "formal_included": 79,
+  "scope": "有限补尾与最小方法证据；不宣称出版／首发绝对查全"
+}

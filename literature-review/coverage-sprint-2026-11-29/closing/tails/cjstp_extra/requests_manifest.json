@@ -1,0 +1,67 @@
+[
+  {
+    "issue": "8",
+    "issue_id": "8766859",
+    "url": "https://www.cqvip.com/journal/97176X/97176X/2026",
+    "status": 200,
+    "cache_reused": true,
+    "state_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra\\2026_8.state.json",
+    "request_attempts": 0
+  },
+  {
+    "issue": "7",
+    "issue_id": "8755829",
+    "url": "https://www.cqvip.com/journal/97176X/8755829",
+    "status": "failed",
+    "error": "HTTP412",
+    "request_attempts": 2
+  },
+  {
+    "issue": "6",
+    "issue_id": "8749203",
+    "url": "https://www.cqvip.com/journal/97176X/8749203",
+    "status": "failed",
+    "error": "HTTP412",
+    "request_attempts": 2
+  },
+  {
+    "issue": "5",
+    "issue_id": "8744002",
+    "url": "https://www.cqvip.com/journal/97176X/8744002",
+    "status": "failed",
+    "error": "HTTP412",
+    "request_attempts": 2
+  },
+  {
+    "issue": "4",
+    "issue_id": "8734140",
+    "url": "https://www.cqvip.com/journal/97176X/8734140",
+    "status": "failed",
+    "error": "HTTP412",
+    "request_attempts": 2
+  },
+  {
+    "issue": "3",
+    "issue_id": "8725264",
+    "url": "https://www.cqvip.com/journal/97176X/8725264",
+    "status": "failed",
+    "error": "HTTP412",
+    "request_attempts": 2
+  },
+  {
+    "issue": "2",
+    "issue_id": "8718825",
+    "url": "https://www.cqvip.com/journal/97176X/8718825",
+    "status": "failed",
+    "error": "HTTP412",
+    "request_attempts": 2
+  },
+  {
+    "issue": "1",
+    "issue_id": "8715336",
+    "url": "https://www.cqvip.com/journal/97176X/8715336",
+    "status": "failed",
+    "error": "HTTP412",
+    "request_attempts": 2
+  }
+]

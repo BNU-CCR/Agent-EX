@@ -1,0 +1,1160 @@
+[
+  {
+    "probe_id": "CNJ001_baseline",
+    "label": "编辑学报",
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_browser.aspx",
+    "final_url": "http://bjxb.cessp.org.cn/ch/reader/issue_browser.aspx",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ001_baseline.html",
+    "sha256": "65e51c81a6becc0253edc9c36389a8b3931c16e875271eac857a1e27efa11575",
+    "bytes": 20578,
+    "title": "编辑学报编辑部",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "投稿指南 审稿简则 期刊浏览 文章排行 期刊订阅 联系我们 过刊浏览 2026年 第1期 第2期 第3期 第4期 第5期 2025年 第1期 第2期 第3期 第4期 第"
+    ],
+    "links_2026": [
+      {
+        "text": "第1期",
+        "href": "issue_list.aspx?year_id=2026&quarter_id=1"
+      },
+      {
+        "text": "第2期",
+        "href": "issue_list.aspx?year_id=2026&quarter_id=2"
+      },
+      {
+        "text": "第3期",
+        "href": "issue_list.aspx?year_id=2026&quarter_id=3"
+      },
+      {
+        "text": "第4期",
+        "href": "issue_list.aspx?year_id=2026&quarter_id=4"
+      },
+      {
+        "text": "第5期",
+        "href": "issue_list.aspx?year_id=2026&quarter_id=5"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ002_baseline",
+    "label": "编辑之友",
+    "url": "https://m.ncpssd.cn/journal/details?gch=96389X&years=2026",
+    "final_url": "https://m.ncpssd.cn/journal/details?gch=96389X&years=2026",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ002_baseline.html",
+    "sha256": "a99df5a3d5de0bf1b3141cb9f8514801bd08d3b7956cc91b8fcb9c2760c66d2c",
+    "bytes": 89014,
+    "title": "国家哲学社会科学文献中心",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      " ISBN 题名 责任者 索书号 出版者 条码号 编辑之友 编辑之友 2026\r",
+      " 14-1066/G2 邮发代号 ： 22-64 单价 ： 总价 ： 2026年 第10期 期刊总录>> 上饶师范学院美术与设计学院绘画作品选登 下载全文>> 绘画、雕",
+      "事符号间性建构的逻辑起点、理论架构与实践探索 下载全文>> 期刊总录 2026年 10期 2026年 2025年 2024年 2023年 2022年 2021年 202",
+      " 期次 10期 9期 8期 7期 6期 5期 4期 3期 2期 1期 2026年 第月 期刊总录>> 上饶师范学院美术与设计学院绘画作品选登 下载全文>> 绘画、雕塑作",
+      "事符号间性建构的逻辑起点、理论架构与实践探索 下载全文>> 期刊总录 2026年 月 2026年 2025年 2024年 2023年 2022年 2021年 2020年"
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ003_baseline",
+    "label": "出版发行研究",
+    "url": "https://cbfx.cbpt.cnki.net/portal/journal/portal/client/index",
+    "final_url": "https://cbfx.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ003_baseline.html",
+    "sha256": "df6fb43ac6f6e3697a8490417d6c810feab98ec000626583a4dc50514deed093",
+    "bytes": 415418,
+    "title": "出版发行研究",
+    "portal_issues": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "year_issue_contexts": [
+      "今日访问量: 98 本期目次 过刊浏览 网络首发 被引排行 下载排行 2026年10期 卷首语 构建数字平台图书价格治理新格局 周青; <正>近年来，数字平台深度嵌入出",
+      "版行业自律、社会监督的多元共治新格局，已成为我们必须回答的时代命题。 2026",
+      "理，以此建立系统化、常态化的治理机制，助力图书出版业实现高质量发展。 2026",
+      "治理三措并举修复实体书店功能，重塑稳定高效的图书价格机制与发行体系。 2026",
+      "；反之，见异思迁，或畏首畏尾，或徒作困兽之斗，则终将被时代彻底淘汰。 2026",
+      "普读物传播的听觉转向提供理论解释，也为科普出版创新实践提供策略参考。 2026",
+      "                               中国科协2026年度省部级科研项目“基于传播技术的科普信息发布策略研究”（项目编号：CASTKPS-202",
+      "本科研业务费项目“数智时代网络视频科普的传播机制创新研究”（项目编号：20260215）的阶段性研究成果 [下载次数：",
+      "     ] HTML PDF 引用本文 本期统计数据 more>> 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017",
+      "1991 1990 1989 1988 1987 1986 1985 2026 10 09 08 07 06 05 04 03 02 01 2025 12 11 10 "
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "javascript:;"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ004_baseline",
+    "label": "出版科学",
+    "url": "https://m.ncpssd.cn/journal/details?gch=86642X&years=2026",
+    "final_url": "https://m.ncpssd.cn/journal/details?gch=86642X&years=2026",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ004_baseline.html",
+    "sha256": "062cf99a9d19e3a73a398149caa4ca303e147f585589f7133e8539f2cecbdcd0",
+    "bytes": 77359,
+    "title": "国家哲学社会科学文献中心",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      " ISBN 题名 责任者 索书号 出版者 条码号 出版科学 出版科学 2026\r",
+      "42-1618/G2 邮发代号 ： 38-439 单价 ： 总价 ： 2026年 第4期 期刊总录>> 新文科背景下出版学研究范式的转型与结构性张力——基于德尔菲法的探",
+      "智能体应用中出版数据的商业秘密风险与管理路径 下载全文>> 期刊总录 2026年 4期 2026年 2025年 2024年 2023年 2022年 2021年 2020",
+      "年 1996年 1995年 1994年 期次 4期 3期 2期 1期 2026年 第月 期刊总录>> 新文科背景下出版学研究范式的转型与结构性张力——基于德尔菲法的探索",
+      "智能体应用中出版数据的商业秘密风险与管理路径 下载全文>> 期刊总录 2026年 月 2026年 2025年 2024年 2023年 2022年 2021年 2020年"
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ005_baseline",
+    "label": "传媒观察",
+    "url": "https://cmgc.cbpt.cnki.net/portal/journal/portal/client/index",
+    "final_url": "https://cmgc.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ005_baseline.html",
+    "sha256": "e9123d3fc82fddd0cb9233135069ec87bb7cd21e82ec7c447475e16e62cb3d3f",
+    "bytes": 514521,
+    "title": "传媒观察",
+    "portal_issues": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "year_issue_contexts": [
+      "ail-Alert 本期目次 过刊浏览 网络首发 被引排行 下载排行 2026年10期 卷首语 新闻的意义，终究要由人来守护 陈力丹; <正>最近看到一本书稿，标题是“",
+      "能换个让人看懂且多少能让人若有所思的选题，采用更清新的方式来写作吗？ 2026",
+      "论学应迈向生成论，追问的不是如何控制舆论，而是如何在舆论中共同生活。 2026",
+      "动的治理参与者”，使其得以在充满风险与机遇的全新条件下切实展开行动。 2026",
+      "的“元责任”体系，主张推动生成式搜索从“被动纠错”转向“主动调控”。 2026",
+      "流通系统，可通过呼吁各类介入式文化实践来重申人与信息环境的紧密联结。 2026",
+      "中国国际传播如何突破西方话语壁垒提供经验依据，助力自主知识体系建设。 2026",
+      "媒介技术、媒介体制和从业者实践共同塑造了中国主流媒体的新闻时间模式。 2026",
+      "国家资助博士后研究人员计划C档（GZC20261889）;",
+      "     ] HTML PDF 引用本文 本期统计数据 more>> 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017",
+      "1990 1989 1988 1987 1986 1985 1984 2026 10 09 08 07 06 05 04 03 02 01 2025 12 11 10 ",
+      "供给，将成为AI时代新闻行业重要的竞争力。 （录用定稿）网络首发时间：2026-08-13 13:18:59",
+      "“良药-毒药”的双面性，需要人类趋利避害。 （录用定稿）网络首发时间：2026-08-13 11:35:44",
+      "了AI社会技术想象在传播中的集体共享机制。 （录用定稿）网络首发时间：2026-08-13 09:12:21",
+      "，以重拾人类对计算基础设施的政治塑造能力。 （录用定稿）网络首发时间：2026-08-11 10:45:54",
+      "生成式AI时代知识、传播与权力之间的关系。 （录用定稿）网络首发时间：2026-08-11 10:43:55"
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "javascript:;"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ006_baseline",
+    "label": "当代传播",
+    "url": "https://m.ncpssd.cn/journal/details?gch=82254X&years=2026",
+    "final_url": "https://m.ncpssd.cn/journal/details?gch=82254X&years=2026",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ006_baseline.html",
+    "sha256": "c58e3aecc0735b67e599a0aea3d259e404727ae966e432c14b5b0bc68dbb2aed",
+    "bytes": 98164,
+    "title": "国家哲学社会科学文献中心",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      " ISBN 题名 责任者 索书号 出版者 条码号 当代传播 当代传播 2026\r",
+      "65-1201/G2 邮发代号 ： 58-155 单价 ： 总价 ： 2026年 第5期 期刊总录>> 苍茫天山 下载全文>> 喀纳斯双湖 下载全文>> 确保人工智能始",
+      "e“China Vlog”主题图谱与传播效能的组态分析 下载全文>> 2026“新时代新生活”主题漫画作品展作品选 下载全文>> 期刊总录 2026年 5期 2026年",
+      "987年 1986年 1985年 期次 5期 4期 3期 2期 1期 2026年 第月 期刊总录>> 苍茫天山 下载全文>> 喀纳斯双湖 下载全文>> 确保人工智能始终",
+      "e“China Vlog”主题图谱与传播效能的组态分析 下载全文>> 2026“新时代新生活”主题漫画作品展作品选 下载全文>> 期刊总录 2026年 月 2026年 "
+    ],
+    "links_2026": [
+      {
+        "text": "2026“新时代新生活”主题漫画作品展作品选",
+        "href": "javascript:void (0)"
+      },
+      {
+        "text": "2026“新时代新生活”主题漫画作品展作品选",
+        "href": "javascript:void (0)"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ007_baseline",
+    "label": "国际新闻界",
+    "url": "http://cjjc.ruc.edu.cn/CN/article/showOldVolumn.do",
+    "final_url": "http://cjjc.ruc.edu.cn/CN/article/showOldVolumn.do",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_baseline.html",
+    "sha256": "5d5d0f66e444d510f5eaf6effaa129a796eeb6b3b4e40c4e266ecb8b8cc91a02",
+    "bytes": 87041,
+    "title": "国际新闻界",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "期刊首页 在线期刊 过刊浏览 过刊浏览 封面列表 表格列表 年代列表 2026 Vol. 48 No. 1 2025 Vol. 47 No. 12 2025 Vol. ",
+      "47 No. 11 2025 Vol. 47 No. 10 2026 Vol. 48 No. 1 2025 Vol. 47 No. 12 No. 11 No."
+    ],
+    "links_2026": [
+      {
+        "text": "",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1"
+      },
+      {
+        "text": "No. 1",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ008_baseline",
+    "label": "科技与出版",
+    "url": "https://opaj.napstic.cn/periodical/kjycb",
+    "final_url": "https://opaj.napstic.cn/periodical/kjycb",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ008_baseline.html",
+    "sha256": "6653cd05167b896f9f4ffba8261405fe5232330b77a89a1f4314613145805097",
+    "bytes": 19677,
+    "title": "国家科技期刊平台",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "国家科技期刊平台 科技与出版 2026年009期_国家科技期刊平台 | 国家科技期刊平台 | 注册 中文 EN 首页 > 期刊导",
+      "Issue 07 08期 Issue 08 09期 Issue 09 2026年09期 Issue 09,2026 《经纬之间,数字新生》书籍装帧设计 舒滋椰;尹婧 封"
+    ],
+    "links_2026": [
+      {
+        "text": "01期",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=001&prePage=1"
+      },
+      {
+        "text": "Issue 01",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=001&prePage=1"
+      },
+      {
+        "text": "02期",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=002&prePage=1"
+      },
+      {
+        "text": "Issue 02",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=002&prePage=1"
+      },
+      {
+        "text": "03期",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=003&prePage=1"
+      },
+      {
+        "text": "Issue 03",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=003&prePage=1"
+      },
+      {
+        "text": "04期",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=004&prePage=1"
+      },
+      {
+        "text": "Issue 04",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=004&prePage=1"
+      },
+      {
+        "text": "05期",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=005&prePage=1"
+      },
+      {
+        "text": "Issue 05",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=005&prePage=1"
+      },
+      {
+        "text": "06期",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=006&prePage=1"
+      },
+      {
+        "text": "Issue 06",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=006&prePage=1"
+      },
+      {
+        "text": "07期",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=007&prePage=1"
+      },
+      {
+        "text": "Issue 07",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=007&prePage=1"
+      },
+      {
+        "text": "08期",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=008&prePage=1"
+      },
+      {
+        "text": "Issue 08",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=008&prePage=1"
+      },
+      {
+        "text": "09期",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=009&prePage=1"
+      },
+      {
+        "text": "Issue 09",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=009&prePage=1"
+      },
+      {
+        "text": "",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=008&prePage=1"
+      },
+      {
+        "text": "《经纬之间,数字新生》书籍装帧设计",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172341"
+      },
+      {
+        "text": "《中国传统纹案》书籍装帧设计",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172350"
+      },
+      {
+        "text": "《品牌至上——LOGO设计法则与案例应用解析》书籍装帧设计",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172369"
+      },
+      {
+        "text": "《PHOTOSHOP数字化图形图像处理》书籍装帧设计",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172378"
+      },
+      {
+        "text": "《智绘荆楚》书籍装帧设计",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172387"
+      },
+      {
+        "text": "《小岗村红色文化资源数字化传承与设计创新》书籍装帧设计",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172396"
+      },
+      {
+        "text": "《颜楷——颜真卿楷书创新与设计探索》书籍装帧设计",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172402"
+      },
+      {
+        "text": "《AIGC影视特效》书籍装帧设计",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172411"
+      },
+      {
+        "text": "《地域文化元素在甘肃老字号品牌活化中的研究》书籍装帧设计",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172420"
+      },
+      {
+        "text": "AI时代高等教育数字教材系统性建设模型探析",
+        "href": "https://opaj.napstic.cn/periodicalArticle/0120261002172439"
+      },
+      {
+        "text": "2",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=009&prePage=1"
+      },
+      {
+        "text": "3",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2026&activeIssue=009&prePage=1"
+      },
+      {
+        "text": "4",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?page=4&titleAuthor=&activeYear=2026&activeIssue=009&prePage=1"
+      },
+      {
+        "text": "",
+        "href": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=009&prePage=1"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ009_baseline",
+    "label": "全球传媒学刊",
+    "url": "https://qqcm.cbpt.cnki.net/portal/journal/portal/client/index",
+    "final_url": "https://qqcm.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ009_baseline.html",
+    "sha256": "538d5dc29023082911e8224da3897bb0c62d3411013337c26fd6ca5e88def9ac",
+    "bytes": 230567,
+    "title": "全球传媒学刊",
+    "portal_issues": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05"
+    ],
+    "year_issue_contexts": [
+      "2095-9516 本期目次 过刊浏览 网络首发 被引排行 下载排行 2026年05期 刊首语 为什么今天特别需要系统研究红军长征 陆小华; <正>为什么今天特别需要系",
+      "成为中国学的重要组成部分，还可以成为中国与世界学术界对话的重要平台。 2026",
+      "升维突破低阶博弈，以辩证叙事增强话语韧性，凭多元信源提升叙事可信度。 2026",
+      "与制度韧性：长征时期党管媒体传统的历史生成与当代启示 朱清河;刘雯; 2026年是长征胜利90周年。既有研究多将“党管媒体”的制度化定位于1942年延安整风，较少关注这",
+      "此后九十年间“党管宣传、党管意识形态、党管媒体”制度谱系的历史发端。 2026",
+      "，是对历史经验持续选择、重组和赋义，并形成稳定叙事与规范表达的过程。 2026",
+      "方面产生了积极影响，也积累了在多民族地区推进民族话语传播的实践经验。 2026",
+      "工智能平台建构的中华民族视觉形象削弱了不同民族形象的独特性和多元性。 2026",
+      "。在实践方面，本研究为破解高投入而低认同的国际传播效能困境提供启发。 2026",
+      "需要依赖媒体制度灵活性、平台适配性、议题资源与地缘因素等的复合作用。 2026",
+      "为理解数字社会中的年龄不平等及其治理提供了一定的理论支撑和对策建议。 2026",
+      "范性力量取决于呈现规则如何与专业不确定性达成时间尺度上的制度性对接。 2026",
+      "     ] HTML PDF 引用本文 本期统计数据 more>> 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017",
+      " 2016 2015 2014 2026 05 04 03 02 01 2025 06 05 04 03 02 01 2024 0",
+      ",将偶然性、多样性与交互性归还给文明本身。 （录用定稿）网络首发时间：2026-11-19 10:02:45",
+      "化误读、优化对外叙事策略具有现实借鉴意义。 （录用定稿）网络首发时间：2026-09-03 10:08:39"
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "javascript:;"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ010_baseline",
+    "label": "现代出版",
+    "url": "https://m.ncpssd.cn/journal/details?gch=82625A&years=2026",
+    "final_url": "https://m.ncpssd.cn/journal/details?gch=82625A&years=2026",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ010_baseline.html",
+    "sha256": "d2c197c189cf0086e786e96336dfc4c2711b895345de7c7c8375abb451628aeb",
+    "bytes": 65214,
+    "title": "国家哲学社会科学文献中心",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      " ISBN 题名 责任者 索书号 出版者 条码号 现代出版 现代出版 2026\r",
+      "11-5979/G2 邮发代号 ： 80-431 单价 ： 总价 ： 2026年 第10期 期刊总录>> 智能时代的物造自然——理解媒介论下的链接性智能 下载全文>> ",
+      "启示——基于美国政策及行业文本的主题建模分析 下载全文>> 期刊总录 2026年 10期 2026年 2025年 2024年 2023年 2022年 2021年 202",
+      " 期次 10期 9期 8期 7期 6期 5期 4期 3期 2期 1期 2026年 第月 期刊总录>> 智能时代的物造自然——理解媒介论下的链接性智能 下载全文>> 从引",
+      "启示——基于美国政策及行业文本的主题建模分析 下载全文>> 期刊总录 2026年 月 2026年 2025年 2024年 2023年 2022年 2021年 2020年"
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ011_baseline",
+    "label": "现代传播（中国传媒大学学报）",
+    "url": "https://m.ncpssd.cn/journal/details?gch=84461A&years=2026",
+    "final_url": "https://m.ncpssd.cn/journal/details?gch=84461A&years=2026",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ011_baseline.html",
+    "sha256": "be1b545b6d6ab44bdf1bb45e40389c8e8cea43da0da4abde7077aab4b3832ab0",
+    "bytes": 97622,
+    "title": "国家哲学社会科学文献中心",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "版者 条码号 现代传播：中国传媒大学学报 现代传播：中国传媒大学学报 2026\r",
+      " 11-5363/G2 邮发代号 ： 2-753 单价 ： 总价 ： 2026年 第8期 期刊总录>> 论《京报》在19世纪俄国思想冲突中的两种镜像 下载全文>> 从意",
+      "差与价值回归——基于行动者网络的数字治理研究 下载全文>> 期刊总录 2026年 8期 2026年 2025年 2024年 2023年 2022年 2021年 2020",
+      "年 1979年 期次 8期 7期 6期 5期 4期 3期 2期 1期 2026年 第月 期刊总录>> 论《京报》在19世纪俄国思想冲突中的两种镜像 下载全文>> 从意义",
+      "差与价值回归——基于行动者网络的数字治理研究 下载全文>> 期刊总录 2026年 月 2026年 2025年 2024年 2023年 2022年 2021年 2020年"
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ012_baseline",
+    "label": "新闻大学",
+    "url": "https://m.ncpssd.cn/journal/details?gch=80902X&years=2026",
+    "final_url": "https://m.ncpssd.cn/journal/details?gch=80902X&years=2026",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ012_baseline.html",
+    "sha256": "9a10365d2b14a60ce19673c0998ec12e401fe7c5b6d5a3190ba44f7c4de1874d",
+    "bytes": 60749,
+    "title": "国家哲学社会科学文献中心",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      " ISBN 题名 责任者 索书号 出版者 条码号 新闻大学 新闻大学 2026\r",
+      "0 国内统一刊号 ： CN 31-1157/G2 单价 ： 总价 ： 2026年 第7期 期刊总录>> 谁来书写？——儿童数字游戏的田野研究与共创性文本实践 下载全文>",
+      "革命的询唤：新四军报刊对敌后人民的组织与动员 下载全文>> 期刊总录 2026年 7期 2026年 2025年 2024年 2023年 2022年 2021年 2020",
+      "011年 2010年 期次 7期 6期 5期 4期 3期 2期 1期 2026年 第月 期刊总录>> 谁来书写？——儿童数字游戏的田野研究与共创性文本实践 下载全文>>",
+      "革命的询唤：新四军报刊对敌后人民的组织与动员 下载全文>> 期刊总录 2026年 月 2026年 2025年 2024年 2023年 2022年 2021年 2020年"
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ013_baseline",
+    "label": "新闻记者",
+    "url": "https://www.xinwenjizhe.cn/",
+    "status": "failed",
+    "errors": [
+      "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+      "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
+    ],
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ014_baseline",
+    "label": "新闻界",
+    "url": "https://news.cbpt.cnki.net/portal/journal/portal/client/index",
+    "final_url": "https://news.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ014_baseline.html",
+    "sha256": "8fd389809ace777e03727800c2b0be93da8fc2fc21c50081c269b5e6e59ef16b",
+    "bytes": 388849,
+    "title": "新闻界",
+    "portal_issues": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "year_issue_contexts": [
+      "ail-Alert 本期目次 过刊浏览 网络首发 被引排行 下载排行 2026年08期 前沿视点·AI新闻创新的深度视觉化 深度视觉化：数智时代新闻创新的文化逻辑 常江",
+      "商之间搭建多元对话空间，并以包容性的职业规范迈向更具人本关怀的未来。 2026",
+      "平台治理的路径以及全球新闻秩序的重塑，具有至关重要的理论与现实意义。 2026",
+      "命余晖，通过数字告别展现出生命力，反映了一种“向死而生”的生命力量。 2026",
+      "     ] HTML PDF 引用本文 本期统计数据 more>> 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017",
+      "1991 1990 1989 1988 1987 1986 1985 2026 08 07 06 05 04 03 02 01 2025 12 11 10 09 08 ",
+      "流中重新锚定真实主体性的重要媒介文化实践。 （录用定稿）网络首发时间：2026-11-02 16:29:34",
+      "叙事交织的语境中审视其情感张力与文化后果。 （录用定稿）网络首发时间：2026-11-02 16:08:06",
+      "间的互动协调，这是从业者采纳新技术的关键。 （录用定稿）网络首发时间：2026-10-30 16:56:29"
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "javascript:;"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ015_baseline",
+    "label": "新闻与传播评论",
+    "url": "https://whds.cbpt.cnki.net/portal/journal/portal/client/index",
+    "final_url": "https://whds.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ015_baseline.html",
+    "sha256": "141e5112fe5d9c2fdd64087949f8119000917a1f97e9e5e31dcde16646fc838f",
+    "bytes": 268915,
+    "title": "新闻与传播评论",
+    "portal_issues": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "year_issue_contexts": [
+      "2096-5443 本期目次 过刊浏览 网络首发 被引排行 下载排行 2026年06期 新闻传播学_中国自主知识体系建构研究 “中国产品向中国品牌转变”的科学内涵、驱动",
+      "、长期布局、软硬兼备的转型路径，助力我国从制造大国稳步迈向品牌强国。 2026",
+      "验逻辑提供理论参照，也为新闻机构优化生产流程与用户体验提供实践借鉴。 2026",
+      "提供一张清晰的本体论地图，以推动场景研究走向更具解释效力的理论建构。 2026",
+      "内容中的选择与重组，具体的内容组织使不同价值成为叙述重点或背景条件。 2026",
+      "了经验证据，也为反思具身自主性与数据规训之间的张力找到批判性切入点。 2026",
+      "     ] HTML PDF 引用本文 本期统计数据 more>> 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017",
+      "2006 2005 2004 2003 2002 2001 2000 2026 06 05 04 03 02 01 2025 06 05 04 03 02 01 202"
+    ],
+    "links_2026": [
+      {
+        "text": "投稿指南",
+        "href": "https://publishmedia.cbpt.cnki.net/portal/minio/webs/whds/media/web/2026/08/06/《新闻与传播评论》出版规范（2026版) .pdf"
+      },
+      {
+        "text": "2026",
+        "href": "javascript:;"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ016_baseline",
+    "label": "新闻与传播研究",
+    "url": "https://m.ncpssd.cn/journal/details?gch=83042X&years=2026",
+    "final_url": "https://m.ncpssd.cn/journal/details?gch=83042X&years=2026",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ016_baseline.html",
+    "sha256": "959cbb1e44975e0d95d9dfa703d2bf00b6df9b45c0a74ed2fc91ebf47db16b27",
+    "bytes": 66989,
+    "title": "国家哲学社会科学文献中心",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "题名 责任者 索书号 出版者 条码号 新闻与传播研究 新闻与传播研究 2026\r",
+      "11-3320/G2 邮发代号 ： 80-998 单价 ： 总价 ： 2026年 第10期 期刊总录>> 现代化想象力的未来传播：国际传播视角下中国乡村传播自主知识体系",
+      "下载全文>> 个人信息侵权归责原则类型化研究 下载全文>> 期刊总录 2026年 10期 2026年 2025年 2024年 2023年 2022年 2021年 202",
+      " 期次 10期 9期 8期 7期 6期 5期 4期 3期 2期 1期 2026年 第月 期刊总录>> 现代化想象力的未来传播：国际传播视角下中国乡村传播自主知识体系建构",
+      "下载全文>> 个人信息侵权归责原则类型化研究 下载全文>> 期刊总录 2026年 月 2026年 2025年 2024年 2023年 2022年 2021年 2020年"
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ017_baseline",
+    "label": "新闻与写作",
+    "url": "https://xwxz.cbpt.cnki.net/portal/journal/portal/client/index",
+    "final_url": "https://xwxz.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ017_baseline.html",
+    "sha256": "efa756ce8769f6d932090841d1de2e337d761cae8ae6223ba982a93d98d9091f",
+    "bytes": 474006,
+    "title": "新闻与写作",
+    "portal_issues": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "year_issue_contexts": [
+      " 今日访问量: 0 本期目次 过刊浏览 网络首发 被引排行 下载排行 2026年10期 刊首语 当AI成为入口：传播生态的又一次范式转移 胡泳; <正>近三十年来，传播",
+      "介——谁在说、基于什么证据说、是否存在其他说法——很容易被一并隐去。 2026",
+      "与人机关系带来怎样的机遇与挑战，这是本期专题试图回应的核心研究问题。 2026",
+      "既是理解智能传播的分析框架，也是建设智能传播能力需要面对的实践命题。 2026",
+      "验、人机边界的持续划定等策略，展现出技术浪潮之下人的主体性与能动性。 2026",
+      "实”世界的情境，但集体性的过度“真实感”的追求反倒会带来虚幻的终局。 2026",
+      "     ] HTML PDF 引用本文 本期统计数据 more>> 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017",
+      "1990 1989 1988 1987 1986 1985 1984 2026 10 09 08 07 06 05 04 03 02 01 2025 12 11 10 "
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "javascript:;"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ018_baseline",
+    "label": "中国编辑",
+    "url": "https://bjzg.cbpt.cnki.net/portal/journal/portal/client/index",
+    "final_url": "https://bjzg.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ018_baseline.html",
+    "sha256": "894224cd1412427efd605471e03b88f3ec3970f2452240cf4be043054f790118",
+    "bytes": 263288,
+    "title": "中国编辑",
+    "portal_issues": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    "year_issue_contexts": [
+      " 今日访问量: 0 本期目次 过刊浏览 网络首发 被引排行 下载排行 2026年10期 中国出版学自主知识体系构建 出版融合发展的历史演进、实践成果与学理思辨 高晓虹",
+      "持续推动实践经验向理论知识转化，加快构建中国特色出版学自主知识体系。 2026",
+      "革路径，为出版企业落实规划任务、实现双效统一提供理论依据与实践方案。 2026",
+      "架构、评价机制三个维度提出实施路径，为出版业数字化转型提供理论参考。 2026",
+      "     ] HTML PDF 引用本文 本期统计数据 more>> 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017",
+      "2008 2007 2006 2005 2004 2003 2002 2026 10 09 08 07 06 05 04 03 02 01 2025 12 11 10 ",
+      "成为出版业高质量发展的新动能新选择新赛道。 （录用定稿）网络首发时间：2026-08-24 09:34:42",
+      "论解释机制—行业反哺验证”的知识生产闭环。 （录用定稿）网络首发时间：2026-06-03 17:08:53"
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "javascript:;"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ019_baseline",
+    "label": "中国出版",
+    "url": "https://m.ncpssd.cn/journal/details?gch=97201X&years=2026",
+    "final_url": "https://m.ncpssd.cn/journal/details?gch=97201X&years=2026",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ019_baseline.html",
+    "sha256": "936ae1e7d96032a625513d648e76680103ad0366387b2f8ccf73dbb0f707a8ac",
+    "bytes": 87919,
+    "title": "国家哲学社会科学文献中心",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      " ISBN 题名 责任者 索书号 出版者 条码号 中国出版 中国出版 2026\r",
+      "6 国内统一刊号 ： CN 11-2807/G2 单价 ： 总价 ： 2026年 第11期 期刊总录>> 以阅读润心 以版权护航 下载全文>> 推进全民阅读高质量发展的",
+      "> 中国职业教育国际化范例创新经验的理论书写 下载全文>> 期刊总录 2026年 11期 2026年 2025年 2024年 2023年 2022年 2021年 202",
+      "11期 10期 9期 8期 7期 6期 5期 4期 3期 2期 1期 2026年 第月 期刊总录>> 以阅读润心 以版权护航 下载全文>> 推进全民阅读高质量发展的媒体",
+      "> 中国职业教育国际化范例创新经验的理论书写 下载全文>> 期刊总录 2026年 月 2026年 2025年 2024年 2023年 2022年 2021年 2020年"
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ020_baseline",
+    "label": "中国科技期刊研究",
+    "url": "https://www.cjstp.cn/CN/archive_by_issues",
+    "final_url": "https://www.cjstp.cn/CN/archive_by_issues",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ020_baseline.html",
+    "sha256": "2725ce74a1c707c23c66b489b26113617cf607f6879976e861cf26b85d9fca8e",
+    "bytes": 398,
+    "title": "",
+    "portal_issues": [],
+    "year_issue_contexts": [],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ011_publisher",
+    "label": "现代传播主办方",
+    "url": "https://periodical.cuc.edu.cn/_s156/main.psp",
+    "final_url": "https://periodical.cuc.edu.cn/_s156/main.psp",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ011_publisher.html",
+    "sha256": "06f2ff0af0e001310de39b6fa35dc2845e0797f4296160675908593b3d03d31b",
+    "bytes": 53610,
+    "title": "学术平台发展中心",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "中国传媒大学年鉴 中国文化传播学刊 最新上线 查看更多> 《现代传播》2026年第10期目录 2026-10-28 欢迎订阅2027年《现代传播》 2026-10-13",
+      " 《现代传播》2026年第9期目录 2026-09-24 《现代传播》2026年第8期目录 2026-08-17 《现代传播》2026年第7期目录 2026-07-27",
+      " 《现代传播》2026年第6期目录 2026-06-25 《现代传播》2026年第5期目录 2026-05-27 精品刊物 新闻公告 查看更多> 第八届中国政治传播研究",
+      "学术论坛征稿通知 2026-03-30 会议征稿｜跨界艺术 2026：音乐、媒介与全球传播青年学者论坛 2026-03-30 喜报 | 《新闻传播学刊》“特稿",
+      "24-03-15 喜讯 | 《新闻传播学刊》入选CSSCI（2025—2026）扩展... 2025-09-04 《现代传播》CSSCI来源期刊（2025—2026）收",
+      "录证书 2025-09-02 《现代出版》入选CSSCI（2025-2026）来源期刊 2025-09-02 《艺术传播研究》人大复印报刊材料转载率再创佳绩 2025"
+    ],
+    "links_2026": [
+      {
+        "text": "《现代传播》2026年第10期目录",
+        "href": "https://mp.weixin.qq.com/s/_dQTdTHK2qbhzkUbkJe0qQ"
+      },
+      {
+        "text": "《现代传播》2026年第9期目录",
+        "href": "https://mp.weixin.qq.com/s/8igWNDNwNWsxXyqfhsBJwA"
+      },
+      {
+        "text": "《现代传播》2026年第8期目录",
+        "href": "https://mp.weixin.qq.com/s/CSax8wsG7rubCZdOJoe6rg"
+      },
+      {
+        "text": "《现代传播》2026年第7期目录",
+        "href": "https://mp.weixin.qq.com/s/F-o0GTyD-7mtWKyWlzLy-w"
+      },
+      {
+        "text": "《现代传播》2026年第6期目录",
+        "href": "https://mp.weixin.qq.com/s/Sb_sL0yxpWTwbK0EH-dv8g"
+      },
+      {
+        "text": "《现代传播》2026年第5期目录",
+        "href": "https://mp.weixin.qq.com/s/kpJWe-Bt6wqFY6flbA7A9g"
+      },
+      {
+        "text": "会议征稿｜跨界艺术 2026：音乐、媒介与全球传播青年学者论坛",
+        "href": "https://mp.weixin.qq.com/s/bDBrTvqrvSyH5bUs-35xvg"
+      },
+      {
+        "text": "喜讯 | 《新闻传播学刊》入选CSSCI（2025—2026）扩展...",
+        "href": "https://mp.weixin.qq.com/s/rUcoNuHrcgurkrbBz6FXKw"
+      },
+      {
+        "text": "《现代传播》CSSCI来源期刊（2025—2026）收录证书",
+        "href": "https://mp.weixin.qq.com/s/XE41LDicIZkMwk7BX3NB_g"
+      },
+      {
+        "text": "《现代出版》入选CSSCI（2025-2026）来源期刊",
+        "href": "https://mp.weixin.qq.com/s/LVkMLYpCtEYQef8lpvU5sw"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ007_current",
+    "label": "国际新闻界当期",
+    "url": "http://cjjc.ruc.edu.cn/CN/current",
+    "final_url": "http://cjjc.ruc.edu.cn/CN/current",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_current.html",
+    "sha256": "56418f532c4a986e702930b38b05d1af6de38858ade913647e077fe1866a386c",
+    "bytes": 64663,
+    "title": "国际新闻界",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "阅 联系我们 English 投稿指南 格式规范 期刊首页 当期目录 2026年, 第48卷, 第1期 刊出日期：2026-01-23 封面文件 目录文件 全选 | 本",
+      "年中国的新闻学研究 《国际新闻界》新闻学年度综述课题组 国际新闻界. 2026, 48(1): 6-24. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视化 ",
+      "年中国的传播学研究 《国际新闻界》传播学年度综述课题组 国际新闻界. 2026, 48(1): 25-49. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视化",
+      "存”：2025年新媒体与智能传播研究综述 苏涛, 彭兰 国际新闻界. 2026, 48(1): 50-68. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视化",
+      "：“十四五”华夏传播研究的进展与反思 王学敏, 谢清果 国际新闻界. 2026, 48(1): 69-86. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视化",
+      "年中国的马克思主义新闻观研究 邓绍根, 李欢, 潘若冰 国际新闻界. 2026, 48(1): 87-104. 摘要 ( ) PDF全文 ( ) HTML ( ) 可视",
+      "设的政策执行分析——基于G省A县的考察 罗昕, 张瑾杰 国际新闻界. 2026, 48(1): 105-123. 摘要 ( ) PDF全文 ( ) HTML ( ) 可",
+      "络社群“驯化”下中老年人媒体信任的重构 郭郡郡, 冯可 国际新闻界. 2026, 48(1): 124-144. 摘要 ( ) PDF全文 ( ) HTML ( ) 可",
+      "媒介干预对青少年抑郁的双刃剑影响效应研究 任围, 黄蓉 国际新闻界. 2026, 48(1): 145-165. 摘要 ( ) PDF全文 ( ) HTML ( ) 可",
+      "思“机器问题”与机器人权利——专访大卫·贡克尔 蓝剑锋 国际新闻界. 2026, 48(1): 166-176. 摘要 ( ) PDF全文 ( ) HTML ( ) 可"
+    ],
+    "links_2026": [
+      {
+        "text": "封面文件",
+        "href": "http://cjjc.ruc.edu.cn/fileup/1002-5685/COVER/20260427135305_coverfile_cn.jpg"
+      },
+      {
+        "text": "目录文件",
+        "href": "http://cjjc.ruc.edu.cn/fileup/1002-5685/COVER/20260427135305_directoryfile_cn.pdf"
+      },
+      {
+        "text": "2025年中国的新闻学研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/6"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/6"
+      },
+      {
+        "text": "2025年中国的传播学研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/25"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/25"
+      },
+      {
+        "text": "直面“数智化生存”：2025年新媒体与智能传播研究综述",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/50"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/50"
+      },
+      {
+        "text": "迈向自主知识体系的中国传播学：“十四五”华夏传播研究的进展与反思",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/69"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/69"
+      },
+      {
+        "text": "钩深致远：2025年中国的马克思主义新闻观研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/87"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/87"
+      },
+      {
+        "text": "县级融媒体中心建设的政策执行分析——基于G省A县的考察",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/105"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/105"
+      },
+      {
+        "text": "制度消解与关系补偿：网络社群“驯化”下中老年人媒体信任的重构",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/124"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/124"
+      },
+      {
+        "text": "保护还是束缚?限制型媒介干预对青少年抑郁的双刃剑影响效应研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/145"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/145"
+      },
+      {
+        "text": "人、物、机器：重思“机器问题”与机器人权利——专访大卫·贡克尔",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/166"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/166"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ007_top",
+    "label": "国际新闻界官方浏览榜",
+    "url": "http://cjjc.ruc.edu.cn/CN/article/showBrowseTopList.do",
+    "final_url": "http://cjjc.ruc.edu.cn/CN/article/showBrowseTopList.do",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ007_top.html",
+    "sha256": "6f4750aac28aa9f8b96b00f8db4c0788620d724f6a2cfd271276823dfc65e8ea",
+    "bytes": 183445,
+    "title": "国际新闻界",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "                            \t\t2026, 48(1): \r",
+      "                            \t\t2026, 48(2): \r"
+    ],
+    "links_2026": [
+      {
+        "text": "直面“数智化生存”：2025年新媒体与智能传播研究综述",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/50"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/50"
+      },
+      {
+        "text": "2025年中国的传播学研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/25"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/25"
+      },
+      {
+        "text": "2025年中国的新闻学研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/6"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/6"
+      },
+      {
+        "text": "母职何以赋能?数智技术环境下媒体妈妈的工作—家庭边界协商实践",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/26"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/26"
+      },
+      {
+        "text": "新闻消费中的算法厌恶：有关推荐文本主观评价偏差的实验研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/115"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/115"
+      },
+      {
+        "text": "腕间社会化：电话手表对儿童认知、角色与价值的双向调适",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/70"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/70"
+      },
+      {
+        "text": "保护还是束缚?限制型媒介干预对青少年抑郁的双刃剑影响效应研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/145"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/145"
+      },
+      {
+        "text": "“你有一条新消息”：青年移动社交中的互动规范及其影响",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/138"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/138"
+      },
+      {
+        "text": "再性别化还是去性别化：智能家居技术如何重塑家庭性别分工?",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/47"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/47"
+      },
+      {
+        "text": "制度消解与关系补偿：网络社群“驯化”下中老年人媒体信任的重构",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/124"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/124"
+      },
+      {
+        "text": "钩深致远：2025年中国的马克思主义新闻观研究",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/87"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/87"
+      },
+      {
+        "text": "照见“关系”之网：农村家庭监控社会实践与“情境主义技术信任”的生成",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/6"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/6"
+      },
+      {
+        "text": "“湍流”不息：超表征视野下数字地图的媒介实践",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/92"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/92"
+      },
+      {
+        "text": "县级融媒体中心建设的政策执行分析——基于G省A县的考察",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/105"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/105"
+      },
+      {
+        "text": "嵌入“地理媒介”之中：“中国潮玩”空间传播的现实纹迹与学理可能——以泡泡玛特为个案与斯科特·麦夸尔（Scott McQuire）共谈",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/163"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I2/163"
+      },
+      {
+        "text": "迈向自主知识体系的中国传播学：“十四五”华夏传播研究的进展与反思",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/69"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/69"
+      },
+      {
+        "text": "人、物、机器：重思“机器问题”与机器人权利——专访大卫·贡克尔",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/166"
+      },
+      {
+        "text": "摘要",
+        "href": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1/166"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ004_publisher",
+    "label": "出版科学官网",
+    "url": "http://cbkx.whu.edu.cn/",
+    "final_url": "http://cbkx.whu.edu.cn/",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ004_publisher.html",
+    "sha256": "c4ee9f445519aa27ea9500c9ffee0afbf40ed99349622553bf8f98ac008eb59b",
+    "bytes": 416,
+    "title": "",
+    "portal_issues": [],
+    "year_issue_contexts": [],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ019_vip",
+    "label": "中国出版维普目录",
+    "url": "https://www.cqvip.com/journal/97201X/97201X",
+    "final_url": "https://www.cqvip.com/journal/97201X/97201X",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ019_vip.html",
+    "sha256": "e6a92c04cd785b5d6f5ee94a82394c3ec75ee6f28e242908f1d42b10ad751ed4",
+    "bytes": 116211,
+    "title": "中国出版 | 期刊-维普官网",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "版文献 期刊详情 新发布(2025版) 分析评价 篇名 作者 无数据 2026 2026 12 11 10 9 8 7 6 5 4 3 2 1 2025 2025 20",
+      "979 1979 1978 1978 1 2 3 4 5 目录 封面 2026年12期 共：13篇 本期话题 马国 3-5 高世屹 胡春玲 6-10 丛立先 潘书杭 1",
+      "-61 全民阅读 冯帆 魏康乐 62-67 李义杰 郑昊 68-72 2026年12期 2026年12期 关于维普 公司介绍 产品服务 联系我们 问题帮助 使用帮助 常"
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "/journal/97201X/97201X/2026"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ012_vip",
+    "label": "新闻大学维普目录",
+    "url": "https://www.cqvip.com/journal/80902X/80902X",
+    "final_url": "https://www.cqvip.com/journal/80902X/80902X",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ012_vip.html",
+    "sha256": "7e509ba0d6884ffcaaaff51f5662faad686fd4bdcef45e2e260db7a8367f2061",
+    "bytes": 104675,
+    "title": "新闻大学 | 期刊-维普官网",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "版文献 期刊详情 新发布(2025版) 分析评价 篇名 作者 无数据 2026 2026 7 6 5 4 3 2 1 2025 2025 2024 2024 2023 ",
+      "982 1982 1981 1981 1 2 3 4 5 目录 封面 2026年7期 共：8篇 中国新闻传播学自主知识体系建设 孙信茹 钱浩 1-20 常江 李想 21",
+      " 张媛 杨珂欣 93-103 新闻史 钱帆帆 张晓锋 104-117 2026年7期 2026年7期 关于维普 公司介绍 产品服务 联系我们 问题帮助 使用帮助 常见问"
+    ],
+    "links_2026": [
+      {
+        "text": "2026",
+        "href": "/journal/80902X/80902X/2026"
+      }
+    ],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ010_publisher",
+    "label": "现代出版主办方",
+    "url": "https://periodical.cuc.edu.cn/8283/list.htm",
+    "final_url": "https://periodical.cuc.edu.cn/8283/list.htm",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ010_publisher.html",
+    "sha256": "3e5ec9cd3b2168ec192da0e67dafc358fdab9ec879ce572cd89175514d157054",
+    "bytes": 23390,
+    "title": "期刊导航",
+    "portal_issues": [],
+    "year_issue_contexts": [],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  },
+  {
+    "probe_id": "CNJ002_publisher",
+    "label": "编辑之友",
+    "url": "http://bjzy.sxpmg.com/",
+    "final_url": "https://bjzy.sxpmg.com/",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\CNJ002_publisher.html",
+    "sha256": "76d8feda7ad5f697d4024aed53462a461568efc188ea025db4108faf2b8047af",
+    "bytes": 236709,
+    "title": "编辑之友",
+    "portal_issues": [],
+    "year_issue_contexts": [
+      "首页 数字馆 思想库 沙龙厅 人物轩 品读架 术业角 编读桥 找我们 2026年4月2日下午，《编辑之友》“全民阅读研究”重点专栏建设座谈会在北京中国国际出版交流中心举"
+    ],
+    "links_2026": [],
+    "attempts": 1,
+    "retrieved_date": "2026-11-29"
+  }
+]

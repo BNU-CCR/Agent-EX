@@ -1,0 +1,35 @@
+{
+  "as_of": "2026-11-29",
+  "venue_id": "CNJ020",
+  "journal": "中国科技期刊研究",
+  "verified_visible_2026_issues": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "collected_issues": 8,
+  "issue_sets_complete": 8,
+  "records_retrieved": 140,
+  "records_screened": 140,
+  "unique_article_ids": 140,
+  "abstracts_available": 0,
+  "abstracts_missing": 140,
+  "tier_counts": {
+    "U": 126,
+    "D": 14
+  },
+  "baseline_records_for_journal": 0,
+  "added_over_baseline": 140,
+  "retrieved_last_issue": "2026#8",
+  "verified_available_last_issue": "at least2026#8 in CQVIP current visible source",
+  "publication_tail_confirmed": false,
+  "remaining_gap": "2022-2025 not collected by this bounded supplement; actual publisher later2026 issues/online-first tail remains outside this source evidence",
+  "raw_location": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\closing_tails\\cjstp_extra",
+  "scope_complete": "All public CQVIP catalog records for the 8 specific returned2026 issues, not full2022+ journal coverage",
+  "no_fulltext_or_abstract_fetch": true
+}

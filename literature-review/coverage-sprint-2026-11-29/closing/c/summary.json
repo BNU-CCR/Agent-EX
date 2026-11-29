@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-11-29",
+  "baseline_commit": "1011fa51f5bbd74d209bfb9eee71ff5e298777b9",
+  "baseline_C": 37,
+  "rows": 37,
+  "triage_groups": {
+    "方法议程/综述": 14,
+    "实质形式化方法": 13,
+    "一般AI/学科背景": 10
+  },
+  "method_map_eligible": 24,
+  "formal_or_date_pending": 3,
+  "general_background_not_for_method_map": 10,
+  "original_pool_unchanged": true,
+  "source_window_note": "首次正式发表边界待核条目保留但不计已确认2022+形式模型；原工作池tier不改",
+  "input_pool_sha256": "0376d578ddec131c0533fcce639f072696361bd7f8196b71040279dac94fe29a",
+  "raw_reuse_cache": "C:/Users/Bai Yuexi/AppData/Local/Temp/agentex-coverage-20261129/closing_c/reused_inputs.json",
+  "no_fulltext_audit_or_reproduction": true
+}
