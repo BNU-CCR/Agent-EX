@@ -6,7 +6,7 @@
 
 [59项方法证据](closing/method_evidence_59.csv)为43本版方法谱系可用／6待核／10一般背景；[用途期刊表](closing/journals/JOURNAL_PRIORITIES_BY_USE.md)按三种用途分13项，原12优先标记只作基线。核心79不变。以下保留上一轮广度版数字与过程。
 
-## 最新交付：11月30日汇报可用版（11月29日生成）
+## 上一轮广度基线（1011fa5；非当前统计）
 
 - [短报告与具体缺口](REPORT_FOR_2026-11-30.md)｜[113刊逐刊四层状态CSV](coverage_113_current.csv)｜[本批对账](delivery_check.json)。
 - 英文93刊180纸电ISSN接口限定集合全部取得并规则初筛，合并30,469条DOI；可用摘要13,392，缺17,077。
@@ -15,7 +15,7 @@
 - [方法—期刊长名单](METHOD_JOURNAL_LONGLIST.md)／[完整CSV](method_journal_longlist.csv)：74载体，12刊优先进一步评估；[15项下一步阅读](priority_reading.csv)。
 - [英文采集](acquisition/README.md)｜[英文初筛](screening/README.md)｜[中文覆盖](chinese/README.md)。规则初筛、助理复判与缺摘要待查分开，不称人类双筛或全领域查全。
 
-以下为本次任务接续前的基线快照，30,226条／30发现等历史数字保留；当前计数以上述新交付为准。
+以下继续保留更早的接续基线，30,226条／30发现等数字均为历史快照；当前统计以本文件顶部收尾版及closing目录为准。
 
 ## 先看执行文件
 
