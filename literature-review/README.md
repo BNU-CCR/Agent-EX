@@ -1,5 +1,7 @@
 # 当前交付：社会模拟领域地图与方法专题库
 
+- **广度优先接续（2026-11-29）：[给 Codex 的任务 MD](coverage-sprint-2026-11-29/CODEX_BREADTH_FIRST_PASS_2026-11-29.md)｜[本轮补查结果](coverage-sprint-2026-11-29/README.md)**。固定93本SSCI＋20本CSSCI，113刊公开首查完成；另取回93个主ISSN的30,226条Crossref题录，电子ISSN并集、摘要初筛和中文完整题录接续推进。
+
 - **覆盖范围必读：[期刊逐项查验与未完成原因（2026-11-29）](reports/journal_coverage_accountability_2026-11-29.md)**。没有完成新闻传播SSCI／CSSCI全刊系统遍历；公开主题补查、目录身份核实、单篇阅读及发表地图分别记账。
 
 - **组会先读：[社会模拟领域文献地图](SOCIAL_SIMULATION_FIELD_MAP.md)**：发展、10个研究板块、近期代表研究、期刊与共同体；项目定位在末尾。

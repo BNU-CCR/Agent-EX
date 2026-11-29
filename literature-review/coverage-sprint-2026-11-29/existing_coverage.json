@@ -1,0 +1,1306 @@
+{
+  "audit_date": "2026-11-29 Asia/Shanghai",
+  "repository": "BNU-CCR/Agent-EX",
+  "branch": "codex/social-identity-network-2x3",
+  "comparison_commit": "c7441500c14be8da71d8331046bf7c4d9b491a0c",
+  "source_blobs": {
+    "journals_master": "6de9b56a4eca761973a2eeca79b937d30c8670bc",
+    "search_log": "c7567cd0db537d7f16a1c11537c4f396a0300d8b",
+    "search_strategy": "ade85e1b797cced0e732e683e8740adf1989cde6",
+    "original_task": "02af90c51d58ff45731d8bd82aac03723c3d3883"
+  },
+  "counts": {
+    "total_journals": 55,
+    "communication_draft": 12,
+    "english_supplement": 2,
+    "cssci_source_catalog": 20,
+    "other_problem_led_source_journals": 18,
+    "unconfirmed_extension_leads": 3,
+    "declared_public_supplement": 34,
+    "source_verification_only": 18,
+    "not_searched": 3,
+    "english": 26,
+    "chinese": 29,
+    "original_log_rows": 231,
+    "current_log_rows": 1966,
+    "original_public_query_rows": 144,
+    "original_english_journal_queries": 31,
+    "english_journals_with_direct_old_queries": 12,
+    "chinese_journal_queries": 24,
+    "chinese_journals_with_direct_old_queries": 20
+  },
+  "journal_todos": [
+    {
+      "journal_id": "CMM",
+      "title": "Communication Methods and Measures",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 3,
+      "direct_journal_query_ids": [
+        "E02",
+        "E05",
+        "E25"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E02",
+          "query": "\"Communication Methods and Measures\" \"agent-based\" 2022 2023 2024 2025"
+        },
+        {
+          "search_id": "E05",
+          "query": "site.tandfonline.com \"Communication Methods and Measures\" simulation \"2024\""
+        },
+        {
+          "search_id": "E25",
+          "query": "\"Communication Methods and Measures\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "EV12",
+        "EV16"
+      ],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "CCR",
+      "title": "Computational Communication Research",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 3,
+      "direct_journal_query_ids": [
+        "E03",
+        "E06",
+        "E26"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E03",
+          "query": "\"Computational Communication Research\" \"simulation\" 2022 2023 2024"
+        },
+        {
+          "search_id": "E06",
+          "query": "site.aup-online.com \"Computational Communication Research\" \"agent\""
+        },
+        {
+          "search_id": "E26",
+          "query": "\"Computational Communication Research\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "EV01",
+        "EV02",
+        "EV03",
+        "EV04",
+        "EV05",
+        "EV06",
+        "EV07",
+        "EC01",
+        "EC02",
+        "EC03",
+        "EC04",
+        "CCR-FOLLOW-01",
+        "CCR-FOLLOW-02",
+        "CCR-FOLLOW-03",
+        "CCR-FOLLOW-04",
+        "CCR-FOLLOW-05",
+        "CCR-FOLLOW-06",
+        "CCR-FOLLOW-07",
+        "CCR-FOLLOW-08",
+        "CCR-FOLLOW-09"
+      ],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "JOC",
+      "title": "Journal of Communication",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 4,
+      "direct_journal_query_ids": [
+        "E04",
+        "E07",
+        "E15",
+        "E21"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E04",
+          "query": "\"Journal of Communication\" \"agent-based\" 2022 2023 2024 2025"
+        },
+        {
+          "search_id": "E07",
+          "query": "site.academic.oup.com/joc \"simulation\" \"2023\""
+        },
+        {
+          "search_id": "E15",
+          "query": "\"Journal of Communication\" \"simulation\" \"2025\""
+        },
+        {
+          "search_id": "E21",
+          "query": "\"Journal of Communication\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "NMS",
+      "title": "New Media & Society",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 3,
+      "direct_journal_query_ids": [
+        "E08",
+        "E13",
+        "E22"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E08",
+          "query": "site.journals.sagepub.com \"New Media & Society\" \"agent-based\" \"2024\""
+        },
+        {
+          "search_id": "E13",
+          "query": "\"New Media & Society\" \"agent-based model\" 2022 2023 2024 2025 2026"
+        },
+        {
+          "search_id": "E22",
+          "query": "\"New Media & Society\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "SMS",
+      "title": "Social Media + Society",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 3,
+      "direct_journal_query_ids": [
+        "E10",
+        "E14",
+        "E23"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E10",
+          "query": "\"Social Media + Society\" \"agent-based\" 2022 2023 2024 2025"
+        },
+        {
+          "search_id": "E14",
+          "query": "\"Social Media + Society\" \"simulation\" \"opinion\""
+        },
+        {
+          "search_id": "E23",
+          "query": "\"Social Media + Society\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "DJ",
+      "title": "Digital Journalism",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "E11",
+        "E24"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E11",
+          "query": "\"Digital Journalism\" \"agent-based\" 2022 2023 2024 2025"
+        },
+        {
+          "search_id": "E24",
+          "query": "\"Digital Journalism\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "HCR",
+      "title": "Human Communication Research",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 3,
+      "direct_journal_query_ids": [
+        "E09",
+        "E16",
+        "E27"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E09",
+          "query": "\"Human Communication Research\" \"agent-based\" 2022 2023 2024 2025"
+        },
+        {
+          "search_id": "E16",
+          "query": "\"Human Communication Research\" \"simulation\" \"2025\""
+        },
+        {
+          "search_id": "E27",
+          "query": "\"Human Communication Research\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "EV08"
+      ],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "CR",
+      "title": "Communication Research",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "E12",
+        "E28"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E12",
+          "query": "\"Communication Research\" \"agent-based\" 2022 2023 2024 2025"
+        },
+        {
+          "search_id": "E28",
+          "query": "\"Communication Research\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [
+        {
+          "search_id": "E03",
+          "query": "\"Computational Communication Research\" \"simulation\" 2022 2023 2024"
+        },
+        {
+          "search_id": "E06",
+          "query": "site.aup-online.com \"Computational Communication Research\" \"agent\""
+        },
+        {
+          "search_id": "E09",
+          "query": "\"Human Communication Research\" \"agent-based\" 2022 2023 2024 2025"
+        },
+        {
+          "search_id": "E16",
+          "query": "\"Human Communication Research\" \"simulation\" \"2025\""
+        },
+        {
+          "search_id": "E26",
+          "query": "\"Computational Communication Research\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        },
+        {
+          "search_id": "E27",
+          "query": "\"Human Communication Research\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "record_access_ids": [
+        "EV09",
+        "EV10"
+      ],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "PC",
+      "title": "Political Communication",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "E17",
+        "E29"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E17",
+          "query": "\"Political Communication\" \"agent-based\" \"2022\" \"2023\" \"2024\" \"2025\""
+        },
+        {
+          "search_id": "E29",
+          "query": "\"Political Communication\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "JCMC",
+      "title": "Journal of Computer-Mediated Communication",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "E18",
+        "E32"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E18",
+          "query": "\"Journal of Computer-Mediated Communication\" \"agent-based\" \"2022\" \"2023\" \"2024\""
+        },
+        {
+          "search_id": "E32",
+          "query": "\"Journal of Computer-Mediated Communication\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "EV15",
+        "EC05"
+      ],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "CT",
+      "title": "Communication Theory",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "E19",
+        "E31"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E19",
+          "query": "\"Communication Theory\" \"agent-based\" \"2022\" \"2023\""
+        },
+        {
+          "search_id": "E31",
+          "query": "\"Communication Theory\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "EV14"
+      ],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "ICS",
+      "title": "Information, Communication & Society",
+      "scope_type": "communication_draft",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "E20",
+        "E30"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "E20",
+          "query": "\"Information, Communication & Society\" \"agent-based\" \"2023\" \"2024\""
+        },
+        {
+          "search_id": "E30",
+          "query": "\"Information, Communication & Society\" (\"social simulation\" OR \"generative agents\" OR \"multi-agent\") after:2021-12-31 before:2026-11-27"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "EN_BATCH: 对接已核英文母表；同一宽词3组公共初筛或WoS集合检索，保留旧题录去重"
+    },
+    {
+      "journal_id": "SSCR",
+      "title": "Social Science Computer Review",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "EV13"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "EN_SUPP: 先核是否属于本轮SSCI Communication母表；在表则执行统一初筛，否则保留问题驱动补充"
+    },
+    {
+      "journal_id": "AIE",
+      "title": "AI and Ethics",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "pending_MJL",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "EV11"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "EN_SUPP: 先核是否属于本轮SSCI Communication母表；在表则执行统一初筛，否则保留问题驱动补充"
+    },
+    {
+      "journal_id": "CNJ001",
+      "title": "编辑学报",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "CNV001",
+        "CNV21"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV001",
+          "query": "\"编辑学报\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\") 2022 2023 2024 2025 2026"
+        },
+        {
+          "search_id": "CNV21",
+          "query": "\"编辑学报\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ002",
+      "title": "编辑之友",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "CNV002",
+        "CNV22"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV002",
+          "query": "\"编辑之友\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\") 2022 2023 2024 2025 2026"
+        },
+        {
+          "search_id": "CNV22",
+          "query": "\"编辑之友\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ003",
+      "title": "出版发行研究",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "CNV003",
+        "CNV23"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV003",
+          "query": "\"出版发行研究\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\") 2022 2023 2024 2025 2026"
+        },
+        {
+          "search_id": "CNV23",
+          "query": "\"出版发行研究\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ004",
+      "title": "出版科学",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 2,
+      "direct_journal_query_ids": [
+        "CNV004",
+        "CNV24"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV004",
+          "query": "\"出版科学\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\") 2022 2023 2024 2025 2026"
+        },
+        {
+          "search_id": "CNV24",
+          "query": "\"出版科学\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ005",
+      "title": "传媒观察",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV005"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV005",
+          "query": "\"传媒观察\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ006",
+      "title": "当代传播",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV006"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV006",
+          "query": "\"当代传播\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ007",
+      "title": "国际新闻界",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV007"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV007",
+          "query": "\"国际新闻界\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [
+        {
+          "search_id": "CNS003",
+          "query": "\"社会模拟\" \"国际新闻界\" 2022 2023 2024 2025"
+        },
+        {
+          "search_id": "CNS006",
+          "query": "\"国际新闻界\" \"仿真\" \"2023\""
+        },
+        {
+          "search_id": "CNS007",
+          "query": "\"国际新闻界\" \"主体建模\""
+        },
+        {
+          "search_id": "CNS020",
+          "query": "\"仿真\" \"国际新闻界\" \"2024\" \"2025\" \"2026\""
+        }
+      ],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ008",
+      "title": "科技与出版",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV008"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV008",
+          "query": "\"科技与出版\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ009",
+      "title": "全球传媒学刊",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV009"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV009",
+          "query": "\"全球传媒学刊\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ010",
+      "title": "现代出版",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV010"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV010",
+          "query": "\"现代出版\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ011",
+      "title": "现代传播（中国传媒大学学报）",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV011"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV011",
+          "query": "\"现代传播\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ012",
+      "title": "新闻大学",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV012"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV012",
+          "query": "\"新闻大学\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ013",
+      "title": "新闻记者",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV013"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV013",
+          "query": "\"新闻记者\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ014",
+      "title": "新闻界",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV014"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV014",
+          "query": "\"新闻界\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ015",
+      "title": "新闻与传播评论",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV015"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV015",
+          "query": "\"新闻与传播评论\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ016",
+      "title": "新闻与传播研究",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV016"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV016",
+          "query": "\"新闻与传播研究\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [
+        {
+          "search_id": "CNS004",
+          "query": "\"主体\" \"仿真\" \"新闻与传播研究\" 2022 2023 2024"
+        },
+        {
+          "search_id": "CNS008",
+          "query": "\"新闻与传播研究\" \"建模与仿真\""
+        },
+        {
+          "search_id": "CNS041",
+          "query": "\"规律共识网络\" 新闻与传播研究 2025 4 苏凡博 摘要"
+        }
+      ],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ017",
+      "title": "新闻与写作",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV017"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV017",
+          "query": "\"新闻与写作\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ018",
+      "title": "中国编辑",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV018"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV018",
+          "query": "\"中国编辑\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ019",
+      "title": "中国出版",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV019"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV019",
+          "query": "\"中国出版\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "CNJ020",
+      "title": "中国科技期刊研究",
+      "scope_type": "CSSCI_source_subject_catalog",
+      "old_declared_coverage": "public_supplement_only",
+      "index_evidence": "NJU_document_university_mirror_visually_verified;direct_NJU_pending",
+      "direct_journal_query_count": 1,
+      "direct_journal_query_ids": [
+        "CNV020"
+      ],
+      "direct_journal_queries": [
+        {
+          "search_id": "CNV020",
+          "query": "\"中国科技期刊研究\" (\"社会模拟\" OR \"多智能体\" OR \"仿真\" OR \"计算实验\")"
+        }
+      ],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "有逐刊公开主题式；没有字段化数据库及完整分页证据",
+      "next_action": "CN_BATCH: 全20刊作为固定来源集合；执行方法/智能体/模拟用途3组查询，按刊回填命中与题摘筛选状态"
+    },
+    {
+      "journal_id": "V-EPJDS",
+      "title": "EPJ Data Science",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "publisher_explicit;MJL_not_independently_verified",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R002"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-JASSS",
+      "title": "Journal of Artificial Societies and Social Simulation",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "publisher_explicit;MJL_not_independently_verified",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R003",
+        "S-X-VERIFY-R006"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-NCOMMS",
+      "title": "Nature Communications",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R004",
+        "S-X-VERIFY-R013"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-IPM",
+      "title": "Information Processing & Management",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R005",
+        "S-X-VERIFY-R012"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-JRSI",
+      "title": "Journal of the Royal Society Interface",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R007"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-SDR",
+      "title": "System Dynamics Review",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R008"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-SCIADV",
+      "title": "Science Advances",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [
+        {
+          "search_id": "S-X-005",
+          "query": "\"opinion dynamics\" \"LLM\" \"Science Advances\" conventions 2025"
+        },
+        {
+          "search_id": "S-X-009",
+          "query": "\"large language models\" \"social conventions\" \"Science Advances\" 2025 Ashery"
+        }
+      ],
+      "record_access_ids": [
+        "S-X-VERIFY-R009"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-TACL",
+      "title": "Transactions of the Association for Computational Linguistics",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R010"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-RMP",
+      "title": "Reviews of Modern Physics",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R011"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-PLOSONE",
+      "title": "PLOS ONE",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R014"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-AIR",
+      "title": "Artificial Intelligence Review",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R015"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "V-POLAN",
+      "title": "Political Analysis",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-X-VERIFY-R017"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "CNX002",
+      "title": "山东大学学报（哲学社会科学版）",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "该ID未定位到逐刊主题式；跨主题检索中来源命中不能代替",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "CNX001",
+      "title": "系统仿真学报",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-BATCH-CN007"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "CNX003",
+      "title": "知识管理论坛",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-BATCH-CN011"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "CNX004",
+      "title": "智能社会研究",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "该ID未定位到逐刊主题式；跨主题检索中来源命中不能代替",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "CNX005",
+      "title": "情报杂志",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "该ID未定位到逐刊主题式；跨主题检索中来源命中不能代替",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "CNX006",
+      "title": "未来传播",
+      "scope_type": "problem_led_supplement",
+      "old_declared_coverage": "source_verification_only",
+      "index_evidence": "pending_specific_index",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [
+        "S-BATCH-CN016"
+      ],
+      "evidence_interpretation": "本轮旧日志只定位到单篇/来源访问；不可当逐刊主题检索完成",
+      "next_action": "SOURCE_ONLY: 保留已核文章来源；除非进入英文/中文确认母表，不将整刊补扫设为本次完成门"
+    },
+    {
+      "journal_id": "CNEXT01",
+      "title": "出版广角",
+      "scope_type": "extension_lead",
+      "old_declared_coverage": "not_searched",
+      "index_evidence": "unverified_directory_lead",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "该ID未定位到逐刊主题式；跨主题检索中来源命中不能代替",
+      "next_action": "EXT_ONLY: 核对来源版/扩展版身份；不把未确认扩展线索混入20本来源刊分母，优先级低于主表"
+    },
+    {
+      "journal_id": "CNEXT02",
+      "title": "出版与印刷",
+      "scope_type": "extension_lead",
+      "old_declared_coverage": "not_searched",
+      "index_evidence": "unverified_directory_lead",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "该ID未定位到逐刊主题式；跨主题检索中来源命中不能代替",
+      "next_action": "EXT_ONLY: 核对来源版/扩展版身份；不把未确认扩展线索混入20本来源刊分母，优先级低于主表"
+    },
+    {
+      "journal_id": "CNEXT03",
+      "title": "传媒",
+      "scope_type": "extension_lead",
+      "old_declared_coverage": "not_searched",
+      "index_evidence": "unverified_directory_lead",
+      "direct_journal_query_count": 0,
+      "direct_journal_query_ids": [],
+      "direct_journal_queries": [],
+      "title_mentions_elsewhere": [],
+      "record_access_ids": [],
+      "evidence_interpretation": "该ID未定位到逐刊主题式；跨主题检索中来源命中不能代替",
+      "next_action": "EXT_ONLY: 核对来源版/扩展版身份；不把未确认扩展线索混入20本来源刊分母，优先级低于主表"
+    }
+  ],
+  "critical_boundaries": [
+    "旧表14英文公开补查包括SSCR/AIE，原231行中它们只有EV13/EV11文章访问，无逐刊主题查询",
+    "中文20刊已做一次公开查询，前4刊补检；不应说中文完全没检索",
+    "1966为分组查询/访问/核验操作，不能视为独立数据库查询数",
+    "目录闭合、逐刊公开初筛、规定数据库检索完成是三种不同状态"
+  ],
+  "source_links": [
+    {
+      "label": "WoS官方字段",
+      "url": "https://webofscience.zendesk.com/hc/en-us/articles/26916347018257-Web-of-Science-Core-Collection-Advanced-Search-Field-Tags",
+      "ref": "turn373530183search0"
+    },
+    {
+      "label": "WoS官方检索构建",
+      "url": "https://webofscience.zendesk.com/hc/en-us/articles/20130361503249-Advanced-Search-Query-Builder",
+      "ref": "turn373530183search1"
+    },
+    {
+      "label": "WoS官方SSCI限定入口",
+      "url": "https://www.webofscience.com/wos/woscc/search-with-editions?editions=WOS.SSCI",
+      "documentation_ref": "turn373530183search3"
+    },
+    {
+      "label": "清华图书馆检索培训原件（含CNKI界面字段）",
+      "url": "https://lib.tsinghua.edu.cn/__local/D/C0/7E/677422B87B341E43DEA9E105C0C_868AC3D2_701FBB.pdf?e=.pdf",
+      "ref": "turn373530183search7"
+    }
+  ]
+}

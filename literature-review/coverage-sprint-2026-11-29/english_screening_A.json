@@ -1,0 +1,1691 @@
+{
+  "schema_version": "1.0",
+  "title": "SSCI Communication 英文逐刊公开初筛 A 片",
+  "search_date": "2026-11-29",
+  "cutoff": "2022-01-01 至本次检索日；按首次正式出版日期，不以搜索引擎的 Published/Crawled 相对时间代替。",
+  "universe_source_file": "ssci_universe.json",
+  "universe_sequence": "1–32；2024 JCR/2025 release 顺序。2025 JCR/2026 release 仅 #87 变动不影响此片。",
+  "repository": "BNU-CCR/Agent-EX",
+  "comparison_branch": "codex/social-identity-network-2x3",
+  "master_records_compared": 241,
+  "search_type": "public_search_index_screening",
+  "completion": "32/32 journals public_pass_done; not a claim of WoS/CNKI exhaustive retrieval",
+  "counts": {
+    "journals": 32,
+    "required_queries_executed": 64,
+    "required_query_groups_per_journal": 2,
+    "supplementary_unique_queries": 16,
+    "base_queries_repeated": 4,
+    "total_query_submissions": 84,
+    "retained_search_batches": 20,
+    "article_open_attempts": 4,
+    "journals_with_candidates": 6,
+    "journals_without_qualified_lead_in_this_pass": 26,
+    "candidate_records": 8,
+    "new_candidate_records": 5,
+    "already_in_master": 3,
+    "new_direct_candidates": 2,
+    "new_validation_candidates": 1,
+    "new_method_candidates": 2,
+    "adjacent_context_only_records": 1,
+    "records_promoted_to_master": 0
+  },
+  "evidence_boundary": "所有记录仅进发现队列。作者/出版商摘要、索引文字与元数据支持初筛，不等于全文精读。检索结果中正文引用了其他刊论文，不作为本刊发表命中。GENAI 写作、单纯文本分析、一般 human–AI 效应实验不因含 agent/participant 自动入选。",
+  "status_definitions": {
+    "有2022+候选": "至少发现一篇 2022+、本刊归属可核、与 direct/method/validation 相关的队列记录；不代表主库纳入。",
+    "本轮未发现合格线索": "已执行规定 A/B 查询但有限返回未给出合格线索；不是零发表。",
+    "访问或归属待核": "保留存在相关性但目前不能确认归属/日期的线索时使用；本片最终没有以待核线索冒充本刊命中。"
+  },
+  "log_file": "english_screening_A_search_results.json",
+  "log_note": "同批四条查询的工具返回为合并结果池；日志保留全部标题/URL/ref，但不虚构逐查询排名。第 1 批因首次未保留返回而重复一次，统计单列。",
+  "journals": [
+    {
+      "source_sequence": 1,
+      "journal_id": "SSCI-001",
+      "title": "African Journalism Studies",
+      "issn": "2374-3670",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-1-A",
+          "sequence": 1,
+          "group": "A",
+          "q": "\"African Journalism Studies\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-1"
+        },
+        {
+          "id": "EN-A-1-B",
+          "sequence": 1,
+          "group": "B",
+          "q": "\"African Journalism Studies\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-1"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://library.iitmandi.ac.in/os/onlineresources/A-Z/A.html"
+      ],
+      "assessment": "返回多为名录和泛主题结果；未定位到本刊 2022+ 社会模拟文章。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 2,
+      "journal_id": "SSCI-002",
+      "title": "Argumentation",
+      "issn": "0920-427X",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-2-A",
+          "sequence": 2,
+          "group": "A",
+          "q": "\"Argumentation\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-1"
+        },
+        {
+          "id": "EN-A-2-B",
+          "sequence": 2,
+          "group": "B",
+          "q": "\"Argumentation\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-1"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-1"
+      ],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://link.springer.com/article/10.1007/s11245-025-10215-2",
+        "https://jasss.soc.surrey.ac.uk/25/1/2.html"
+      ],
+      "assessment": "Argumentation 是泛主题词；Topoi 的 Capturing Argument in Agent-Based Models 与 JASSS 的自然语言模拟均非本刊，已剔除；补做 Springer 刊代码限定查询。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 3,
+      "journal_id": "SSCI-003",
+      "title": "Asian Journal of Communication",
+      "issn": "0129-2986",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-3-A",
+          "sequence": 3,
+          "group": "A",
+          "q": "\"Asian Journal of Communication\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-2"
+        },
+        {
+          "id": "EN-A-3-B",
+          "sequence": 3,
+          "group": "B",
+          "q": "\"Asian Journal of Communication\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-2"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-4"
+      ],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/01292986.2018.1458326",
+        "https://arxiv.org/abs/2603.20911"
+      ],
+      "assessment": "本刊 News audience fragmentation 为 2018 online / 2019 卷期，排除；2026 LLM engagement 线索为 arXiv，不能归入本刊。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 4,
+      "journal_id": "SSCI-004",
+      "title": "Chinese Journal of Communication",
+      "issn": "1754-4750",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-4-A",
+          "sequence": 4,
+          "group": "A",
+          "q": "\"Chinese Journal of Communication\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-2"
+        },
+        {
+          "id": "EN-A-4-B",
+          "sequence": 4,
+          "group": "B",
+          "q": "\"Chinese Journal of Communication\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-2"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-4"
+      ],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/17544750.2024.2420622",
+        "https://cjjc.ruc.edu.cn/EN/Y2024/V46/I5/133"
+      ],
+      "assessment": "Measuring Chinese online populist discourse 为自动文本分析，未据此认定社会模拟；中文《国际新闻界》的英文刊名近似命中也不归本刊。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 5,
+      "journal_id": "SSCI-005",
+      "title": "Communication and Critical-Cultural Studies",
+      "issn": "1479-1420",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-5-A",
+          "sequence": 5,
+          "group": "A",
+          "q": "\"Communication and Critical-Cultural Studies\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-3"
+        },
+        {
+          "id": "EN-A-5-B",
+          "sequence": 5,
+          "group": "B",
+          "q": "\"Communication and Critical-Cultural Studies\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-3"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-3"
+      ],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://wg.criticalcodestudies.com/index.php?p=%2Fdiscussion%2F143%2Fintroduce-yourself-2024"
+      ],
+      "assessment": "母表连字符名加官方斜线别名补查；批判 AI、课程和文献引用未提供本刊合格模拟线索。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 6,
+      "journal_id": "SSCI-006",
+      "title": "Communication Culture & Critique",
+      "issn": "1753-9129",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-6-A",
+          "sequence": 6,
+          "group": "A",
+          "q": "\"Communication, Culture & Critique\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-3"
+        },
+        {
+          "id": "EN-A-6-B",
+          "sequence": 6,
+          "group": "B",
+          "q": "\"Communication, Culture & Critique\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-3"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.researchgate.net/publication/370858948_Support_local_Google_Maps%27_local_guides_platform_spatial_power_and_constructions_of_the_local"
+      ],
+      "assessment": "平台空间权力等质性研究及引文命中不计为模拟。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 7,
+      "journal_id": "SSCI-007",
+      "title": "Communication Methods and Measures",
+      "issn": "1931-2458",
+      "matched_existing_journal_ids": [
+        "CMM"
+      ],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-7-A",
+          "sequence": 7,
+          "group": "A",
+          "q": "\"Communication Methods and Measures\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-4"
+        },
+        {
+          "id": "EN-A-7-B",
+          "sequence": 7,
+          "group": "B",
+          "q": "\"Communication Methods and Measures\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-4"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-2"
+      ],
+      "outcome": "有2022+候选",
+      "candidate_ids": [
+        "DISC-ENA-001",
+        "DISC-ENA-002"
+      ],
+      "candidate_count": 2,
+      "major_result_urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/19312458.2026.2742796",
+        "https://www.tandfonline.com/toc/hcms20/0/0",
+        "https://www.tandfonline.com/doi/full/10.1080/19312458.2025.2575468"
+      ],
+      "assessment": "发现 validation / method 候选；Worlds of Agents 首次正式出版在 2021 年，已明确排除。",
+      "existing_master_records": [
+        {
+          "record_id": "EN12",
+          "title": "Measures of Argument Strength: A Computational, Large-Scale Analysis of Effective Persuasion in Real-World Debates",
+          "screening_status": "candidate"
+        },
+        {
+          "record_id": "EN16",
+          "title": "Worlds of Agents: Prospects of Agent-Based Modeling for Communication Research",
+          "screening_status": "excluded"
+        }
+      ],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 8,
+      "journal_id": "SSCI-008",
+      "title": "COMMUNICATION MONOGRAPHS",
+      "issn": "0363-7751",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-8-A",
+          "sequence": 8,
+          "group": "A",
+          "q": "\"Communication Monographs\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-4"
+        },
+        {
+          "id": "EN-A-8-B",
+          "sequence": 8,
+          "group": "B",
+          "q": "\"Communication Monographs\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-4"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.tandfonline.com/toc/rcmm19/39/2",
+        "https://link.springer.com/article/10.1007/s44382-025-00014-z"
+      ],
+      "assessment": "多为泛计算模型、其他刊论文或较早研究；未获得本刊 2022+ 合格线索。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 9,
+      "journal_id": "SSCI-009",
+      "title": "COMMUNICATION RESEARCH",
+      "issn": "0093-6502",
+      "matched_existing_journal_ids": [
+        "CR"
+      ],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-9-A",
+          "sequence": 9,
+          "group": "A",
+          "q": "\"Communication Research\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-5"
+        },
+        {
+          "id": "EN-A-9-B",
+          "sequence": 9,
+          "group": "B",
+          "q": "\"Communication Research\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-5"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-1"
+      ],
+      "outcome": "有2022+候选",
+      "candidate_ids": [
+        "DISC-ENA-003"
+      ],
+      "candidate_count": 1,
+      "major_result_urls": [
+        "https://journals.sagepub.com/toc/crx/0/0?pageSize=100",
+        "https://pure.psu.edu/en/publications/expansion-and-exploration-of-the-superdiffuser-model-with-agent-b/"
+      ],
+      "assessment": "Superdiffuser 模型属于本刊并获官方目录确认，系主库 EN09 再发现；主库 EN10 仍保留，本次基础查询未再次定位。",
+      "existing_master_records": [
+        {
+          "record_id": "EN09",
+          "title": "Expansion and Exploration of the Superdiffuser Model With Agent-Based Modeling",
+          "screening_status": "candidate"
+        },
+        {
+          "record_id": "EN10",
+          "title": "New Digital Divide Shaped by Algorithm? Evidence from Agent-Based Testing on Douyin’s Health-Related Video Recommendation",
+          "screening_status": "candidate"
+        }
+      ],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 10,
+      "journal_id": "SSCI-010",
+      "title": "Communication & Sport",
+      "issn": "2167-4795",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-10-A",
+          "sequence": 10,
+          "group": "A",
+          "q": "\"Communication & Sport\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-5"
+        },
+        {
+          "id": "EN-A-10-B",
+          "sequence": 10,
+          "group": "B",
+          "q": "\"Communication & Sport\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-5"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://journals.sagepub.com/doi/10.1177/27523543261470125"
+      ],
+      "assessment": "体育传播、生成式 AI 和名录命中未证明本刊有目标模拟文章。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 11,
+      "journal_id": "SSCI-011",
+      "title": "COMMUNICATION THEORY",
+      "issn": "1050-3293",
+      "matched_existing_journal_ids": [
+        "CT"
+      ],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-11-A",
+          "sequence": 11,
+          "group": "A",
+          "q": "\"Communication Theory\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-6"
+        },
+        {
+          "id": "EN-A-11-B",
+          "sequence": 11,
+          "group": "B",
+          "q": "\"Communication Theory\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-6"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-2"
+      ],
+      "outcome": "有2022+候选",
+      "candidate_ids": [
+        "DISC-ENA-004"
+      ],
+      "candidate_count": 1,
+      "major_result_urls": [
+        "https://doi.org/10.1093/ct/qtad003"
+      ],
+      "assessment": "动态公共领域网络为 2023 年本刊理论与方法候选，已在 EN14；不能称其已执行 ABM。",
+      "existing_master_records": [
+        {
+          "record_id": "EN14",
+          "title": "The public sphere as a dynamic network",
+          "screening_status": "candidate"
+        }
+      ],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 12,
+      "journal_id": "SSCI-012",
+      "title": "Communications-European Journal of Communication Research",
+      "issn": "0341-2059",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-12-A",
+          "sequence": 12,
+          "group": "A",
+          "q": "\"European Journal of Communication Research\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-6"
+        },
+        {
+          "id": "EN-A-12-B",
+          "sequence": 12,
+          "group": "B",
+          "q": "\"European Journal of Communication Research\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-6"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-1"
+      ],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.degruyterbrill.com/document/doi/10.1515/9783111203577-toc/html"
+      ],
+      "assessment": "使用完整副题及 Communications + 出版商路径补查，未得到可靠本刊 2022+ 合格线索；刊名通用性仍限制召回。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 13,
+      "journal_id": "SSCI-013",
+      "title": "Continuum-Journal of Media & Cultural Studies",
+      "issn": "1030-4312",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-13-A",
+          "sequence": 13,
+          "group": "A",
+          "q": "\"Continuum: Journal of Media & Cultural Studies\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-7"
+        },
+        {
+          "id": "EN-A-13-B",
+          "sequence": 13,
+          "group": "B",
+          "q": "\"Continuum: Journal of Media & Cultural Studies\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-7"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.academia.edu/11618314/Simulation_games_popular_factual_media_and_civic_engagement_an_audience_study_of_Asylum_Exit_Australia"
+      ],
+      "assessment": "完整正式刊名检索返回跨刊引用、艺术与旧文；未定位合格本刊文章。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 14,
+      "journal_id": "SSCI-014",
+      "title": "Convergence-The International Journal of Research into New Media Technologies",
+      "issn": "1354-8565",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-14-A",
+          "sequence": 14,
+          "group": "A",
+          "q": "\"Convergence: The International Journal of Research into New Media Technologies\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-7"
+        },
+        {
+          "id": "EN-A-14-B",
+          "sequence": 14,
+          "group": "B",
+          "q": "\"Convergence: The International Journal of Research into New Media Technologies\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-7"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/13548565251336307",
+        "https://journals.sagepub.com/doi/pdf/10.1177/1354856519880790"
+      ],
+      "assessment": "虚拟游戏、数据新闻及旧文中出现 simulation，不等于人类社会过程 ABM；本轮未定位合格项。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 15,
+      "journal_id": "SSCI-015",
+      "title": "Critical Discourse Studies",
+      "issn": "1740-5904",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-15-A",
+          "sequence": 15,
+          "group": "A",
+          "q": "\"Critical Discourse Studies\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-8"
+        },
+        {
+          "id": "EN-A-15-B",
+          "sequence": 15,
+          "group": "B",
+          "q": "\"Critical Discourse Studies\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-8"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/17405904.2024.2373733"
+      ],
+      "assessment": "The rise of large language models: challenges for Critical Discourse Studies 属话语研究方法议论，本轮未证实社会模拟/合成受试者用途，暂不计目标候选。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 16,
+      "journal_id": "SSCI-016",
+      "title": "CRITICAL STUDIES IN MEDIA COMMUNICATION",
+      "issn": "1529-5036",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-16-A",
+          "sequence": 16,
+          "group": "A",
+          "q": "\"CRITICAL STUDIES IN MEDIA COMMUNICATION\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-8"
+        },
+        {
+          "id": "EN-A-16-B",
+          "sequence": 16,
+          "group": "B",
+          "q": "\"CRITICAL STUDIES IN MEDIA COMMUNICATION\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-8"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.researchgate.net/publication/233472430_Rethinking_virtual_reality_Simulation_and_the_deconstruction_of_the_image"
+      ],
+      "assessment": "虚拟现实、性机器人建构和引文噪声未形成目标模拟候选。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 17,
+      "journal_id": "SSCI-017",
+      "title": "Cyberpsychology-Journal of Psychosocial Research on Cyberspace",
+      "issn": "1802-7962",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-17-A",
+          "sequence": 17,
+          "group": "A",
+          "q": "\"Cyberpsychology: Journal of Psychosocial Research on Cyberspace\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-9"
+        },
+        {
+          "id": "EN-A-17-B",
+          "sequence": 17,
+          "group": "B",
+          "q": "\"Cyberpsychology: Journal of Psychosocial Research on Cyberspace\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-9"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://cyberpsychology.eu/article/view/40142",
+        "https://cyberpsychology.eu/article/view/38282"
+      ],
+      "assessment": "AI 心理咨询、算法选择、人类使用实验属邻近研究；未发现模拟人类群体过程的合格线索。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 18,
+      "journal_id": "SSCI-018",
+      "title": "Digital Journalism",
+      "issn": "2167-0811",
+      "matched_existing_journal_ids": [
+        "DJ"
+      ],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-18-A",
+          "sequence": 18,
+          "group": "A",
+          "q": "\"Digital Journalism\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-9"
+        },
+        {
+          "id": "EN-A-18-B",
+          "sequence": 18,
+          "group": "B",
+          "q": "\"Digital Journalism\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-9"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/21670811.2026.2640421",
+        "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/4/9200/files/2026/09/7809-RUIQING-CAO.pdf"
+      ],
+      "assessment": "编辑室 AI / multi-agent proofreading 工作流及新闻室认识论研究未等同社会模拟；其他刊综述引用本刊不计命中。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 19,
+      "journal_id": "SSCI-019",
+      "title": "Discourse & Communication",
+      "issn": "1750-4813",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-19-A",
+          "sequence": 19,
+          "group": "A",
+          "q": "\"Discourse & Communication\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-10"
+        },
+        {
+          "id": "EN-A-19-B",
+          "sequence": 19,
+          "group": "B",
+          "q": "\"Discourse & Communication\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-10"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/17504813241271492"
+      ],
+      "assessment": "Performance without understanding 等研究人机会话修复，不据 agent/participant 字词认定为多智能体社会模拟。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 20,
+      "journal_id": "SSCI-020",
+      "title": "Discourse Context & Media",
+      "issn": "2211-6958",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-20-A",
+          "sequence": 20,
+          "group": "A",
+          "q": "\"Discourse, Context & Media\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-10"
+        },
+        {
+          "id": "EN-A-20-B",
+          "sequence": 20,
+          "group": "B",
+          "q": "\"Discourse, Context & Media\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-10"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S2772766126000121"
+      ],
+      "assessment": "话语分析、跨刊文献和一般 LLM 综述未提供合格本刊归属。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 21,
+      "journal_id": "SSCI-021",
+      "title": "DISCOURSE & SOCIETY",
+      "issn": "0957-9265",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-21-A",
+          "sequence": 21,
+          "group": "A",
+          "q": "\"Discourse & Society\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-11"
+        },
+        {
+          "id": "EN-A-21-B",
+          "sequence": 21,
+          "group": "B",
+          "q": "\"Discourse & Society\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-11"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.nature.com/articles/s41599-026-08832-2",
+        "https://eprints.lancs.ac.uk/234778/1/author_accepted_manuscript_-DAS.pdf"
+      ],
+      "assessment": "LLM 话语研究及社会学模拟的跨刊引用已区分；本轮未得到本刊合格线索。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 22,
+      "journal_id": "SSCI-022",
+      "title": "DISCOURSE STUDIES",
+      "issn": "1461-4456",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-22-A",
+          "sequence": 22,
+          "group": "A",
+          "q": "\"Discourse Studies\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-11"
+        },
+        {
+          "id": "EN-A-22-B",
+          "sequence": 22,
+          "group": "B",
+          "q": "\"Discourse Studies\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-11"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/99854"
+      ],
+      "assessment": "2019 discourse complexity 模型及一般会话/语言模型研究不满足当前社会模拟范围。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 23,
+      "journal_id": "SSCI-023",
+      "title": "Environmental Communication-A Journal of Nature and Culture",
+      "issn": "1752-4032",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-23-A",
+          "sequence": 23,
+          "group": "A",
+          "q": "\"Environmental Communication\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-12"
+        },
+        {
+          "id": "EN-A-23-B",
+          "sequence": 23,
+          "group": "B",
+          "q": "\"Environmental Communication\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-12"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/10899995.2022.2066927",
+        "https://www.tellmeproject.eu/node/392"
+      ],
+      "assessment": "TELL ME、旧环境 ABM、环境科学综述及地学教育气候角色模拟来自其他刊或早于 2022，未计本刊。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 24,
+      "journal_id": "SSCI-024",
+      "title": "EUROPEAN JOURNAL OF COMMUNICATION",
+      "issn": "0267-3231",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-24-A",
+          "sequence": 24,
+          "group": "A",
+          "q": "\"European Journal of Communication\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-12"
+        },
+        {
+          "id": "EN-A-24-B",
+          "sequence": 24,
+          "group": "B",
+          "q": "\"European Journal of Communication\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-12"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/0267323120940908"
+      ],
+      "assessment": "旧 2020 聊天机器人论文与跨刊动态模型不计为 2022+ 本刊社会模拟。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 25,
+      "journal_id": "SSCI-025",
+      "title": "Feminist Media Studies",
+      "issn": "1468-0777",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-25-A",
+          "sequence": 25,
+          "group": "A",
+          "q": "\"Feminist Media Studies\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-13"
+        },
+        {
+          "id": "EN-A-25-B",
+          "sequence": 25,
+          "group": "B",
+          "q": "\"Feminist Media Studies\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-13"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://blackfeminisms.com/llms-digital-pornotroping/"
+      ],
+      "assessment": "数字色情化/生成式 AI 表征等邻近问题未证实多智能体或合成人类模拟，未计目标候选。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 26,
+      "journal_id": "SSCI-026",
+      "title": "Games and Culture",
+      "issn": "1555-4120",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-26-A",
+          "sequence": 26,
+          "group": "A",
+          "q": "\"Games and Culture\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-13"
+        },
+        {
+          "id": "EN-A-26-B",
+          "sequence": 26,
+          "group": "B",
+          "q": "\"Games and Culture\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-13"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://jasss.soc.surrey.ac.uk/21/4/11.html"
+      ],
+      "assessment": "较早游戏/文化涌现文、一般智能游戏系统与非本刊 LLM 结果未计本刊命中。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 27,
+      "journal_id": "SSCI-027",
+      "title": "HEALTH COMMUNICATION",
+      "issn": "1041-0236",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-27-A",
+          "sequence": 27,
+          "group": "A",
+          "q": "\"Health Communication\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-14"
+        },
+        {
+          "id": "EN-A-27-B",
+          "sequence": 27,
+          "group": "B",
+          "q": "\"Health Communication\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-14"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.academia.edu/107967389/Uses_of_Agent_Based_Modeling_for_Health_Communication_the_TELL_ME_Case_Study",
+        "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1129082/full"
+      ],
+      "assessment": "TELL ME 案例早于 2022；Frontiers/JMIR 健康生成式 AI 文章与 Health Communication 刊名不同，未混计。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 28,
+      "journal_id": "SSCI-028",
+      "title": "HUMAN COMMUNICATION RESEARCH",
+      "issn": "0360-3989",
+      "matched_existing_journal_ids": [
+        "HCR"
+      ],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-28-A",
+          "sequence": 28,
+          "group": "A",
+          "q": "\"Human Communication Research\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-14"
+        },
+        {
+          "id": "EN-A-28-B",
+          "sequence": 28,
+          "group": "B",
+          "q": "\"Human Communication Research\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-14"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "有2022+候选",
+      "candidate_ids": [
+        "DISC-ENA-005"
+      ],
+      "candidate_count": 1,
+      "major_result_urls": [
+        "https://academic.oup.com/hcr/article/50/1/108/7238453",
+        "https://jeremydfoote.com/files/foote_motivations_2023.pdf"
+      ],
+      "assessment": "组织社会媒体公共品 ABM 获本刊与作者稿双源确认，为主库 EN08 再发现；对话代理印象管理人类实验不混作社会模拟。",
+      "existing_master_records": [
+        {
+          "record_id": "EN08",
+          "title": "Motivations to use multifunctional public goods in organizations: using agent-based modeling to explore differential uses of enterprise social media",
+          "screening_status": "included"
+        }
+      ],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 29,
+      "journal_id": "SSCI-029",
+      "title": "IEEE TRANSACTIONS ON PROFESSIONAL COMMUNICATION",
+      "issn": "0361-1434",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-29-A",
+          "sequence": 29,
+          "group": "A",
+          "q": "\"IEEE Transactions on Professional Communication\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-15"
+        },
+        {
+          "id": "EN-A-29-B",
+          "sequence": 29,
+          "group": "B",
+          "q": "\"IEEE Transactions on Professional Communication\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-15"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-3",
+        "follow-4"
+      ],
+      "outcome": "有2022+候选",
+      "candidate_ids": [
+        "DISC-ENA-006"
+      ],
+      "candidate_count": 1,
+      "major_result_urls": [
+        "https://ieeexplore.ieee.org/document/10113460/",
+        "https://pleger.github.io/papers/lopezAl-TPC2023.pdf"
+      ],
+      "assessment": "发现并核实 2023 Twitter 重复传播 ABM，为新直接候选。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 30,
+      "journal_id": "SSCI-030",
+      "title": "Information Communication & Society",
+      "issn": "1369-118X",
+      "matched_existing_journal_ids": [
+        "ICS"
+      ],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-30-A",
+          "sequence": 30,
+          "group": "A",
+          "q": "\"Information, Communication & Society\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-15"
+        },
+        {
+          "id": "EN-A-30-B",
+          "sequence": 30,
+          "group": "B",
+          "q": "\"Information, Communication & Society\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-15"
+        }
+      ],
+      "supplemental_query_batches": [
+        "follow-2",
+        "follow-3",
+        "follow-4"
+      ],
+      "outcome": "有2022+候选",
+      "candidate_ids": [
+        "DISC-ENA-007",
+        "DISC-ENA-008"
+      ],
+      "candidate_count": 2,
+      "major_result_urls": [
+        "https://doi.org/10.1080/1369118X.2026.2695177",
+        "https://durham-repository.worktribe.com/output/5825240",
+        "https://chuecadelc.github.io/publication/echo-chambers",
+        "https://www.tandfonline.com/doi/full/10.1080/1369118X.2026.2736810"
+      ],
+      "assessment": "发现 2026 回音室 ABM 和生成式 AI 使用规范文章；均有本刊出版元数据，其中 ABM 为新直接候选。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 31,
+      "journal_id": "SSCI-031",
+      "title": "INFORMATION SOCIETY",
+      "issn": "0197-2243",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-31-A",
+          "sequence": 31,
+          "group": "A",
+          "q": "\"The Information Society\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-16"
+        },
+        {
+          "id": "EN-A-31-B",
+          "sequence": 31,
+          "group": "B",
+          "q": "\"The Information Society\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-16"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.tandfonline.com/doi/abs/10.1080/01972243.2026.2725353"
+      ],
+      "assessment": "机器遗忘、AI agency 与跨刊 synthetic participants 综述未提供本刊合格社会模拟证据。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    },
+    {
+      "source_sequence": 32,
+      "journal_id": "SSCI-032",
+      "title": "International Communication Gazette",
+      "issn": "1748-0485",
+      "matched_existing_journal_ids": [],
+      "query_status": "public_pass_done",
+      "database_query_status": "not_performed",
+      "queries": [
+        {
+          "id": "EN-A-32-A",
+          "sequence": 32,
+          "group": "A",
+          "q": "\"International Communication Gazette\" (\"agent-based\" OR \"agent based\" OR \"social simulation\" OR \"multi-agent\" OR multiagent OR \"computer simulation\" OR \"computational model\")",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-16"
+        },
+        {
+          "id": "EN-A-32-B",
+          "sequence": 32,
+          "group": "B",
+          "q": "\"International Communication Gazette\" (\"large language model\" OR LLM OR \"generative agent\") (simulation OR synthetic OR participant OR agent)",
+          "executed": true,
+          "engine": "system2",
+          "date": "2026-11-29",
+          "result_batch": "base-16"
+        }
+      ],
+      "supplemental_query_batches": [],
+      "outcome": "本轮未发现合格线索",
+      "candidate_ids": [],
+      "candidate_count": 0,
+      "major_result_urls": [
+        "https://www.odycceus.eu/publications.html"
+      ],
+      "assessment": "检索返回 2020 新闻流文章和跨刊 AI / 模拟论文；不作为本刊 2022+ 命中。",
+      "existing_master_records": [],
+      "limitation": "公共搜索索引的有限返回；结果中无合格项不代表该刊零发表，不替代 WoS 全量来源检索。"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "DISC-ENA-001",
+      "journal_sequence": 7,
+      "title": "Get a learner’s permit before you speed on the highway: farewell and a call for a priori model evaluation metrics and guardrails for computational communication research",
+      "year": 2026,
+      "online_first_date": "2026-10-06",
+      "doi": "10.1080/19312458.2026.2742796",
+      "venue": "Communication Methods and Measures",
+      "type": "editorial",
+      "classification": "validation",
+      "relevance": "讨论 synthetic personas 的个体机制与群体分布验证边界，可补模拟研究的方法论与效度论证。",
+      "evidence_level": "publisher_indexed_text_and_metadata",
+      "source_urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/19312458.2026.2742796",
+        "https://www.tandfonline.com/toc/hcms20/0/0"
+      ],
+      "source_refs": [
+        "turn442654751search4",
+        "turn442654751search6"
+      ],
+      "fulltext_status": "Direct open 403; publisher text and publication date retrievable in search index.",
+      "scope_note": "方法评议；不是完成实验验证的实证论文。",
+      "existing_in_master": false,
+      "existing_record_ids": [],
+      "existing_screening_status": [],
+      "disposition": "discovery_queue_only",
+      "promoted_to_master": false
+    },
+    {
+      "candidate_id": "DISC-ENA-002",
+      "journal_sequence": 7,
+      "title": "Critical, but constructive: defining, detecting, and addressing bias in Computational Social Science",
+      "year": 2025,
+      "online_first_date": "2025-10-29",
+      "doi": "10.1080/19312458.2025.2575468",
+      "venue": "Communication Methods and Measures",
+      "type": "special_issue_intro_editorial",
+      "classification": "method",
+      "relevance": "CSS 偏差定义、检测与校正的广义方法背景；模拟并非该文主对象。",
+      "evidence_level": "publisher_indexed_abstract_and_metadata",
+      "source_urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/19312458.2025.2575468"
+      ],
+      "source_refs": [
+        "turn442654751search1"
+      ],
+      "fulltext_status": "Direct open 403; indexed abstract available.",
+      "scope_note": "adjacent_context_only；不把引用的 simulation 论文冒充本文自身做了模拟。",
+      "existing_in_master": false,
+      "existing_record_ids": [],
+      "existing_screening_status": [],
+      "disposition": "discovery_queue_only",
+      "promoted_to_master": false
+    },
+    {
+      "candidate_id": "DISC-ENA-003",
+      "journal_sequence": 9,
+      "title": "Expansion and Exploration of the Superdiffuser Model With Agent-Based Modeling",
+      "year": 2024,
+      "online_first_date": "2024-10-22",
+      "doi": "10.1177/00936502241285574",
+      "venue": "Communication Research",
+      "type": "journal_article",
+      "classification": "direct",
+      "relevance": "通过 ABM 变换网络结构与传播者属性，检验扩散机制。",
+      "evidence_level": "publisher_toc_and_institutional_abstract",
+      "source_urls": [
+        "https://journals.sagepub.com/toc/crx/0/0?pageSize=100",
+        "https://pure.psu.edu/en/publications/expansion-and-exploration-of-the-superdiffuser-model-with-agent-b/"
+      ],
+      "source_refs": [
+        "turn532704071search3",
+        "turn532704071search0"
+      ],
+      "scope_note": "已在主库 EN09，保留 rediscovery 证据，不新增重复主记录。",
+      "existing_in_master": true,
+      "existing_record_ids": [
+        "EN09"
+      ],
+      "existing_screening_status": [
+        "candidate"
+      ],
+      "disposition": "discovery_queue_only",
+      "promoted_to_master": false
+    },
+    {
+      "candidate_id": "DISC-ENA-004",
+      "journal_sequence": 11,
+      "title": "The public sphere as a dynamic network",
+      "year": 2023,
+      "online_first_date": "2023-06-20",
+      "doi": "10.1093/ct/qtad003",
+      "venue": "Communication Theory",
+      "type": "journal_article",
+      "classification": "method",
+      "relevance": "将公共领域概念化为行动者与内容的动态网络，明确连接后续 ABM；是理论与形式化背景。",
+      "evidence_level": "publisher_indexed_abstract_and_metadata",
+      "source_urls": [
+        "https://doi.org/10.1093/ct/qtad003"
+      ],
+      "source_refs": [
+        "turn442654751search3"
+      ],
+      "scope_note": "本文提出理论框架，不标为实施了 ABM 的实证研究；已在主库 EN14。",
+      "existing_in_master": true,
+      "existing_record_ids": [
+        "EN14"
+      ],
+      "existing_screening_status": [
+        "candidate"
+      ],
+      "disposition": "discovery_queue_only",
+      "promoted_to_master": false
+    },
+    {
+      "candidate_id": "DISC-ENA-005",
+      "journal_sequence": 28,
+      "title": "Motivations to use multifunctional public goods in organizations: using agent-based modeling to explore differential uses of enterprise social media",
+      "year": 2023,
+      "online_first_date": "2023-08-07",
+      "volume_year": 2024,
+      "doi": "10.1093/hcr/hqad029",
+      "venue": "Human Communication Research",
+      "type": "journal_article",
+      "classification": "direct",
+      "relevance": "结合个案与技术采用理论，建立组织社会媒体使用的多智能体模拟。",
+      "evidence_level": "publisher_indexed_text_and_author_copy",
+      "source_urls": [
+        "https://academic.oup.com/hcr/article/50/1/108/7238453",
+        "https://jeremydfoote.com/files/foote_motivations_2023.pdf"
+      ],
+      "source_refs": [
+        "turn123203198search6",
+        "turn123203198search45"
+      ],
+      "scope_note": "按首次正式在线 2023 年；2024 是卷期年。已在主库 EN08。",
+      "existing_in_master": true,
+      "existing_record_ids": [
+        "EN08"
+      ],
+      "existing_screening_status": [
+        "included"
+      ],
+      "disposition": "discovery_queue_only",
+      "promoted_to_master": false
+    },
+    {
+      "candidate_id": "DISC-ENA-006",
+      "journal_sequence": 29,
+      "title": "The Effect of Message Repetition on Information Diffusion on Twitter: An Agent-Based Approach",
+      "year": 2023,
+      "online_first_date": "2023-05-01",
+      "doi": "10.1109/TPC.2023.3260449",
+      "venue": "IEEE Transactions on Professional Communication",
+      "type": "journal_article",
+      "classification": "direct",
+      "relevance": "ABM 模拟推文重复、读取、转发与用户厌倦，检验传播策略及扩散机制。",
+      "evidence_level": "publisher_indexed_abstract_and_metadata",
+      "source_urls": [
+        "https://ieeexplore.ieee.org/document/10113460/",
+        "https://pleger.github.io/papers/lopezAl-TPC2023.pdf"
+      ],
+      "source_refs": [
+        "turn271845037search1",
+        "turn688100957search7"
+      ],
+      "scope_note": "新直接候选；66(2):150–169；本轮只核基本元数据与摘要。",
+      "existing_in_master": false,
+      "existing_record_ids": [],
+      "existing_screening_status": [],
+      "disposition": "discovery_queue_only",
+      "promoted_to_master": false
+    },
+    {
+      "candidate_id": "DISC-ENA-007",
+      "journal_sequence": 30,
+      "title": "The echoes from social media: modeling how filter bubbles and network structure shape echo chamber emergence",
+      "year": 2026,
+      "online_first_date": "2026-07-27",
+      "doi": "10.1080/1369118X.2026.2695177",
+      "venue": "Information, Communication & Society",
+      "type": "journal_article",
+      "classification": "direct",
+      "relevance": "ABM 分开操纵网络同质性与选择性接触，研究回音室与意见动态，与当前网络设计直接相关。",
+      "evidence_level": "publisher_indexed_abstract_and_metadata_plus_institutional_repository",
+      "source_urls": [
+        "https://doi.org/10.1080/1369118X.2026.2695177",
+        "https://durham-repository.worktribe.com/output/5825240",
+        "https://chuecadelc.github.io/publication/echo-chambers"
+      ],
+      "source_refs": [
+        "turn271845037search0",
+        "turn688100957search4",
+        "turn688100957search1"
+      ],
+      "scope_note": "新直接候选；官网索引提供首次在线日，未将个人主页条目日期用作出版日。",
+      "existing_in_master": false,
+      "existing_record_ids": [],
+      "existing_screening_status": [],
+      "disposition": "discovery_queue_only",
+      "promoted_to_master": false
+    },
+    {
+      "candidate_id": "DISC-ENA-008",
+      "journal_sequence": 30,
+      "title": "Guidance over guidelines? Unpacking the uses and concerns of generative AI in communication science",
+      "year": 2026,
+      "online_first_date": "2026-09-25",
+      "doi": "10.1080/1369118X.2026.2736810",
+      "venue": "Information, Communication & Society",
+      "type": "journal_article",
+      "classification": "method",
+      "relevance": "梳理传播研究中的生成式 AI 使用与顾虑，涉及模拟交互、synthetic participants 与研究规范。",
+      "evidence_level": "publisher_indexed_abstract_and_metadata",
+      "source_urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/1369118X.2026.2736810"
+      ],
+      "source_refs": [
+        "turn442654751search2"
+      ],
+      "fulltext_status": "Direct open 403; publisher search index provides abstract/date and relevant text.",
+      "scope_note": "方法使用与规范背景；不是直接多智能体机制测试。",
+      "existing_in_master": false,
+      "existing_record_ids": [],
+      "existing_screening_status": [],
+      "disposition": "discovery_queue_only",
+      "promoted_to_master": false
+    }
+  ],
+  "followup_priority": [
+    "两篇新直接 ABM 候选进入后续标题摘要/全文筛选；本轮不升主库。",
+    "需要 WoS SSCI-only + WC=Communication + PY=2022–2026 方法检索导出，再按 SO/ISSN 回填母表，才能另行报告授权数据库检索完成。",
+    "旧设计错误继续作为独立待修项；不以修代码/扩大全文审计阻塞本次逐刊公开 pass。"
+  ]
+}

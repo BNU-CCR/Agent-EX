@@ -1,0 +1,1268 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-29",
+  "result": "passed_with_disclosed_date_and_scope_limits",
+  "checks": {
+    "english_rows": 93,
+    "english_unique_issns": 93,
+    "latest_ssci_universe_rows": 93,
+    "missing_ssci_issns": [],
+    "extra_ssci_issns": [],
+    "duplicate_ssci_issns": [],
+    "legacy_sequence_87_excluded": true,
+    "cssci_rows": 20,
+    "cssci_unique_ids": 20,
+    "total_journals": 113,
+    "required_query_count_by_shard": {
+      "A": 64,
+      "B": 62,
+      "C": 60,
+      "CSSCI": 60
+    },
+    "required_queries_total": 246,
+    "unique_required_query_strings": 246,
+    "all_required_queries_have_executed_status": true
+  },
+  "candidate_summary": {
+    "raw_candidate_records": 37,
+    "master_reencounters": 7,
+    "unique_new_candidates": 30,
+    "new_by_shard": {
+      "A": 5,
+      "B": 9,
+      "CSSCI": 9,
+      "C": 7
+    },
+    "categories": {
+      "direct_simulation_or_method_example": 4,
+      "synthetic_subject_validity": 3,
+      "adjacent_formal_or_interaction_methods": 7,
+      "boundary_or_metadata_only": 9,
+      "methodological_context": 7
+    },
+    "high_value_next_reading": 7,
+    "high_value_direct_abm_articles": 3,
+    "high_value_abm_method_primers": 1,
+    "high_value_synthetic_subject_validity": 3,
+    "with_recorded_official_date": 16,
+    "first_online_date_pending": 14,
+    "known_out_of_window": 0,
+    "cross_shard_exact_duplicates": 0,
+    "near_title_pairs_90_percent": 0,
+    "promoted_to_master": 0
+  },
+  "cross_shard_duplicate_groups": [],
+  "near_title_pairs": [],
+  "existing_master_reencounters": [
+    {
+      "shard": "A",
+      "id": "DISC-ENA-003",
+      "title": "Expansion and Exploration of the Superdiffuser Model With Agent-Based Modeling",
+      "master_record_ids": [
+        "EN09"
+      ]
+    },
+    {
+      "shard": "A",
+      "id": "DISC-ENA-004",
+      "title": "The public sphere as a dynamic network",
+      "master_record_ids": [
+        "EN14"
+      ]
+    },
+    {
+      "shard": "A",
+      "id": "DISC-ENA-005",
+      "title": "Motivations to use multifunctional public goods in organizations: using agent-based modeling to explore differential uses of enterprise social media",
+      "master_record_ids": [
+        "EN08"
+      ]
+    },
+    {
+      "shard": "B",
+      "id": "B48-01",
+      "title": "The (in)efficacy of AI personas in deception detection experiments",
+      "master_record_ids": [
+        "M049"
+      ]
+    },
+    {
+      "shard": "B",
+      "id": "B49-01",
+      "title": "It matters how you google it? Using agent-based testing to assess the impact of user choices in search queries and algorithmic personalization on political Google Search results",
+      "master_record_ids": [
+        "EN15"
+      ]
+    },
+    {
+      "shard": "C",
+      "id": "CS-C-K01",
+      "title": "Decoding Artificial Sociality: Technologies, Dynamics, Implications",
+      "master_record_ids": [
+        "EN17"
+      ]
+    },
+    {
+      "shard": "C",
+      "id": "CS-C-K02",
+      "title": "Newer, Larger, Better? A Critique of the Unreflective LLM Adoption in Communication Research",
+      "master_record_ids": [
+        "M048"
+      ]
+    }
+  ],
+  "date_year_differences_preserved": [
+    {
+      "id": "B40-01",
+      "source_year": 2025,
+      "official_online_date": "2026-04-02",
+      "queue_sort_year": 2026,
+      "resolution": "Keep source year as supplied (possibly issue year); use known official online year for window/order. Do not edit source shard."
+    },
+    {
+      "id": "B51-01",
+      "source_year": 2023,
+      "official_online_date": "2022-03-29",
+      "queue_sort_year": 2022,
+      "resolution": "Keep source year as supplied (possibly issue year); use known official online year for window/order. Do not edit source shard."
+    },
+    {
+      "id": "B53-01",
+      "source_year": 2025,
+      "official_online_date": "2024-12-08",
+      "queue_sort_year": 2024,
+      "resolution": "Keep source year as supplied (possibly issue year); use known official online year for window/order. Do not edit source shard."
+    }
+  ],
+  "first_online_date_pending_ids": [
+    "CSSCI-S20261129-001",
+    "CSSCI-S20261129-002",
+    "B48-02",
+    "CS-C005",
+    "CSSCI-S20261129-003",
+    "B35-01",
+    "CSSCI-S20261129-004",
+    "CSSCI-S20261129-005",
+    "CSSCI-S20261129-006",
+    "CSSCI-S20261129-007",
+    "CSSCI-S20261129-008",
+    "CSSCI-S20261129-009",
+    "CS-C003",
+    "CS-C004"
+  ],
+  "high_value_ids": [
+    "DISC-ENA-006",
+    "DISC-ENA-007",
+    "B34-01",
+    "CSSCI-S20261129-001",
+    "B38-01",
+    "CS-C001",
+    "CSSCI-S20261129-002"
+  ],
+  "coverage": [
+    {
+      "universe_title": "African Journalism Studies",
+      "issn": "2374-3670",
+      "source_shard": "A",
+      "source_sequence_legacy": 1,
+      "screening_title": "African Journalism Studies",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Argumentation",
+      "issn": "0920-427X",
+      "source_shard": "A",
+      "source_sequence_legacy": 2,
+      "screening_title": "Argumentation",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Asian Journal of Communication",
+      "issn": "0129-2986",
+      "source_shard": "A",
+      "source_sequence_legacy": 3,
+      "screening_title": "Asian Journal of Communication",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Chinese Journal of Communication",
+      "issn": "1754-4750",
+      "source_shard": "A",
+      "source_sequence_legacy": 4,
+      "screening_title": "Chinese Journal of Communication",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Communication and Critical-Cultural Studies",
+      "issn": "1479-1420",
+      "source_shard": "A",
+      "source_sequence_legacy": 5,
+      "screening_title": "Communication and Critical-Cultural Studies",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Communication Culture & Critique",
+      "issn": "1753-9129",
+      "source_shard": "A",
+      "source_sequence_legacy": 6,
+      "screening_title": "Communication Culture & Critique",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Communication Methods and Measures",
+      "issn": "1931-2458",
+      "source_shard": "A",
+      "source_sequence_legacy": 7,
+      "screening_title": "Communication Methods and Measures",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "COMMUNICATION MONOGRAPHS",
+      "issn": "0363-7751",
+      "source_shard": "A",
+      "source_sequence_legacy": 8,
+      "screening_title": "COMMUNICATION MONOGRAPHS",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "COMMUNICATION RESEARCH",
+      "issn": "0093-6502",
+      "source_shard": "A",
+      "source_sequence_legacy": 9,
+      "screening_title": "COMMUNICATION RESEARCH",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Communication & Sport",
+      "issn": "2167-4795",
+      "source_shard": "A",
+      "source_sequence_legacy": 10,
+      "screening_title": "Communication & Sport",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "COMMUNICATION THEORY",
+      "issn": "1050-3293",
+      "source_shard": "A",
+      "source_sequence_legacy": 11,
+      "screening_title": "COMMUNICATION THEORY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Communications-European Journal of Communication Research",
+      "issn": "0341-2059",
+      "source_shard": "A",
+      "source_sequence_legacy": 12,
+      "screening_title": "Communications-European Journal of Communication Research",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Continuum-Journal of Media & Cultural Studies",
+      "issn": "1030-4312",
+      "source_shard": "A",
+      "source_sequence_legacy": 13,
+      "screening_title": "Continuum-Journal of Media & Cultural Studies",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Convergence-The International Journal of Research into New Media Technologies",
+      "issn": "1354-8565",
+      "source_shard": "A",
+      "source_sequence_legacy": 14,
+      "screening_title": "Convergence-The International Journal of Research into New Media Technologies",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Critical Discourse Studies",
+      "issn": "1740-5904",
+      "source_shard": "A",
+      "source_sequence_legacy": 15,
+      "screening_title": "Critical Discourse Studies",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "CRITICAL STUDIES IN MEDIA COMMUNICATION",
+      "issn": "1529-5036",
+      "source_shard": "A",
+      "source_sequence_legacy": 16,
+      "screening_title": "CRITICAL STUDIES IN MEDIA COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Cyberpsychology-Journal of Psychosocial Research on Cyberspace",
+      "issn": "1802-7962",
+      "source_shard": "A",
+      "source_sequence_legacy": 17,
+      "screening_title": "Cyberpsychology-Journal of Psychosocial Research on Cyberspace",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Digital Journalism",
+      "issn": "2167-0811",
+      "source_shard": "A",
+      "source_sequence_legacy": 18,
+      "screening_title": "Digital Journalism",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Discourse & Communication",
+      "issn": "1750-4813",
+      "source_shard": "A",
+      "source_sequence_legacy": 19,
+      "screening_title": "Discourse & Communication",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Discourse Context & Media",
+      "issn": "2211-6958",
+      "source_shard": "A",
+      "source_sequence_legacy": 20,
+      "screening_title": "Discourse Context & Media",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "DISCOURSE & SOCIETY",
+      "issn": "0957-9265",
+      "source_shard": "A",
+      "source_sequence_legacy": 21,
+      "screening_title": "DISCOURSE & SOCIETY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "DISCOURSE STUDIES",
+      "issn": "1461-4456",
+      "source_shard": "A",
+      "source_sequence_legacy": 22,
+      "screening_title": "DISCOURSE STUDIES",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Environmental Communication-A Journal of Nature and Culture",
+      "issn": "1752-4032",
+      "source_shard": "A",
+      "source_sequence_legacy": 23,
+      "screening_title": "Environmental Communication-A Journal of Nature and Culture",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "EUROPEAN JOURNAL OF COMMUNICATION",
+      "issn": "0267-3231",
+      "source_shard": "A",
+      "source_sequence_legacy": 24,
+      "screening_title": "EUROPEAN JOURNAL OF COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Feminist Media Studies",
+      "issn": "1468-0777",
+      "source_shard": "A",
+      "source_sequence_legacy": 25,
+      "screening_title": "Feminist Media Studies",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Games and Culture",
+      "issn": "1555-4120",
+      "source_shard": "A",
+      "source_sequence_legacy": 26,
+      "screening_title": "Games and Culture",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "HEALTH COMMUNICATION",
+      "issn": "1041-0236",
+      "source_shard": "A",
+      "source_sequence_legacy": 27,
+      "screening_title": "HEALTH COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "HUMAN COMMUNICATION RESEARCH",
+      "issn": "0360-3989",
+      "source_shard": "A",
+      "source_sequence_legacy": 28,
+      "screening_title": "HUMAN COMMUNICATION RESEARCH",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "IEEE TRANSACTIONS ON PROFESSIONAL COMMUNICATION",
+      "issn": "0361-1434",
+      "source_shard": "A",
+      "source_sequence_legacy": 29,
+      "screening_title": "IEEE TRANSACTIONS ON PROFESSIONAL COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Information Communication & Society",
+      "issn": "1369-118X",
+      "source_shard": "A",
+      "source_sequence_legacy": 30,
+      "screening_title": "Information Communication & Society",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "INFORMATION SOCIETY",
+      "issn": "0197-2243",
+      "source_shard": "A",
+      "source_sequence_legacy": 31,
+      "screening_title": "INFORMATION SOCIETY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "International Communication Gazette",
+      "issn": "1748-0485",
+      "source_shard": "A",
+      "source_sequence_legacy": 32,
+      "screening_title": "International Communication Gazette",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "International Journal of Advertising",
+      "issn": "0265-0487",
+      "source_shard": "B",
+      "source_sequence_legacy": 33,
+      "screening_title": "International Journal of Advertising",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "International Journal of Business Communication",
+      "issn": "2329-4884",
+      "source_shard": "B",
+      "source_sequence_legacy": 34,
+      "screening_title": "International Journal of Business Communication",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "International Journal of Communication",
+      "issn": "1932-8036",
+      "source_shard": "B",
+      "source_sequence_legacy": 35,
+      "screening_title": "International Journal of Communication",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "INTERNATIONAL JOURNAL OF CONFLICT MANAGEMENT",
+      "issn": "1044-4068",
+      "source_shard": "B",
+      "source_sequence_legacy": 36,
+      "screening_title": "INTERNATIONAL JOURNAL OF CONFLICT MANAGEMENT",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "International Journal of Mobile Communications",
+      "issn": "1470-949X",
+      "source_shard": "B",
+      "source_sequence_legacy": 37,
+      "screening_title": "International Journal of Mobile Communications",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "International Journal of Press-Politics",
+      "issn": "1940-1612",
+      "source_shard": "B",
+      "source_sequence_legacy": 38,
+      "screening_title": "International Journal of Press-Politics",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "INTERNATIONAL JOURNAL OF PUBLIC OPINION RESEARCH",
+      "issn": "0954-2892",
+      "source_shard": "B",
+      "source_sequence_legacy": 39,
+      "screening_title": "INTERNATIONAL JOURNAL OF PUBLIC OPINION RESEARCH",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Interaction Studies",
+      "issn": "1572-0373",
+      "source_shard": "B",
+      "source_sequence_legacy": 40,
+      "screening_title": "Interaction Studies",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF ADVERTISING",
+      "issn": "0091-3367",
+      "source_shard": "B",
+      "source_sequence_legacy": 41,
+      "screening_title": "JOURNAL OF ADVERTISING",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF ADVERTISING RESEARCH",
+      "issn": "0021-8499",
+      "source_shard": "B",
+      "source_sequence_legacy": 42,
+      "screening_title": "JOURNAL OF ADVERTISING RESEARCH",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journal of African Media Studies",
+      "issn": "2040-199X",
+      "source_shard": "B",
+      "source_sequence_legacy": 43,
+      "screening_title": "Journal of African Media Studies",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF APPLIED COMMUNICATION RESEARCH",
+      "issn": "0090-9882",
+      "source_shard": "B",
+      "source_sequence_legacy": 44,
+      "screening_title": "JOURNAL OF APPLIED COMMUNICATION RESEARCH",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF BROADCASTING & ELECTRONIC MEDIA",
+      "issn": "0883-8151",
+      "source_shard": "B",
+      "source_sequence_legacy": 45,
+      "screening_title": "JOURNAL OF BROADCASTING & ELECTRONIC MEDIA",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF BUSINESS AND TECHNICAL COMMUNICATION",
+      "issn": "1050-6519",
+      "source_shard": "B",
+      "source_sequence_legacy": 46,
+      "screening_title": "JOURNAL OF BUSINESS AND TECHNICAL COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journal of Children and Media",
+      "issn": "1748-2798",
+      "source_shard": "B",
+      "source_sequence_legacy": 47,
+      "screening_title": "Journal of Children and Media",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF COMMUNICATION",
+      "issn": "0021-9916",
+      "source_shard": "B",
+      "source_sequence_legacy": 48,
+      "screening_title": "JOURNAL OF COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journal of Computer-Mediated Communication",
+      "issn": "1083-6101",
+      "source_shard": "B",
+      "source_sequence_legacy": 49,
+      "screening_title": "Journal of Computer-Mediated Communication",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF HEALTH COMMUNICATION",
+      "issn": "1081-0730",
+      "source_shard": "B",
+      "source_sequence_legacy": 50,
+      "screening_title": "JOURNAL OF HEALTH COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journal of Information Technology & Politics",
+      "issn": "1933-1681",
+      "source_shard": "B",
+      "source_sequence_legacy": 51,
+      "screening_title": "Journal of Information Technology & Politics",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF LANGUAGE AND SOCIAL PSYCHOLOGY",
+      "issn": "0261-927X",
+      "source_shard": "B",
+      "source_sequence_legacy": 52,
+      "screening_title": "JOURNAL OF LANGUAGE AND SOCIAL PSYCHOLOGY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNALISM & MASS COMMUNICATION QUARTERLY",
+      "issn": "1077-6990",
+      "source_shard": "B",
+      "source_sequence_legacy": 53,
+      "screening_title": "JOURNALISM & MASS COMMUNICATION QUARTERLY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF MEDIA ECONOMICS",
+      "issn": "0899-7764",
+      "source_shard": "B",
+      "source_sequence_legacy": 54,
+      "screening_title": "JOURNAL OF MEDIA ECONOMICS",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journal of Media Ethics",
+      "issn": "2373-6992",
+      "source_shard": "B",
+      "source_sequence_legacy": 55,
+      "screening_title": "Journal of Media Ethics",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journal of Media Psychology-Theories Methods and Applications",
+      "issn": "1864-1105",
+      "source_shard": "B",
+      "source_sequence_legacy": 56,
+      "screening_title": "Journal of Media Psychology-Theories Methods and Applications",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journal of Public Relations Research",
+      "issn": "1062-726X",
+      "source_shard": "B",
+      "source_sequence_legacy": 57,
+      "screening_title": "Journal of Public Relations Research",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JOURNAL OF SOCIAL AND PERSONAL RELATIONSHIPS",
+      "issn": "0265-4075",
+      "source_shard": "B",
+      "source_sequence_legacy": 58,
+      "screening_title": "JOURNAL OF SOCIAL AND PERSONAL RELATIONSHIPS",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "JAVNOST-THE PUBLIC",
+      "issn": "1318-3222",
+      "source_shard": "B",
+      "source_sequence_legacy": 59,
+      "screening_title": "JAVNOST-THE PUBLIC",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journalism Practice",
+      "issn": "1751-2786",
+      "source_shard": "B",
+      "source_sequence_legacy": 60,
+      "screening_title": "Journalism Practice",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journalism",
+      "issn": "1464-8849",
+      "source_shard": "B",
+      "source_sequence_legacy": 61,
+      "screening_title": "Journalism",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Journalism Studies",
+      "issn": "1461-670X",
+      "source_shard": "B",
+      "source_sequence_legacy": 62,
+      "screening_title": "Journalism Studies",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "LANGUAGE & COMMUNICATION",
+      "issn": "0271-5309",
+      "source_shard": "B",
+      "source_sequence_legacy": 63,
+      "screening_title": "LANGUAGE & COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Management Communication Quarterly",
+      "issn": "0893-3189",
+      "source_shard": "C",
+      "source_sequence_legacy": 64,
+      "screening_title": "Management Communication Quarterly",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Mass Communication and Society",
+      "issn": "1520-5436",
+      "source_shard": "C",
+      "source_sequence_legacy": 65,
+      "screening_title": "Mass Communication and Society",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Media and Communication",
+      "issn": "2183-2439",
+      "source_shard": "C",
+      "source_sequence_legacy": 66,
+      "screening_title": "Media and Communication",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "MEDIA CULTURE & SOCIETY",
+      "issn": "0163-4437",
+      "source_shard": "C",
+      "source_sequence_legacy": 67,
+      "screening_title": "MEDIA CULTURE & SOCIETY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Media International Australia",
+      "issn": "1329-878X",
+      "source_shard": "C",
+      "source_sequence_legacy": 68,
+      "screening_title": "Media International Australia",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "MEDIA PSYCHOLOGY",
+      "issn": "1521-3269",
+      "source_shard": "C",
+      "source_sequence_legacy": 69,
+      "screening_title": "MEDIA PSYCHOLOGY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Mobile Media & Communication",
+      "issn": "2050-1579",
+      "source_shard": "C",
+      "source_sequence_legacy": 70,
+      "screening_title": "Mobile Media & Communication",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "NARRATIVE INQUIRY",
+      "issn": "1387-6740",
+      "source_shard": "C",
+      "source_sequence_legacy": 71,
+      "screening_title": "NARRATIVE INQUIRY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "NEW MEDIA & SOCIETY",
+      "issn": "1461-4448",
+      "source_shard": "C",
+      "source_sequence_legacy": 72,
+      "screening_title": "NEW MEDIA & SOCIETY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "PERSONAL RELATIONSHIPS",
+      "issn": "1350-4126",
+      "source_shard": "C",
+      "source_sequence_legacy": 73,
+      "screening_title": "PERSONAL RELATIONSHIPS",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Policy and Internet",
+      "issn": "1944-2866",
+      "source_shard": "C",
+      "source_sequence_legacy": 74,
+      "screening_title": "Policy and Internet",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "POLITICAL COMMUNICATION",
+      "issn": "1058-4609",
+      "source_shard": "C",
+      "source_sequence_legacy": 75,
+      "screening_title": "POLITICAL COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Psychology of Popular Media",
+      "issn": "2689-6567",
+      "source_shard": "C",
+      "source_sequence_legacy": 76,
+      "screening_title": "Psychology of Popular Media",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "PUBLIC OPINION QUARTERLY",
+      "issn": "0033-362X",
+      "source_shard": "C",
+      "source_sequence_legacy": 77,
+      "screening_title": "PUBLIC OPINION QUARTERLY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "PUBLIC RELATIONS REVIEW",
+      "issn": "0363-8111",
+      "source_shard": "C",
+      "source_sequence_legacy": 78,
+      "screening_title": "PUBLIC RELATIONS REVIEW",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "PUBLIC UNDERSTANDING OF SCIENCE",
+      "issn": "0963-6625",
+      "source_shard": "C",
+      "source_sequence_legacy": 79,
+      "screening_title": "PUBLIC UNDERSTANDING OF SCIENCE",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "QUARTERLY JOURNAL OF SPEECH",
+      "issn": "0033-5630",
+      "source_shard": "C",
+      "source_sequence_legacy": 80,
+      "screening_title": "QUARTERLY JOURNAL OF SPEECH",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "RESEARCH ON LANGUAGE AND SOCIAL INTERACTION",
+      "issn": "0835-1813",
+      "source_shard": "C",
+      "source_sequence_legacy": 81,
+      "screening_title": "RESEARCH ON LANGUAGE AND SOCIAL INTERACTION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Rhetoric Society Quarterly",
+      "issn": "0277-3945",
+      "source_shard": "C",
+      "source_sequence_legacy": 82,
+      "screening_title": "Rhetoric Society Quarterly",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "SCIENCE COMMUNICATION",
+      "issn": "1075-5470",
+      "source_shard": "C",
+      "source_sequence_legacy": 83,
+      "screening_title": "SCIENCE COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Signs and Society",
+      "issn": "2326-4489",
+      "source_shard": "C",
+      "source_sequence_legacy": 84,
+      "screening_title": "Signs and Society",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Social Media + Society",
+      "issn": "2056-3051",
+      "source_shard": "C",
+      "source_sequence_legacy": 85,
+      "screening_title": "Social Media + Society",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Social Semiotics",
+      "issn": "1035-0330",
+      "source_shard": "C",
+      "source_sequence_legacy": 86,
+      "screening_title": "Social Semiotics",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "TELECOMMUNICATIONS POLICY",
+      "issn": "0308-5961",
+      "source_shard": "C",
+      "source_sequence_legacy": 88,
+      "screening_title": "TELECOMMUNICATIONS POLICY",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Television & New Media",
+      "issn": "1527-4764",
+      "source_shard": "C",
+      "source_sequence_legacy": 89,
+      "screening_title": "Television & New Media",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Text & Talk",
+      "issn": "1860-7330",
+      "source_shard": "C",
+      "source_sequence_legacy": 90,
+      "screening_title": "Text & Talk",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Tijdschrift voor Communicatiewetenschap",
+      "issn": "1384-6930",
+      "source_shard": "C",
+      "source_sequence_legacy": 91,
+      "screening_title": "Tijdschrift voor Communicatiewetenschap",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Translator",
+      "issn": "1355-6509",
+      "source_shard": "C",
+      "source_sequence_legacy": 92,
+      "screening_title": "Translator",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "Visual Communication",
+      "issn": "1470-3572",
+      "source_shard": "C",
+      "source_sequence_legacy": 93,
+      "screening_title": "Visual Communication",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "WRITTEN COMMUNICATION",
+      "issn": "0741-0883",
+      "source_shard": "C",
+      "source_sequence_legacy": 94,
+      "screening_title": "WRITTEN COMMUNICATION",
+      "primary_query_count": 2,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "编辑学报",
+      "venue_id": "CNJ001",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "编辑之友",
+      "venue_id": "CNJ002",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "出版发行研究",
+      "venue_id": "CNJ003",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "出版科学",
+      "venue_id": "CNJ004",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "传媒观察",
+      "venue_id": "CNJ005",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "当代传播",
+      "venue_id": "CNJ006",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "国际新闻界",
+      "venue_id": "CNJ007",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "科技与出版",
+      "venue_id": "CNJ008",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "全球传媒学刊",
+      "venue_id": "CNJ009",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "现代出版",
+      "venue_id": "CNJ010",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "现代传播（中国传媒大学学报）",
+      "venue_id": "CNJ011",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "新闻大学",
+      "venue_id": "CNJ012",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "新闻记者",
+      "venue_id": "CNJ013",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "新闻界",
+      "venue_id": "CNJ014",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "新闻与传播评论",
+      "venue_id": "CNJ015",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "新闻与传播研究",
+      "venue_id": "CNJ016",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "新闻与写作",
+      "venue_id": "CNJ017",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "中国编辑",
+      "venue_id": "CNJ018",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "中国出版",
+      "venue_id": "CNJ019",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    },
+    {
+      "universe_title": "中国科技期刊研究",
+      "venue_id": "CNJ020",
+      "source_shard": "CSSCI",
+      "primary_query_count": 3,
+      "public_pass": "executed",
+      "formal_database_exhaustive_search": "not_completed"
+    }
+  ],
+  "files_read": {
+    "english_screening_A.json": "6a7ee4a6ff41fa0d6476c902232c70b6ff199feb7d70d075e619f376b637d52c",
+    "english_screening_B.json": "4b8b279185e783fedb76e9fb9839e28d9db8f99da50088a2606de85b6c739e93",
+    "english_screening_C.json": "6de123dda211229e60c0b275e8db7eaef602d8bffdac239a43cc7d4c9f5ede06",
+    "cssci_screening.json": "1577880aa829fe27c8555ce9a5ec08da21bfb34dcb28af2004a3e2a57b5bea67"
+  },
+  "universe_file": "ssci_universe_jcr2025_2026.json",
+  "limits": [
+    "113/113 means each catalog journal received the frozen public query pass; it does not mean all 2022+ articles were retrieved or screened.",
+    "246 counts only prescribed base queries; supplementary verification, repeated queries and opens are excluded.",
+    "Year-only dates in 14 new leads require first-official-publication confirmation before final inclusion; no known pre-2022 date was found in source records.",
+    "No source shard, master record, or GitHub file was modified. The queue is a merge and triage artifact, not a new core library.",
+    "The seven high-value leads exclude editorial/adjacent/boundary categories and are priorities rather than acceptance decisions."
+  ]
+}
