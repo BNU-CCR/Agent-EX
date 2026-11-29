@@ -1,0 +1,52 @@
+{
+  "status": "PASS_integrity_only",
+  "baseline": 450,
+  "source_records": 460,
+  "duplicate_pairs": 10,
+  "new_seeds": 7,
+  "total_records_after_targeted_gaps": 457,
+  "decisions_baseline": {
+    "重点候选": 85,
+    "试纳入": 148,
+    "待核": 63,
+    "背景": 88,
+    "排除": 66
+  },
+  "decisions_seeds": {
+    "重点候选": 5,
+    "试纳入": 2
+  },
+  "priority_queue": 150,
+  "pilot_decision_overrides": [],
+  "source_hashes_preserved": true,
+  "old_included": {
+    "重点候选": 36,
+    "试纳入": 38,
+    "背景": 5
+  },
+  "scope": "integrity_and_source_preservation_only;not_human_scholarly_approval",
+  "input_commit": "e40ac3d947263f0d719bf12c3b9adabbb43cc2f4",
+  "checked_date_asia_shanghai": "2026-11-29",
+  "delivery_files": {
+    "SCREENING_DESCRIPTIVE_COUNTS_2026-11-29.csv": {
+      "bytes": 27325,
+      "sha256": "153f1f2f28695494f3d6acc04fbed38f9f2bcda42fcc3f1fad92508c9dacbeed"
+    },
+    "SCREENING_NEW_SEEDS_2026-11-29.csv": {
+      "bytes": 14414,
+      "sha256": "8c80680f69f87dac171be7811fd0fb43d4e4c99cf07366370322c611279eb2fb"
+    },
+    "SCREENING_REVIEW_ALL_2026-11-29.csv": {
+      "bytes": 1007525,
+      "sha256": "74002f69780e578d9395f5840353c1837a75bfd8dc3152ffc5d7ca7f88654115"
+    },
+    "SCREENING_REVIEW_PRIORITY_2026-11-29.csv": {
+      "bytes": 355470,
+      "sha256": "80f36f00f2e02963d393c6fc3fefdfcc558144da8d2df0d5d3af3de6ee5a38de"
+    },
+    "SCREENING_UNIVERSE_2026-11-29.csv": {
+      "bytes": 354218,
+      "sha256": "974ef95734abf4d960d156e532078c83b536b19463a8c634f6e6afd690dcc4ff"
+    }
+  }
+}

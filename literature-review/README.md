@@ -1,6 +1,8 @@
 # 当前交付：社会模拟领域地图与方法专题库
 
-- **11月30日汇报写作（当前）**：[写作与续接指引](reports/2026-11-30-meeting/CONTINUATION_GUIDE.md)｜[汇报正文工作稿](reports/2026-11-30-meeting/REPORT_DRAFT.md)。已采用七节正文及三个附录的工作结构；第1节已按用户提供的单段确定，第2节总体图景已有简明初稿，下一步为第二节讨论及第三节起草。材料以清晰简短、便于共同阅读为主；核心文献数量、具体名单与期刊等级口径保持待讨论。
+- **第二轮全量学术遴选（2026-11-29）**：[完整报告](reports/2026-11-30-meeting/SCREENING_REVIEW_SUMMARY_2026-11-29.md)｜[450条逐篇表](reports/2026-11-30-meeting/SCREENING_REVIEW_ALL_2026-11-29.csv)｜[人工复核队列](reports/2026-11-30-meeting/SCREENING_REVIEW_PRIORITY_2026-11-29.csv)｜[查漏与版本账](reports/2026-11-30-meeting/SCREENING_GAPS_AND_SEEDS_2026-11-29.md)。450基线＋7定向新增＝457工作记录；90重点候选／150试纳入／63待核／88背景／66排除。暂定保留240，超过参考规模但不按配额删改；不是人工正式纳入或最终30篇。原79历史状态、40试筛及汇报正文未改。
+
+- **11月30日汇报写作**：[写作与续接指引](reports/2026-11-30-meeting/CONTINUATION_GUIDE.md)｜[汇报正文工作稿](reports/2026-11-30-meeting/REPORT_DRAFT.md)。第1、2节已有确定内容，第4、6、7节为v0.5讨论稿；第3、5节等待人工审议新遴选结果后再归纳路径及核心论文。材料以清晰简短、便于共同阅读为主。
 
 - **11月30日收尾版**：[最新汇报](coverage-sprint-2026-11-29/REPORT_FOR_2026-11-30.md)｜[20刊末端对账](coverage-sprint-2026-11-29/closing/tails/chinese_tail_audit.csv)｜[59项方法证据](coverage-sprint-2026-11-29/closing/method_evidence_59.csv)｜[按用途重排期刊](coverage-sprint-2026-11-29/closing/journals/JOURNAL_PRIORITIES_BY_USE.md)。净补259题录；中文16,443。43项本版方法谱系可用／6待核／10背景，非43个独立模型或验证研究；核心79不变。下述初版广度计数保留为1011fa5基线。
 
