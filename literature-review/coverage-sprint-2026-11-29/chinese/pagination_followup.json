@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=009&prePage=2",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_009_page_equal_2.html",
+    "sha256": "cb47e6a995aa33458b18a20478d98f184595e61e67528494917626b7df58a7c2",
+    "records": 10
+  },
+  {
+    "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2026&activeIssue=009&prePage=3",
+    "status": 200,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_009_page_equal_3.html",
+    "sha256": "66274844453c03d477289b31afd7d6c583f0854a6189334dae9568fd59d8956c",
+    "records": 2
+  }
+]

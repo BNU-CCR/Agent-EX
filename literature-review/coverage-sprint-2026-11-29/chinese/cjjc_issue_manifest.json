@@ -1,0 +1,835 @@
+[
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "1",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_1.html",
+        "sha256": "7476550c21272629e17418289178c09fb94d8a5d91e6001e3025e26df97d8dbd"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "10",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I10",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_10.html",
+        "sha256": "15884cd9552f68118217c9bbdce0714acf30713ef47e4ed67db1d4547251603c"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "11",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I11",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_11.html",
+        "sha256": "e47669ff48db356264e17fd33a05652cfd802e08ec267be4eff1734e8b4a5ef4"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "12",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I12",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_12.html",
+        "sha256": "302b7a088b60fe8583fe571c746859a2176eeb589f10b28cce7e8e2887c79667"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 7,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "2",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_2.html",
+        "sha256": "d2e5dcc3962142eda08c4b7a04d027d823ce1a862fa5d2a964519a4dbad4d7d4"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "3",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_3.html",
+        "sha256": "e376a4287da0c416e811391c4018294a9b3c4fe83ea479cc910f503dd2a5d4c7"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "4",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I4",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_4.html",
+        "sha256": "d7307022b6e5e2e57ce7ade813a58c1ecc47b65e772bec038171ebf82d5bbaf5"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "5",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I5",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_5.html",
+        "sha256": "f1d077168053f3c80c15b926cca339add6a02c978d10874f0022c18410cc5d13"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "6",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I6",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_6.html",
+        "sha256": "a834b26aaf8f3f8d5fb7f74e52838162db5c22682148598d56cf0324f6b449b8"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "7",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I7",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_7.html",
+        "sha256": "425560d109529efc3da6aae22cee9034bc16d66ab519ceb827c6e7aa464432a6"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "8",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I8",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_8.html",
+        "sha256": "ac2a97c3b01a4374e3a75c7b4d20f6b77d87321d16c8257797460ab0cda8c7bb"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2022",
+    "issue": "9",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2022/V44/I9",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2022_9.html",
+        "sha256": "61a3560b65a6fe565db0e159baa6dcb2c237a623240493c7d724966123787141"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "1",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_1.html",
+        "sha256": "df97149b173e72eeeea36b364f63d82d4f7ca8d06db13ed7449f18017573afaa"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "10",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I10",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_10.html",
+        "sha256": "c16e91bd331c70c98eecc49c39482ebcc1bf910733542e3eb6c67a37722b4954"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "11",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I11",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_11.html",
+        "sha256": "ad4f881f83a1a1b2b57aae38cd1a845571da9f298d2f98ad15b5a5bb4678e5aa"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "12",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I12",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_12.html",
+        "sha256": "c29d8e92c0806af3ea107149a39d52c83b58fd84572e825ace5b6611cdebad4c"
+      }
+    ],
+    "records_retrieved": 10,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "2",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_2.html",
+        "sha256": "1ea6fe5ecc07efcda8fe26889b34fae5196e1c379ebb931baeb704ebe9018f59"
+      }
+    ],
+    "records_retrieved": 7,
+    "abstracts_available": 7,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "3",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_3.html",
+        "sha256": "27fbdcc664c9a9c45b6d8ce0396321e40bd0df070957124ad0be90d6b4892943"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "4",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I4",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_4.html",
+        "sha256": "2e72afe17790e0428a7938460122ed245d67956adc5b45881bba860236123ac2"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "5",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I5",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_5.html",
+        "sha256": "46fae17c1e4f3407517c3c5b390a023749226315a3eaa3f4c151494676a0e26f"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "6",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I6",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_6.html",
+        "sha256": "4465438e5e88342c55f305c0904ce0622961ddfcfcdeaafcdbfca710a7b611b4"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 7,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "7",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I7",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_7.html",
+        "sha256": "37c788cd4eb32e2bad1a85c35e9e5c1b582c4c6531c2ab3f8b3c1bb32234472a"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "8",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I8",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_8.html",
+        "sha256": "1931928c6e87e52ee7dd9a10061937b295265086959a568ce2ba17e001504ef2"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2023",
+    "issue": "9",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2023/V45/I9",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2023_9.html",
+        "sha256": "a5fcf3e2f4dd466fb8d63eb6f1fcb4b0c44e3cb1cfbbb7c305c89603f0c2c6a9"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "1",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_1.html",
+        "sha256": "9d372d0e8dc59ae3fbafb1e31b5a1964a06dce9ce4f7a03fad508ea7a48b285a"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "10",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I10",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_10.html",
+        "sha256": "4e434633488f400ec41b88bc93203d4d753ac1df504b2f3f60112a4f81e7ce7b"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "11",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I11",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_11.html",
+        "sha256": "807b15316b160d27c805a1c9cc43eacbd224ec63e22199caddc653b6cfc23c1d"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "12",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I12",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_12.html",
+        "sha256": "4a7bca9e1eb0badd779991683936d83c16752e79e9a1bb7facc69ce80bc8a096"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 7,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "2",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_2.html",
+        "sha256": "822e8a9d73679da14be655ddbb94c9dbe5ded043e84ee3fbf31d40df4fa00a1c"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "3",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_3.html",
+        "sha256": "744d38923bc5575d97f343053b72d68ece9a9b08288c137db645eaec27ad198f"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "4",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I4",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_4.html",
+        "sha256": "9f3b9cf6b1dfbe8928b5aa944fc7dc25101176124c5c961d7fe2d7b74ebb0fc6"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "5",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I5",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_5.html",
+        "sha256": "77b53d47d3c8d650c4144b799e8074747eba5309eb0ac8e388ae3116002a2b91"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "6",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I6",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_6.html",
+        "sha256": "fd8929f1b5344018fada56d3f8bd8b8db41db210b3a7909efdbabb89b46b0ec0"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "7",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I7",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_7.html",
+        "sha256": "8a102c30fc66a74321d52c9328de6e64c548fd4d8c342d4f61e310470e776460"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "8",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I8",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_8.html",
+        "sha256": "4b5098423d12618d22ae4d13c0909166feeb6b776b34c9eca3e24453378afe20"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2024",
+    "issue": "9",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2024/V46/I9",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2024_9.html",
+        "sha256": "5912f0355bc42e34eca4dbf9bba4c89695958fcff3a6619d6b4026db2849ad1b"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "1",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_1.html",
+        "sha256": "c817aacf30da17b69fcae67e23206e8672bb77dc3f2cbd953a89db3c1aaac39b"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "10",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I10",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_10.html",
+        "sha256": "aed1f2090263b9906c43447600cc6d272ae49069cf7fa54785f47b1fd002beaa"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "11",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I11",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_11.html",
+        "sha256": "c6cd1d2667e03d017a04be926410ba807e6014058a8d5147635aa3eed8fb39b8"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "12",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I12",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_12.html",
+        "sha256": "0fcece06d9d00db999939ab2adff41c70773207d14fc320afaf805e57b6ccf90"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "2",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_2.html",
+        "sha256": "0fe91147fb08a683532a202204b154a151db71ca05aeb9e7c941959cde737e87"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "3",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_3.html",
+        "sha256": "9ca8a30a7a2f0ba5b13d9d42e6d5cf3dec050651a18e487e439dac975254ab84"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "4",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I4",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_4.html",
+        "sha256": "365d207776567b321021c78c7f74db31127376625505a91f8f7e971807eacaa2"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "5",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I5",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_5.html",
+        "sha256": "5676bc5a386dd27e370534860de1d084106e9f3fa8677d386cb472b2f51abb0d"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "6",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I6",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_6.html",
+        "sha256": "74a358de31c63604813dc09899a0990ac4cd132bfc36d9917a22fd6f58f7d029"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "7",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I7",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_7.html",
+        "sha256": "801929d08f732961234019024b0b02fede1afc80ee0cdf356682daec61858c44"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "8",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I8",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_8.html",
+        "sha256": "34c885423a5da0b46365170a85f2ea6edd60406ea865c82bd2259e1470540468"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2025",
+    "issue": "9",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2025/V47/I9",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2025_9.html",
+        "sha256": "980aff32a98b3dc1b91250a6b2e8ba012d8ea337fe8297c2ff66b58fd640fba6"
+      }
+    ],
+    "records_retrieved": 8,
+    "abstracts_available": 8,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ007",
+    "year": "2026",
+    "issue": "1",
+    "pages": [
+      {
+        "url": "http://cjjc.ruc.edu.cn/CN/Y2026/V48/I1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ007\\2026_1.html",
+        "sha256": "d783c14f2e71bc002f2450fe6d7625fc320f0a5f4de6ae0ee940aea22c6aab4c"
+      }
+    ],
+    "records_retrieved": 9,
+    "abstracts_available": 9,
+    "complete": true
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-29",
+  "operations": [
+    {
+      "venue_id": "CNJ012",
+      "url": "https://www.ncpssd.cn/journal/secure/details?params=b3JnOWdtRzRmL3p5YVJTcWdyM0k0ck1MTU40Z0V3dGZEUlUyK2doYnREU2NhcEFtNVNQeGw5cTFXTER1aUczSQ",
+      "observed_result": "403; switched to public mobile journal by platform ID80902X; succeeded",
+      "evidence_kind": "execution_output"
+    },
+    {
+      "venue_id": "CNJ013",
+      "url": "http://www.xinwenjizhe.cn/",
+      "observed_result": "HTTP502 empty response",
+      "evidence_kind": "execution_output"
+    },
+    {
+      "venue_id": "CNJ013",
+      "url": "https://www.xinwenjizhe.cn/",
+      "observed_result": "ConnectionResetError10054",
+      "evidence_kind": "execution_output"
+    },
+    {
+      "venue_id": "CNJ013",
+      "url": "https://www.cqvip.com/journal/search?keyword=%E6%96%B0%E9%97%BB%E8%AE%B0%E8%80%85",
+      "observed_result": "HTTP412 Precondition Failed; switched to discovered publisher-group reposted TOCs",
+      "evidence_kind": "execution_output"
+    },
+    {
+      "venue_id": "CNJ020",
+      "url": "http://www.cjstp.cn/CN/archive_by_issues",
+      "observed_result": "HTTP502 empty response",
+      "evidence_kind": "execution_output"
+    },
+    {
+      "venue_id": "CNJ020",
+      "url": "https://www.cjstp.cn/CN/archive_by_issues",
+      "observed_result": "HTTPSProxyError in requests; web fetch also502",
+      "evidence_kind": "execution_output"
+    },
+    {
+      "venue_id": "CNJ020",
+      "url": "https://www.cjstp.cn/CN/article/showOldVolumn.do",
+      "observed_result": "HTTPSProxyError; no archive enumerated",
+      "evidence_kind": "execution_output"
+    },
+    {
+      "venue_id": "CNJ020",
+      "url": "https://api.crossref.org/journals/1001-7143/works?filter=from-pub-date:2022-01-01,until-pub-date:2026-11-29&rows=1",
+      "observed_result": "HTTP404 Resource not found; not evidence of journal absence",
+      "evidence_kind": "execution_output"
+    },
+    {
+      "venue_id": "CNJ020",
+      "url": "https://m.ncpssd.cn/journal/details?gch=97176X&langType=1&nav=1",
+      "observed_result": "HTTP200 but generic NSSD home recommendations, no matching journal/issue selector; rejected as corpus",
+      "evidence_kind": "saved_entry_probe_and_raw"
+    }
+  ],
+  "note": "Failures transcribed from actual execution outputs; no response body/hash invented where not saved. Successful issue pages have hashes in issue manifests."
+}

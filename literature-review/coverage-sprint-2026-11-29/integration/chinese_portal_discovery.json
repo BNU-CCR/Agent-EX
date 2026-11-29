@@ -1,0 +1,171 @@
+[
+  {
+    "code": "bjxb",
+    "url": "https://bjxb.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "bjzy",
+    "url": "https://bjzy.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "cbkx",
+    "url": "https://cbkx.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "cmgc",
+    "url": "https://cmgc.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "bytes": 514521,
+    "title": "传媒观察",
+    "names": [
+      "传媒观察"
+    ],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": true,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "ddcb",
+    "url": "https://ddcb.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "gjxw",
+    "url": "https://gjxw.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "kjcb",
+    "url": "https://kjcb.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "xdcb",
+    "url": "https://xdcb.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "xcbk",
+    "url": "https://xcbk.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "xwdx",
+    "url": "https://xwdx.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "xwjz",
+    "url": "https://xwjz.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "news",
+    "url": "https://news.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "bytes": 388849,
+    "title": "新闻界",
+    "names": [
+      "新闻界"
+    ],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": true,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "yxcb",
+    "url": "https://yxcb.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "zgcb",
+    "url": "https://zgcb.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  },
+  {
+    "code": "zgkj",
+    "url": "https://zgkj.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 500,
+    "bytes": 69,
+    "title": "",
+    "names": [],
+    "probe_kind": "candidate_hostname_discovery; not a verified journal endpoint unless title confirmed",
+    "journal_identity_confirmed": false,
+    "as_of": "2026-11-29"
+  }
+]

@@ -1,0 +1,2174 @@
+[
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2026&quarter_id=1",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2026_1.html",
+    "sha256": "27a4047cb77342fd2b258aafac7aaf94e6e444a2aab43649102e10f8f91060a3",
+    "venue_id": "CNJ001",
+    "year": "2026",
+    "issue": "1",
+    "records_retrieved": 21,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2026&quarter_id=2",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2026_2.html",
+    "sha256": "016fc5ef081f9b6648a023147f6a731381a64bd959adc27a8bd18c642c4da755",
+    "venue_id": "CNJ001",
+    "year": "2026",
+    "issue": "2",
+    "records_retrieved": 18,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2026&quarter_id=3",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2026_3.html",
+    "sha256": "d485dd0db968b4713b1e771efc9f6f7abdd416c1765c1db022921e477a5ce508",
+    "venue_id": "CNJ001",
+    "year": "2026",
+    "issue": "3",
+    "records_retrieved": 27,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2026&quarter_id=4",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2026_4.html",
+    "sha256": "52df1f378f7bacd6ec20d81fb7ff4666a4a6e1e91c7474ead16e1e9858d395c2",
+    "venue_id": "CNJ001",
+    "year": "2026",
+    "issue": "4",
+    "records_retrieved": 21,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2026&quarter_id=5",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2026_5.html",
+    "sha256": "93998f171f2b9e0a6008a2ecdd9fa7327aa937f94c3dc2c5e07df37fc74ac6b8",
+    "venue_id": "CNJ001",
+    "year": "2026",
+    "issue": "5",
+    "records_retrieved": 23,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2025&quarter_id=1",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2025_1.html",
+    "sha256": "16872397fc20f04d564f3bd5ea3567bbc66952f4006f9c5a1a60c341ef81dab4",
+    "venue_id": "CNJ001",
+    "year": "2025",
+    "issue": "1",
+    "records_retrieved": 29,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2025&quarter_id=2",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2025_2.html",
+    "sha256": "f6065e6b60d0a30e50f36f4af9f2d55a0813627591a3ff3f42826b984689343e",
+    "venue_id": "CNJ001",
+    "year": "2025",
+    "issue": "2",
+    "records_retrieved": 27,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2025&quarter_id=3",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2025_3.html",
+    "sha256": "c0bfed2248383613f2ff3191f46d00a3ef5868e724e134d20d32b96986d58033",
+    "venue_id": "CNJ001",
+    "year": "2025",
+    "issue": "3",
+    "records_retrieved": 29,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2025&quarter_id=4",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2025_4.html",
+    "sha256": "5eddf20f04bc5df19fbb4e0a0b147634d546e5ab7c3dbb2ee6df1739a21e3fb5",
+    "venue_id": "CNJ001",
+    "year": "2025",
+    "issue": "4",
+    "records_retrieved": 26,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2025&quarter_id=5",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2025_5.html",
+    "sha256": "7e7ce3977634a2132a15080e75d644db7a80b502ab91b6e51521c226b7ccbb84",
+    "venue_id": "CNJ001",
+    "year": "2025",
+    "issue": "5",
+    "records_retrieved": 27,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2025&quarter_id=6",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2025_6.html",
+    "sha256": "b37040134eb7740b82a64d5796bc4039b2ee30655a5652b2cbd236238b8b372e",
+    "venue_id": "CNJ001",
+    "year": "2025",
+    "issue": "6",
+    "records_retrieved": 29,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2024&quarter_id=1",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2024_1.html",
+    "sha256": "84379260b7fa02551da65b80ee4a8f656d8135b0dff0ddb51a31c659c5e961a1",
+    "venue_id": "CNJ001",
+    "year": "2024",
+    "issue": "1",
+    "records_retrieved": 24,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2024&quarter_id=2",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2024_2.html",
+    "sha256": "bc8ae80eea6244e5d8f49ed2bb0f6ffb0ce33461a42c853e861dd12764eb4e21",
+    "venue_id": "CNJ001",
+    "year": "2024",
+    "issue": "2",
+    "records_retrieved": 31,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2024&quarter_id=3",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2024_3.html",
+    "sha256": "db0967a191f2212cd15ff28e85fdb9c9b73af2dd0f0de256ecbbb8ad9b97925d",
+    "venue_id": "CNJ001",
+    "year": "2024",
+    "issue": "3",
+    "records_retrieved": 34,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2024&quarter_id=4",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2024_4.html",
+    "sha256": "37b76499d681dd56173a62e912573911db50580975df9e000f9779ce1065efeb",
+    "venue_id": "CNJ001",
+    "year": "2024",
+    "issue": "4",
+    "records_retrieved": 29,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2024&quarter_id=5",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2024_5.html",
+    "sha256": "028f1023009ccc3061d51976968971934ac2d3e95953b47b11c857a50ffe9365",
+    "venue_id": "CNJ001",
+    "year": "2024",
+    "issue": "5",
+    "records_retrieved": 31,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2024&quarter_id=6",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2024_6.html",
+    "sha256": "027653bdccf4eba7f884c00510e2b63da7339e02797703bad2f198e1c2d2074e",
+    "venue_id": "CNJ001",
+    "year": "2024",
+    "issue": "6",
+    "records_retrieved": 25,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2023&quarter_id=1",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2023_1.html",
+    "sha256": "166a1b596a16c1f1fe8a152a29920aabf4ba913be65cd617d72a1143e02ed356",
+    "venue_id": "CNJ001",
+    "year": "2023",
+    "issue": "1",
+    "records_retrieved": 27,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2023&quarter_id=2",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2023_2.html",
+    "sha256": "6d6c6eb807a5582f2f28d6a97120b1b58b708d93d74092ccaa03e8baf7b3b9e6",
+    "venue_id": "CNJ001",
+    "year": "2023",
+    "issue": "2",
+    "records_retrieved": 27,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2023&quarter_id=3",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2023_3.html",
+    "sha256": "eaa811ce1a86d975238c719eeda2370bb474edc7797a7b8c1a4dd2830f8ffc5c",
+    "venue_id": "CNJ001",
+    "year": "2023",
+    "issue": "3",
+    "records_retrieved": 27,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2023&quarter_id=4",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2023_4.html",
+    "sha256": "2436dbcd1e6f1b491b8c5c11ac77567b2e382930bd13f20fa4a0e94181a8131b",
+    "venue_id": "CNJ001",
+    "year": "2023",
+    "issue": "4",
+    "records_retrieved": 27,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2023&quarter_id=5",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2023_5.html",
+    "sha256": "11c672d4b4b5c74c21919b7486d6235900627c1c214c3f27773384f4e5bdb626",
+    "venue_id": "CNJ001",
+    "year": "2023",
+    "issue": "5",
+    "records_retrieved": 28,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2023&quarter_id=6",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2023_6.html",
+    "sha256": "f4d80158265378e3c08f25fa4da9e397a25540b0c2ab5fd004df201c79b079f5",
+    "venue_id": "CNJ001",
+    "year": "2023",
+    "issue": "6",
+    "records_retrieved": 27,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2022&quarter_id=1",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2022_1.html",
+    "sha256": "4c3fef500f32ad3447a4f6fac1e9dc9dab3c6c45142db173ca856d75dfcc7e7b",
+    "venue_id": "CNJ001",
+    "year": "2022",
+    "issue": "1",
+    "records_retrieved": 28,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2022&quarter_id=2",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2022_2.html",
+    "sha256": "0b31e2fbab4f386605f9cc82bf0f2602960695847c8606f03452046716b83dc0",
+    "venue_id": "CNJ001",
+    "year": "2022",
+    "issue": "2",
+    "records_retrieved": 29,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2022&quarter_id=3",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2022_3.html",
+    "sha256": "ee8aebb5555c07755dea881bf91694bc9fe6c57e925f781594b5127e815ec50a",
+    "venue_id": "CNJ001",
+    "year": "2022",
+    "issue": "3",
+    "records_retrieved": 26,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2022&quarter_id=4",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2022_4.html",
+    "sha256": "937698793ded4455e5808da13bb3366881c411f17d4e3dfa94835fd4ccb6d969",
+    "venue_id": "CNJ001",
+    "year": "2022",
+    "issue": "4",
+    "records_retrieved": 30,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2022&quarter_id=5",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2022_5.html",
+    "sha256": "543cfd336c33382f5c718b4710b2afb2c6a5811532c210ff1abcf0f662ca738b",
+    "venue_id": "CNJ001",
+    "year": "2022",
+    "issue": "5",
+    "records_retrieved": 28,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "url": "http://bjxb.cessp.org.cn/ch/reader/issue_list.aspx?year_id=2022&quarter_id=6",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ001\\2022_6.html",
+    "sha256": "0163e060728f3bf7d95919f8d1676ba936024ef4b84834392d390ddf10b786ac",
+    "venue_id": "CNJ001",
+    "year": "2022",
+    "issue": "6",
+    "records_retrieved": 26,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "001",
+    "actual_page_title": "科技与出版 2022年001期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=001&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_001_1.html",
+        "sha256": "a583a52ec029e1b7c4531486689ad0d0b3f3191e2776795f00a358cb095e27c2"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=001&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_001_sequential_2.html",
+        "sha256": "5bded6c20739ecf74810879b94b74813b0af008d402488abc2e68d52fae1e833"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=001&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_001_sequential_3.html",
+        "sha256": "aa1bc6527d3d3682571adf0db247d06021c4fb4ba7a06ab6bb14ffe6e86886d6"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 21,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "002",
+    "actual_page_title": "科技与出版 2022年002期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=002&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_002_1.html",
+        "sha256": "44da9206fd194e1c640f9306f31b98d4205f652a07bb8bfa747c1f94648d231d"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=002&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_002_sequential_2.html",
+        "sha256": "da3a2686a62d530d5d3a0f0083adbdf5683987a1b10ce8a3fe5d5f842f44b1b3"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=002&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_002_sequential_3.html",
+        "sha256": "135be748a1d008a3d7e84a214cb80eb13d90c66793d6e8e17c30c3f0f7d9cf23"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 21,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "003",
+    "actual_page_title": "科技与出版 2022年003期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=003&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_003_1.html",
+        "sha256": "72ce93c2d1b2f34b7a73cb82140d00a3e1ac29353faeeedbefb6d45e20bb2e79"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=003&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_003_sequential_2.html",
+        "sha256": "e0c310ce12f29e08c240cef61da636a34674f29bff3c7088b92fd278f0a49bdc"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=003&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_003_sequential_3.html",
+        "sha256": "e14c9bd1b6a1974036789629afd60d4a885990cc55f7ccf9e958e629233146c5"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 21,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "004",
+    "actual_page_title": "科技与出版 2022年004期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=004&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_004_1.html",
+        "sha256": "b65cb21c6a96fa5b00ece9c01547eaf959e1535f59e4ead87002af54d2927e03"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=004&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_004_sequential_2.html",
+        "sha256": "4d412c302d567145450e0543eb2544dc598d8e1d82a7a6a26eacb96f4059ee30"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=004&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_004_sequential_3.html",
+        "sha256": "ee9eaa05fbb6ebf4278143de4c07978ef36c5a11256dd490912dfe22aa276243"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 24,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "005",
+    "actual_page_title": "科技与出版 2022年005期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=005&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_005_1.html",
+        "sha256": "7b9ae182a5f34b9257ce7230e4538fc2c2257e53d98b8f6762ab827158d308fd"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=005&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_005_sequential_2.html",
+        "sha256": "23d6cc5d5c46ee7e74bb54e7c13f36481045a2e9272ec3691aec1b0ce02476cd"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=005&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_005_sequential_3.html",
+        "sha256": "1f6e7216c728c11275589989cbd28298336928afcabbeccf6da201ccf7067ca2"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 24,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "006",
+    "actual_page_title": "科技与出版 2022年006期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=006&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_006_1.html",
+        "sha256": "d6edd3eededa9537b13718de50f6519c8065cf118ca607f7d919218bea6460c2"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=006&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_006_sequential_2.html",
+        "sha256": "58a09e683849cbfef56dda7b8b51096c63ab7e0dbeb371a335463c2a5c6ba636"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=006&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_006_sequential_3.html",
+        "sha256": "6f4f987eaa62875d0a960c40a455e3ccfe8864508312e1383685b904f3f97ad0"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 23,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "007",
+    "actual_page_title": "科技与出版 2022年007期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=007&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_007_1.html",
+        "sha256": "298314dd38d6180891a1cdbd756622262805889cf3c8dd509ace505a80bc7cf7"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=007&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_007_sequential_2.html",
+        "sha256": "637e71ad280022ee0cc27e50570b27f111dc245ea0325662b0808bef15863c67"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=007&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_007_sequential_3.html",
+        "sha256": "07d604e1c9a037c5846c61f180d0a7e9c9bc2882b37c7cc7ec0c1727041e44ff"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 24,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "008",
+    "actual_page_title": "科技与出版 2022年008期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=008&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_008_1.html",
+        "sha256": "63cbca177dc03e4cfaffe71abac4e31216aa42f68b14377204862e7ad921c080"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=008&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_008_sequential_2.html",
+        "sha256": "1f39d91cdca1c9796d3125ba7d4128a7f6f6107301060ce36625a6957941020e"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=008&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_008_sequential_3.html",
+        "sha256": "6fabf83213f1364fbe932fc08848fd7a4df5809f75c5e9f87e6caf24258470e1"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=4&titleAuthor=&activeYear=2022&activeIssue=008&prePage=3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_008_sequential_4.html",
+        "sha256": "557df8d1131da1e298c1b8fb89fd9452a8dc822e759f2eba7fa50b26a29e0134"
+      }
+    ],
+    "advertised_pages": 4,
+    "records_retrieved": 31,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "009",
+    "actual_page_title": "科技与出版 2022年009期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=009&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_009_1.html",
+        "sha256": "4c47e66f4acf36e38f1591e3c93c2687e97472dbcc93df37e65af5536cc80add"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=009&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_009_sequential_2.html",
+        "sha256": "4452c5b4b609f13377954f045236ce4709f0047abf18f200d273384902cbc488"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=009&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_009_sequential_3.html",
+        "sha256": "0f1fb810103a8ef36494bcc4d2ee0a372445e57c5fae0bc0ac1af24c0ce6f2cc"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 23,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "010",
+    "actual_page_title": "科技与出版 2022年010期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=010&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_010_1.html",
+        "sha256": "18442f2f4a0ca726bf5a2227b8ac264075bf74a5f692073137aa24678c65c440"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=010&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_010_sequential_2.html",
+        "sha256": "bcaaeae89fda32708a31e1331aa4c496e5185c3ffd030a5641fe0a2def2b13dc"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=010&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_010_sequential_3.html",
+        "sha256": "3f759902279627e07e33f35674e21648263c845f5effb5ff3866698036cfcf8c"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 26,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "011",
+    "actual_page_title": "科技与出版 2022年011期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=011&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_011_1.html",
+        "sha256": "027856946be9db99dd4e7657965cf5b5afc618a09802d7ceea13dc51d137bc03"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=011&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_011_sequential_2.html",
+        "sha256": "9e8ca4e67e317146f0ca56ae4d98e242b020261dc6f00b6e49904879fdc987ed"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=011&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_011_sequential_3.html",
+        "sha256": "7a90e6374dc0d2680103edfa856a525c4aeb21b5d94da391ec58ff47dcab0749"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 24,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2022",
+    "issue": "012",
+    "actual_page_title": "科技与出版 2022年012期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2022&activeIssue=012&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_012_1.html",
+        "sha256": "cc8598ca9bec615bfb1fd1066315753261a0149fd502ffc530337bc1eed6177b"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2022&activeIssue=012&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_012_sequential_2.html",
+        "sha256": "46863acc09c549e82ce318c9c168e9738e6118a94c1db21c1aa6d02e0f714cf5"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2022&activeIssue=012&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2022_012_sequential_3.html",
+        "sha256": "397b78acf3436eb1ac36b755ed09e04e26bd346d0867a200a59da7eed2627c16"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 21,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "001",
+    "actual_page_title": "科技与出版 2023年001期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=001&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_001_1.html",
+        "sha256": "0bd959bda8e542e6f80ad4c72db05435c620ec5ac1f22b9b90d9ffe0c73da5e6"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=001&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_001_sequential_2.html",
+        "sha256": "c95022e75cb4f55a73cbe764f223b09027b23e51711dbe1290c1578353c5ed33"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "002",
+    "actual_page_title": "科技与出版 2023年002期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=002&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_002_1.html",
+        "sha256": "f1d5631939f832881039cb48e0b69b9a629db800e4247cbb05791b8b2186698b"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=002&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_002_sequential_2.html",
+        "sha256": "e91b5789fa0cc3265a89f316b705b6c2faf8035872068ba03915ef2604d80599"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2023&activeIssue=002&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_002_sequential_3.html",
+        "sha256": "49b07f3cea7ae1d2766aaacad71c09d2e9e4465970a55e285587280c2f505068"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 21,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "003",
+    "actual_page_title": "科技与出版 2023年003期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=003&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_003_1.html",
+        "sha256": "b0afbd264939be5efb5b9c1d098c477527aeca5a805247b479c888f569b8eeba"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=003&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_003_sequential_2.html",
+        "sha256": "1466ecfeb20cc0ac1f440e05f7e1b15a0bd01c3ea681e53c17c00b010b993017"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2023&activeIssue=003&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_003_sequential_3.html",
+        "sha256": "24abf62df10473b965e63cce32866fa9a6b5a546597e83bde3587043288229a8"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 21,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "004",
+    "actual_page_title": "科技与出版 2023年004期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=004&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_004_1.html",
+        "sha256": "51d515fe9ae80d861987c7622a30d2f0abcb93e0e2b26a3b9923e365c1515dc7"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=004&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_004_sequential_2.html",
+        "sha256": "038c71803932dac780f72c072ce6d0030613662a05a646246c4d360c80a91330"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2023&activeIssue=004&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_004_sequential_3.html",
+        "sha256": "6de2c47ac42dfbbac9b6aa0e263262adda7a3949bdc72fb6d062252ff5781673"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 22,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "005",
+    "actual_page_title": "科技与出版 2023年005期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=005&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_005_1.html",
+        "sha256": "5218b94c33f062755d59fd0aea2a4915a9a6d8b5747bc19007a10856a80ede59"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=005&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_005_sequential_2.html",
+        "sha256": "f0eb3cdeda6a57973e6dd5fe9452e8134f83139716a8a364821fef249a2c9117"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2023&activeIssue=005&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_005_sequential_3.html",
+        "sha256": "e1a82795ff905f0fb0569cb2c2e996ee5ae133e187328fb3c6750b7835b46d6c"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 21,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "006",
+    "actual_page_title": "科技与出版 2023年006期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=006&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_006_1.html",
+        "sha256": "3674e6b91f8f6f0a2594da16f2c3dd35ad72df7b83886375fff264cff58843ff"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=006&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_006_sequential_2.html",
+        "sha256": "db92a7cf93fed667489206404a03a25756c7d8217e5f55e6c80320268864e7a8"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2023&activeIssue=006&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_006_sequential_3.html",
+        "sha256": "7c0ee5c2324ac778a97a14da5005fbc84a35e73cb28e8dab670231e8ffad703b"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 22,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "007",
+    "actual_page_title": "科技与出版 2023年007期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=007&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_007_1.html",
+        "sha256": "1bd2e3ea1249de350babfab2ba560e61bf4092759ce6067c7d4e3372d81d44c9"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=007&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_007_sequential_2.html",
+        "sha256": "ff212ba7e5f8a9176e51fe17bfd606c06b8989a2d468d8a8822429a06e869b8b"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2023&activeIssue=007&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_007_sequential_3.html",
+        "sha256": "61dc08d335de51da4e65705df518b31725eebb3a77b0fe2bfba333dc40484fff"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 22,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "008",
+    "actual_page_title": "科技与出版 2023年008期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=008&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_008_1.html",
+        "sha256": "03e2cbc0628f71ce4884541eccda870a248a09df32113d2abd81ec6c9b3414ec"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=008&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_008_sequential_2.html",
+        "sha256": "9988463bf8f48af1c92e93453edff18e5c1ee548df2c700a2a40490b6f774166"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 15,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "009",
+    "actual_page_title": "科技与出版 2023年009期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=009&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_009_1.html",
+        "sha256": "6a257a0b0876dcfbe778f5db9852e5196f375bb7b6c24b24965515dcc4f3369c"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=009&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_009_sequential_2.html",
+        "sha256": "03caffb915a8c0d71763980006f719cf26022afc8ccb944e145f8e80c3a8f71e"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "010",
+    "actual_page_title": "科技与出版 2023年010期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=010&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_010_1.html",
+        "sha256": "151ba6bf0fe05d5b05feb56ea5a9805fd026bd0e391e48675a9ba8863ecbcd3a"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=010&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_010_sequential_2.html",
+        "sha256": "e1fefadecfdd255cd7f8a764abb74ad580f4333d7d0ad9b07a550623a656ea65"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 17,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "011",
+    "actual_page_title": "科技与出版 2023年011期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=011&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_011_1.html",
+        "sha256": "3148219bab39793b4d069d462b8b9912734d01c85b2b1a6b383ed1b6f97bf800"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=011&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_011_sequential_2.html",
+        "sha256": "0160b878bf1fa80e3852ef399d245260a1e8fb1f004283743d196b41b3f380be"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2023",
+    "issue": "012",
+    "actual_page_title": "科技与出版 2023年012期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2023&activeIssue=012&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_012_1.html",
+        "sha256": "dc44cffd63b5eb849c78218981ea922d7a22bfbc3277a356a8a52c4618e39fcd"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2023&activeIssue=012&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2023_012_sequential_2.html",
+        "sha256": "4d785cc55bf07043a0546e62ac7be2db8de7c8617a800cf3a6cff9c971cdf1a4"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 15,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "001",
+    "actual_page_title": "科技与出版 2024年001期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=001&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_001_1.html",
+        "sha256": "2293eae6c6b8080ce6c09e87729b5c5024a22effd4ebeb9c6bbdad9d2b32abbb"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=001&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_001_sequential_2.html",
+        "sha256": "cf68a82cbb3a14c5d7c81f3387a23e4f05413353cb440c5a8e7dd5a694908c11"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "002",
+    "actual_page_title": "科技与出版 2024年002期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=002&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_002_1.html",
+        "sha256": "558bff4ea20524d9efbede446bc855c64d64561b509da695939472870edbbfbb"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=002&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_002_sequential_2.html",
+        "sha256": "31ad1fb2ae4fbc3e23f6e560294b92997777e7c1ef4f564d66d8ca509417fdc2"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 17,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "003",
+    "actual_page_title": "科技与出版 2024年003期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=003&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_003_1.html",
+        "sha256": "d76ab4cb74382c2a582772c2b91fa3a4ec230b8a21b7c2e08d20653b21d0483a"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=003&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_003_sequential_2.html",
+        "sha256": "0278035c48b015744562276651ad0626cb957f5f8f479a136d3fcf366d75d8a6"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "004",
+    "actual_page_title": "科技与出版 2024年004期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=004&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_004_1.html",
+        "sha256": "ef6af35a93e9761e88068fe52d6816eebc174d4880e7d2ab9d94d355ea9d0334"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=004&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_004_sequential_2.html",
+        "sha256": "0567e45694f129b3fc465e1b967faeb9754bb7875a21427888deaa927679a6b8"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 16,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "005",
+    "actual_page_title": "科技与出版 2024年005期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=005&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_005_1.html",
+        "sha256": "f08514f58d3c9f683bd056c23c58fa6fcedfdead43750fd375f6e74a329cea3a"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=005&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_005_sequential_2.html",
+        "sha256": "3c66283774560febb53c48f5290e76864e1ea245b7ccf261846bc92cf7df65b2"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "006",
+    "actual_page_title": "科技与出版 2024年006期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=006&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_006_1.html",
+        "sha256": "ae037c82d5024d9bcbba633668ad7f6cca7501843698aed5d084b5732af21b0c"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=006&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_006_sequential_2.html",
+        "sha256": "723246b89a02cafda022853bd5aef946e67856442d076ecbb0a2121e097f5c4b"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2024&activeIssue=006&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_006_sequential_3.html",
+        "sha256": "db92e24578a378ded9a40b62160b003a8ec57aa57c245abd2bc2f3fc63162d3e"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 26,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "007",
+    "actual_page_title": "科技与出版 2024年007期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=007&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_007_1.html",
+        "sha256": "f1fa66c2934e63216994f9a36b2b20728a431ea9164c0033b83ac6c79abfd490"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=007&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_007_sequential_2.html",
+        "sha256": "158291708bede965580dc5dd67cb1753bc284b2d1455ff2bd66cac263a42e03c"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2024&activeIssue=007&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_007_sequential_3.html",
+        "sha256": "1f2a28575c83e8cf6d09e0c9571f20dc5c41c846e2e084f5ec8ececbc88f53f0"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 29,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "008",
+    "actual_page_title": "科技与出版 2024年008期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=008&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_008_1.html",
+        "sha256": "77883414d7fb02a90ac48ffeda06f88330f48769d04e6a80aef54010c3c0aa2e"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=008&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_008_sequential_2.html",
+        "sha256": "2a30cb75fc45441c8256656085f5583d275f63df576f090235b4fea12f3562f5"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2024&activeIssue=008&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_008_sequential_3.html",
+        "sha256": "3749f6bdf944929aa9f2f0f07ce22673e2bdec94138a40ff2e348b589869dbaa"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=4&titleAuthor=&activeYear=2024&activeIssue=008&prePage=3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_008_sequential_4.html",
+        "sha256": "d0b2f9c3142f80171dfaa80d61907014bc3d0210b80928d6cb8182cf09e3d09a"
+      }
+    ],
+    "advertised_pages": 4,
+    "records_retrieved": 36,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "009",
+    "actual_page_title": "科技与出版 2024年009期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=009&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_009_1.html",
+        "sha256": "e47cab2a992f0a42a517948bab5f4475984850b44215bbb5378ee3bf33c7ddb0"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=009&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_009_sequential_2.html",
+        "sha256": "ecc2c5203d7f28642ece10668afe55bbae7d1dd9262f2f275c770bf6f22aec59"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2024&activeIssue=009&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_009_sequential_3.html",
+        "sha256": "8dcf7a4677e1d673567d57c70e12bd0aae5adcd91481e79eaea7c78630c7eb3a"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=4&titleAuthor=&activeYear=2024&activeIssue=009&prePage=3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_009_sequential_4.html",
+        "sha256": "5d91562ac2c9a519c2a0acc47418cf1d38bcebcebdf861b8b17889f44bf57b88"
+      }
+    ],
+    "advertised_pages": 4,
+    "records_retrieved": 31,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "010",
+    "actual_page_title": "科技与出版 2024年010期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=010&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_010_1.html",
+        "sha256": "197f8142c26bc25cbe31aeebbbf1901f800a2f9bf84fcfb6c3e9615e75261395"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=010&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_010_sequential_2.html",
+        "sha256": "8df9084f817380a56661ddae1f232a030a3402acd1b7023482eae7ee7f57122b"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2024&activeIssue=010&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_010_sequential_3.html",
+        "sha256": "bec1cc588a6178682c4ce99e1ca1276dd35edb2f6e3f2522d059b7c90237437f"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=4&titleAuthor=&activeYear=2024&activeIssue=010&prePage=3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_010_sequential_4.html",
+        "sha256": "9ddf4defddf1ad805acfdca208eca0d80a7ed5102200bc5423e44c91e6d0da04"
+      }
+    ],
+    "advertised_pages": 4,
+    "records_retrieved": 17,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "011",
+    "actual_page_title": "科技与出版 2024年011期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=011&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_011_1.html",
+        "sha256": "aa49f0be3cbb47730b580ce68358f44a0d23acf917ddc0f0b729419122f6e435"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=011&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_011_sequential_2.html",
+        "sha256": "a51784d696f57db551bdf0eae28b9fb5fcf8008f4f324ab282d655a3d542184e"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2024&activeIssue=011&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_011_sequential_3.html",
+        "sha256": "e772eb8f2c999342c8d4b00f7e9e8c4e95bdec0eb6dac3aa52177d16b0aa0066"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 24,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2024",
+    "issue": "012",
+    "actual_page_title": "科技与出版 2024年012期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2024&activeIssue=012&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_012_1.html",
+        "sha256": "635cfe801286aca5583e35d84135bf21f1ceea764211ead01cf27414b901c683"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2024&activeIssue=012&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2024_012_sequential_2.html",
+        "sha256": "d66bfc7f0bf481f1253133736a944859301e11107f97e5fa0fc7fb651ef38aab"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 16,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "001",
+    "actual_page_title": "科技与出版 2025年001期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=001&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_001_1.html",
+        "sha256": "e3992f759f5472b673bc1da54d07174f7016c442b6584f0f4b423327beb5902f"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=001&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_001_sequential_2.html",
+        "sha256": "597dbdfb9e8c788c127ba390e683c7e278bf3a343d47d5c2332ab38ed6efcf41"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 20,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "002",
+    "actual_page_title": "科技与出版 2025年002期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=002&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_002_1.html",
+        "sha256": "22a6eabf78ae9bbff470a0d1c9bbfc9c43e3348d9cb62b1a9823c72cefc8820a"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=002&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_002_sequential_2.html",
+        "sha256": "35894d127ad7e1236cc1ca613c91b9df8183e5aab10d1bad2e5cca4720841cd1"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 18,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "003",
+    "actual_page_title": "科技与出版 2025年003期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=003&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_003_1.html",
+        "sha256": "51e9cd10874da2e5312f76ec5d527f9dc40a6e0b141a998bbae27f2551b65cfe"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=003&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_003_sequential_2.html",
+        "sha256": "a6644a8b48b391a9533824ef94a834cd076f5a0f179ade59ca86c3ea55e39236"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "004",
+    "actual_page_title": "科技与出版 2025年004期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=004&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_004_1.html",
+        "sha256": "1381f23c65aaf44b4c980b4040da56f73bf3a53deb2176f299591191e98e6519"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=004&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_004_sequential_2.html",
+        "sha256": "5ca3b2583e56a0aa5a828ec5fbb34cd147324b4832f93f4361bbd060cbb6c83e"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "005",
+    "actual_page_title": "科技与出版 2025年005期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=005&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_005_1.html",
+        "sha256": "2e2cdc8b60ca96517bb3c31ba5a03c995d46352807d8ea724683639c4d744436"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=005&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_005_sequential_2.html",
+        "sha256": "eee8384cc9101d11194a138ed4e2ab68dc12231145fad73adc98aeb8b17dd4d9"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 18,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "006",
+    "actual_page_title": "科技与出版 2025年006期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=006&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_006_1.html",
+        "sha256": "20aab3ff3eca4b338072af635dce44644cc8eaee0d9e41e75cab4aa18457cfe4"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=006&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_006_sequential_2.html",
+        "sha256": "78202d0c3b221ae6ff70097a46d9a770fded1186644fcbbb44fe07ff99688edf"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2025&activeIssue=006&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_006_sequential_3.html",
+        "sha256": "46c8f24b8419d595435d4ec2e67686a20fda28ceb2ff108752c346660e209fab"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 22,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "007",
+    "actual_page_title": "科技与出版 2025年007期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=007&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_007_1.html",
+        "sha256": "e9ab9ad9d09c109fb29a25d98e2d37f3ff63e4718306968109d2dbe9757aea20"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=007&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_007_sequential_2.html",
+        "sha256": "31dc5e3c4545dda22813e94faab5513d3bead6b842d890e1b7ac5d220d80a827"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2025&activeIssue=007&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_007_sequential_3.html",
+        "sha256": "619eddb16e2327fb5f7c9ff05259a069ac7ecce81d58c019d0b47e44d6ca324e"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 22,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "008",
+    "actual_page_title": "科技与出版 2025年008期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=008&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_008_1.html",
+        "sha256": "a712b980beb4e5ccd6f1b657b150f426670f81b75caf73d159b85c7ca70c4338"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=008&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_008_sequential_2.html",
+        "sha256": "f2f9b72ec091757653b69b38562ed587592a870346332ac0404d4718ff7e3c3f"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 17,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "009",
+    "actual_page_title": "科技与出版 2025年009期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=009&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_009_1.html",
+        "sha256": "1afa8ac95891f9813f39f4fcd898d6eb2c8042764ebdc04cac0896d619e9f741"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=009&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_009_sequential_2.html",
+        "sha256": "ece9c45bd3c4c9a7a95e6dc4b91178e971eff3a684f0e4bd2ce9f9f5ebbd6cb3"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2025&activeIssue=009&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_009_sequential_3.html",
+        "sha256": "ef65a334542390598cbd4eb9c8be4038d3efbac9917de4d51731604b2440f17d"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 25,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "010",
+    "actual_page_title": "科技与出版 2025年010期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=010&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_010_1.html",
+        "sha256": "f06472d615d48b4234fba00c13eecbfbd37d655d2c4e788edd806f537fef4b76"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=010&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_010_sequential_2.html",
+        "sha256": "fe402a83af8505e45959fdb42943323e7b6578703a0224d65825d904d4780622"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "011",
+    "actual_page_title": "科技与出版 2025年011期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=011&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_011_1.html",
+        "sha256": "7cb009afe9f804885814f90ce08ae1906eb9daf8827f232defd6eae12e26c32a"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=011&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_011_sequential_2.html",
+        "sha256": "94c6e3c0349e5399e04de00392ee81c059b97651f7c2b408509a81acd6de8369"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 20,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "012",
+    "actual_page_title": "科技与出版 2025年012期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=012&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_012_1.html",
+        "sha256": "235cb187b386898eed7cdb0f4c2a39af0c0abe771119a1c34de72e55be6b0168"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=012&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_012_sequential_2.html",
+        "sha256": "ee0dbef5315631f64522726529dcd43d9610884e3cf496b211a3e03b066ef93d"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 19,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2025",
+    "issue": "0S1",
+    "actual_page_title": "科技与出版 2025年0S1期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2025&activeIssue=0S1&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_0S1_1.html",
+        "sha256": "40db0e524904ddb4885bca167c5e80d08ec92cea73806078da2f70855e50f3c4"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2025&activeIssue=0S1&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2025_0S1_sequential_2.html",
+        "sha256": "08fd5b5f673854f742610d0e85c1a3e6deaa90ea3d71ddd2f79d63f65332979c"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 11,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2026",
+    "issue": "001",
+    "actual_page_title": "科技与出版 2026年001期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=001&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_001_1.html",
+        "sha256": "3ed216c1d5a7a22f40830beaacdee93a4a1f6bea53eb85cb0c726b607b5a91e1"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=001&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_001_sequential_2.html",
+        "sha256": "ead7e8da67a53b64c3396d1b96973c2fb5fed93dc934e556351441e36fa8b037"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 18,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2026",
+    "issue": "002",
+    "actual_page_title": "科技与出版 2026年002期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=002&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_002_1.html",
+        "sha256": "c07d777ca1cf76700ad27df3be5a65661415cd55eed5c23f1f2560e566e3d991"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=002&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_002_sequential_2.html",
+        "sha256": "5f3e4f7e8eed176ca180ff779b2593cd7d2b99107d84cfed2778b9dada5b962e"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2026&activeIssue=002&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_002_sequential_3.html",
+        "sha256": "b79e65243082cbb40df0bc72cdcd6572e4f6cf67bd348f9186d31f8536c1fb4d"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 24,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2026",
+    "issue": "003",
+    "actual_page_title": "科技与出版 2026年003期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=003&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_003_1.html",
+        "sha256": "7fa062dbec7e2989ea98a9c1d6d6baf19abf2cf8345d64e3277fb8ffde5476e6"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=003&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_003_sequential_2.html",
+        "sha256": "3e0f530933c0ccca1b62b91a035f822f8689d5e0363042b0a1a161bae0b3956d"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2026&activeIssue=003&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_003_sequential_3.html",
+        "sha256": "0d2e08d041910c13de397604ed9f71d007dc469ce7bd2667ca7bf61743e415f8"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=4&titleAuthor=&activeYear=2026&activeIssue=003&prePage=3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_003_sequential_4.html",
+        "sha256": "308b3c6e7e420411412308fcc2d2978581a0dc650b66400da850c2145af3e531"
+      }
+    ],
+    "advertised_pages": 4,
+    "records_retrieved": 32,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2026",
+    "issue": "004",
+    "actual_page_title": "科技与出版 2026年004期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=004&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_004_1.html",
+        "sha256": "18969327e3c52236d05e4d79ee3ea3ed4bc5621c8c84c2506262c63cab7625a3"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=004&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_004_sequential_2.html",
+        "sha256": "cadc78fc293751b05fd7f3e633eadb9544876c7f49186c0ab0d4f72e97a7351f"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2026&activeIssue=004&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_004_sequential_3.html",
+        "sha256": "877f1a3185797a186db1dcd252d60ce85bb1ec0799c15f33e6b8f90db7528e3e"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 25,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2026",
+    "issue": "005",
+    "actual_page_title": "科技与出版 2026年005期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=005&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_005_1.html",
+        "sha256": "995c0ac6ee0fa985f68eb237a735e6e738ba8f9c951fdaa3e4d2dbde210e01c8"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=005&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_005_sequential_2.html",
+        "sha256": "1fcf698362edaf7ac496d50572676a09d364983647e6f1e5f26a675c99769e11"
+      }
+    ],
+    "advertised_pages": 2,
+    "records_retrieved": 18,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2026",
+    "issue": "006",
+    "actual_page_title": "科技与出版 2026年006期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=006&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_006_1.html",
+        "sha256": "c23958d13008027e90415387a0b85abb46c79c6a2ddab8ad20fc1bd92c64f2f2"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=006&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_006_sequential_2.html",
+        "sha256": "1f1a1e0804ad607b52e90ec0a81cb4eea598d12b5c73c36df4a606b952f9b222"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2026&activeIssue=006&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_006_sequential_3.html",
+        "sha256": "bccd115690b902f69848663c3835b614df7fe787a3854a34b52353bf3279f557"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 24,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2026",
+    "issue": "007",
+    "actual_page_title": "科技与出版 2026年007期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=007&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_007_1.html",
+        "sha256": "b0bab8e0ef3af807fd0d44979b576109271548af316e8da74e63ba0afebadad6"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=007&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_007_sequential_2.html",
+        "sha256": "fe651f72325a30ae5ebad56752c0272c5206c0c22729dd7629cf75add9b3f0ae"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2026&activeIssue=007&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_007_sequential_3.html",
+        "sha256": "55a54990ecba2d93d1cf4b97cdfcbb4f8ac81c12f637a3732f0aad63b48621d8"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=4&titleAuthor=&activeYear=2026&activeIssue=007&prePage=3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_007_sequential_4.html",
+        "sha256": "5586fda20954343443c92e17ead60010b3e68b27c30535b3cc8f4e466b56539a"
+      }
+    ],
+    "advertised_pages": 4,
+    "records_retrieved": 31,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2026",
+    "issue": "008",
+    "actual_page_title": "科技与出版 2026年008期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=008&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_008_1.html",
+        "sha256": "870bdc9a387fc8cc340118af9a5fb76e0c03c350e051d3f800db8abf52266fe8"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=008&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_008_sequential_2.html",
+        "sha256": "b7d5059b1a6d1f5844b47088b2e00198dd9f479945fd5ceacd66799b3088b3ae"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2026&activeIssue=008&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_008_sequential_3.html",
+        "sha256": "b26fdb7f1f15b649e454267d72e31d7cc945beb32165ab0e9f17a6a9e89e2d0a"
+      }
+    ],
+    "advertised_pages": 3,
+    "records_retrieved": 28,
+    "abstracts_available": 0,
+    "complete": true
+  },
+  {
+    "venue_id": "CNJ008",
+    "year": "2026",
+    "issue": "009",
+    "actual_page_title": "科技与出版 2026年009期_国家科技期刊平台",
+    "pages": [
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?activeYear=2026&activeIssue=009&page=1&prePage=1",
+        "status": 200,
+        "cached": true,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_009_1.html",
+        "sha256": "68b04608ff673abe17d4449497c575587577c41ec0a4fc99a243a839d6af6c40"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=2&titleAuthor=&activeYear=2026&activeIssue=009&prePage=1",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_009_sequential_2.html",
+        "sha256": "a32bbb78f0aae4bed9cdb7c6e714b48d866565a1f9c28550f682d67d91d0a741"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=3&titleAuthor=&activeYear=2026&activeIssue=009&prePage=2",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_009_sequential_3.html",
+        "sha256": "e90cfad00637e902ce1e4fbe7427ff63512bc9bebcb204cae769afe6d400f3c6"
+      },
+      {
+        "url": "https://opaj.napstic.cn/periodical/kjycb?page=4&titleAuthor=&activeYear=2026&activeIssue=009&prePage=3",
+        "status": 200,
+        "cached": false,
+        "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ008\\2026_009_sequential_4.html",
+        "sha256": "a815711a1792dd4a7e1dd3034a1550c4e6bf22d732e97652740f60f245ae20df"
+      }
+    ],
+    "advertised_pages": 4,
+    "records_retrieved": 22,
+    "abstracts_available": 0,
+    "complete": false
+  }
+]

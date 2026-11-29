@@ -1,0 +1,72 @@
+[
+  {
+    "url": "https://cbfx.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ003_entry.html",
+    "sha256": "08ba881a75e37e7ab76ede3c5e98f06ab1a3c46ce31937dbe9417dfca47bdaed",
+    "venue_id": "CNJ003",
+    "journal": "出版发行研究",
+    "issue_count": 58
+  },
+  {
+    "url": "https://qqcm.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ009_entry.html",
+    "sha256": "51415837f08d6319af6ec1c0b035571738decb16c35b8a8908fb4360e279be0f",
+    "venue_id": "CNJ009",
+    "journal": "全球传媒学刊",
+    "issue_count": 29
+  },
+  {
+    "url": "https://whds.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ015_entry.html",
+    "sha256": "f2f90478461f4dacddd21d5d145cb7fa73581f15fb3c8b3cf84ac4eff16cb6eb",
+    "venue_id": "CNJ015",
+    "journal": "新闻与传播评论",
+    "issue_count": 30
+  },
+  {
+    "url": "https://xwxz.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ017_entry.html",
+    "sha256": "3f591f206e19b8f5ed1e7ea56451a95576288eea88b66ae1f4a87868b1e4fdcc",
+    "venue_id": "CNJ017",
+    "journal": "新闻与写作",
+    "issue_count": 58
+  },
+  {
+    "url": "https://bjzg.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ018_entry.html",
+    "sha256": "fa9a93da80070d0d08aa559e900ca2ee37e0bd82b990ba763901f94e21ce72ee",
+    "venue_id": "CNJ018",
+    "journal": "中国编辑",
+    "issue_count": 57
+  },
+  {
+    "url": "https://cmgc.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "cached": true,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ005_entry.html",
+    "sha256": "645d9ee2c86fb13274c43c4badee804f8f3329fa60041a922377494a496258dd",
+    "venue_id": "CNJ005",
+    "journal": "传媒观察",
+    "issue_count": 62
+  },
+  {
+    "url": "https://news.cbpt.cnki.net/portal/journal/portal/client/index",
+    "status": 200,
+    "cached": false,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\CNJ014_entry.html",
+    "sha256": "18d97ce011ce114cb5894bba87497324e7642f5bef79e620a278d3972f38513e",
+    "venue_id": "CNJ014",
+    "journal": "新闻界",
+    "issue_count": 56
+  }
+]

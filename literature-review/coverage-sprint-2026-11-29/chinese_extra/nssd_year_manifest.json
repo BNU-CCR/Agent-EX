@@ -1,0 +1,57 @@
+[
+  {
+    "url": "https://m.ncpssd.cn/journal/journalHandler?op=getnum&gch=80902X&years=2022&langType=1",
+    "status": 200,
+    "cached": false,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\nssd\\CNJ012\\2022_issues.json",
+    "sha256": "fa244e1cfe8f07bcf66c45318a51ba8b3987c3a593d4991d5b32322592fd2c96",
+    "api_result": true,
+    "venue_id": "CNJ012",
+    "year": 2022,
+    "issues_returned": 12
+  },
+  {
+    "url": "https://m.ncpssd.cn/journal/journalHandler?op=getnum&gch=80902X&years=2023&langType=1",
+    "status": 200,
+    "cached": false,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\nssd\\CNJ012\\2023_issues.json",
+    "sha256": "fa244e1cfe8f07bcf66c45318a51ba8b3987c3a593d4991d5b32322592fd2c96",
+    "api_result": true,
+    "venue_id": "CNJ012",
+    "year": 2023,
+    "issues_returned": 12
+  },
+  {
+    "url": "https://m.ncpssd.cn/journal/journalHandler?op=getnum&gch=80902X&years=2024&langType=1",
+    "status": 200,
+    "cached": false,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\nssd\\CNJ012\\2024_issues.json",
+    "sha256": "fa244e1cfe8f07bcf66c45318a51ba8b3987c3a593d4991d5b32322592fd2c96",
+    "api_result": true,
+    "venue_id": "CNJ012",
+    "year": 2024,
+    "issues_returned": 12
+  },
+  {
+    "url": "https://m.ncpssd.cn/journal/journalHandler?op=getnum&gch=80902X&years=2025&langType=1",
+    "status": 200,
+    "cached": false,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\nssd\\CNJ012\\2025_issues.json",
+    "sha256": "fa244e1cfe8f07bcf66c45318a51ba8b3987c3a593d4991d5b32322592fd2c96",
+    "api_result": true,
+    "venue_id": "CNJ012",
+    "year": 2025,
+    "issues_returned": 12
+  },
+  {
+    "url": "https://m.ncpssd.cn/journal/journalHandler?op=getnum&gch=80902X&years=2026&langType=1",
+    "status": 200,
+    "cached": false,
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\nssd\\CNJ012\\2026_issues.json",
+    "sha256": "fcae16883bbdff4c9db53ad08172cea2327b5d72938d2e9738376cf378a8b2c3",
+    "api_result": true,
+    "venue_id": "CNJ012",
+    "year": 2026,
+    "issues_returned": 7
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "records_input": 15680,
+  "extra_records": 504,
+  "records_unique": 16184,
+  "abstracts_available": 6413,
+  "tier_counts": {
+    "E": 6378,
+    "D": 46,
+    "A": 5,
+    "B": 2,
+    "U": 9747,
+    "C": 6
+  },
+  "candidate_count": 59,
+  "candidate_dispositions": {
+    "new_candidate": 50,
+    "existing_master": 5,
+    "existing_sprint_queue": 4
+  },
+  "screening_scope": "deterministic screening of every retrieved title and available abstract; selected method candidates receive assistant semantic adjudication; missing abstracts remain pending; no human or independent double screening",
+  "raw_files": [
+    "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\portal_records.jsonl",
+    "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\cjjc_records.jsonl",
+    "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\nssd_records.jsonl",
+    "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese\\other_records.jsonl"
+  ],
+  "extra_evidence": "../chinese_extra/screening_manifest.json"
+}

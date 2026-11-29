@@ -1,0 +1,73 @@
+{
+  "as_of": "2026-11-29",
+  "summary": {
+    "raw_url_records": 980,
+    "deduplicated_records": 504,
+    "within_collection_duplicate_urls_removed": 476,
+    "unique_by_journal": {
+      "新闻大学": 476,
+      "新闻记者": 28
+    },
+    "categories": {
+      "U": 492,
+      "D": 7,
+      "A": 1,
+      "C": 3,
+      "B": 1
+    },
+    "method_candidate_rows": 12,
+    "new_AB_candidates": [
+      {
+        "candidate_id": "CNEXTRA-20261129-0451",
+        "title": "思维链的影响：大语言模型模拟民意的实证研究",
+        "year": "2026",
+        "category": "B",
+        "url": "https://m.ncpssd.cn/Literature/articleinfo?id=XWDX2026004001&type=journalArticle&nav=1&langType=1"
+      }
+    ],
+    "source_sets_complete": 1,
+    "full_publisher_archives_complete": 0,
+    "missing_abstracts": 504,
+    "dedup_rule": "NSSD article id across query variants, then normalized-title within journal for reposted TOCs",
+    "source_limit": "Title-first screen; U/pending_absent_abstract retains title_rule_negative as substatus. No-cue records with missing abstracts are not E/irrelevant exclusions. No fulltext reading or model audit.",
+    "records_csv_sha256": "17d991fd4087e4da64d15697ca7ecbc9c50845559740796ec940846d174ccdd4"
+  },
+  "coverage": [
+    {
+      "venue_id": "CNJ012",
+      "journal_title": "新闻大学",
+      "source_scope": "NSSD gch80902X, all issue IDs returned for 2022-2026; latest returned2026#7; not complete publisher archive",
+      "records_retrieved": 476,
+      "records_screened": 476,
+      "missing_abstract": 476,
+      "source_result_set_complete": true,
+      "retrieved_records_screened": true,
+      "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\records_unique.jsonl",
+      "blocked_segment": "NSSD currently exposes 2026#1-7 only; subsequent publisher issues/online-first unverified. Two tested article-detail URLs returned generic/login shell, so abstracts remain missing."
+    },
+    {
+      "venue_id": "CNJ013",
+      "journal_title": "新闻记者",
+      "source_scope": "Four discovered publisher-group reposted TOCs:2026#6-9 only",
+      "records_retrieved": 28,
+      "records_screened": 28,
+      "missing_abstract": 28,
+      "source_result_set_complete": false,
+      "retrieved_records_screened": true,
+      "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\journalist_partial_records.jsonl",
+      "blocked_segment": "Official xinwenjizhe.cn HTTP502/HTTPSreset; CQVIP search412; stable NSSD gch not found.2022-2025 and2026#1-5,#10+ and online-first not covered."
+    },
+    {
+      "venue_id": "CNJ020",
+      "journal_title": "中国科技期刊研究",
+      "source_scope": "Official archive and alternate metadata access attempted; no new closed title set",
+      "records_retrieved": 0,
+      "records_screened": 0,
+      "missing_abstract": 0,
+      "source_result_set_complete": false,
+      "retrieved_records_screened": false,
+      "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\CNJ020_nssd_entry.html",
+      "blocked_segment": "cjstp.cn official archive HTTP502/HTTPS proxy errors; Crossref journal1001-7143 returns404; NSSD97176X returns generic homepage, not journal.2022-2026 all issue sets unresolved; existing discovery queue candidate retained separately."
+    }
+  ]
+}

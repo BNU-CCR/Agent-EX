@@ -1,0 +1,1265 @@
+{
+  "journals": [
+    {
+      "title": "African Journalism Studies",
+      "issn": "2374-3670",
+      "canonical_issn": "2374-3670",
+      "alias_type": "issn",
+      "eissn": "2374-3689"
+    },
+    {
+      "title": "African Journalism Studies",
+      "issn": "2374-3689",
+      "canonical_issn": "2374-3670",
+      "alias_type": "eissn",
+      "eissn": "2374-3689"
+    },
+    {
+      "title": "Argumentation",
+      "issn": "0920-427X",
+      "canonical_issn": "0920-427X",
+      "alias_type": "issn",
+      "eissn": "1572-8374"
+    },
+    {
+      "title": "Argumentation",
+      "issn": "1572-8374",
+      "canonical_issn": "0920-427X",
+      "alias_type": "eissn",
+      "eissn": "1572-8374"
+    },
+    {
+      "title": "Asian Journal of Communication",
+      "issn": "0129-2986",
+      "canonical_issn": "0129-2986",
+      "alias_type": "issn",
+      "eissn": "1742-0911"
+    },
+    {
+      "title": "Asian Journal of Communication",
+      "issn": "1742-0911",
+      "canonical_issn": "0129-2986",
+      "alias_type": "eissn",
+      "eissn": "1742-0911"
+    },
+    {
+      "title": "Chinese Journal of Communication",
+      "issn": "1754-4750",
+      "canonical_issn": "1754-4750",
+      "alias_type": "issn",
+      "eissn": "1754-4769"
+    },
+    {
+      "title": "Chinese Journal of Communication",
+      "issn": "1754-4769",
+      "canonical_issn": "1754-4750",
+      "alias_type": "eissn",
+      "eissn": "1754-4769"
+    },
+    {
+      "title": "Communication & Sport",
+      "issn": "2167-4795",
+      "canonical_issn": "2167-4795",
+      "alias_type": "issn",
+      "eissn": "2167-4809"
+    },
+    {
+      "title": "Communication & Sport",
+      "issn": "2167-4809",
+      "canonical_issn": "2167-4795",
+      "alias_type": "eissn",
+      "eissn": "2167-4809"
+    },
+    {
+      "title": "Communication and Critical-Cultural Studies",
+      "issn": "1479-1420",
+      "canonical_issn": "1479-1420",
+      "alias_type": "issn",
+      "eissn": "1479-4233"
+    },
+    {
+      "title": "Communication and Critical-Cultural Studies",
+      "issn": "1479-4233",
+      "canonical_issn": "1479-1420",
+      "alias_type": "eissn",
+      "eissn": "1479-4233"
+    },
+    {
+      "title": "Communication Culture & Critique",
+      "issn": "1753-9129",
+      "canonical_issn": "1753-9129",
+      "alias_type": "issn",
+      "eissn": "1753-9137"
+    },
+    {
+      "title": "Communication Culture & Critique",
+      "issn": "1753-9137",
+      "canonical_issn": "1753-9129",
+      "alias_type": "eissn",
+      "eissn": "1753-9137"
+    },
+    {
+      "title": "Communication Methods and Measures",
+      "issn": "1931-2458",
+      "canonical_issn": "1931-2458",
+      "alias_type": "issn",
+      "eissn": "1931-2466"
+    },
+    {
+      "title": "Communication Methods and Measures",
+      "issn": "1931-2466",
+      "canonical_issn": "1931-2458",
+      "alias_type": "eissn",
+      "eissn": "1931-2466"
+    },
+    {
+      "title": "COMMUNICATION MONOGRAPHS",
+      "issn": "0363-7751",
+      "canonical_issn": "0363-7751",
+      "alias_type": "issn",
+      "eissn": "1479-5787"
+    },
+    {
+      "title": "COMMUNICATION MONOGRAPHS",
+      "issn": "1479-5787",
+      "canonical_issn": "0363-7751",
+      "alias_type": "eissn",
+      "eissn": "1479-5787"
+    },
+    {
+      "title": "COMMUNICATION RESEARCH",
+      "issn": "0093-6502",
+      "canonical_issn": "0093-6502",
+      "alias_type": "issn",
+      "eissn": "1552-3810"
+    },
+    {
+      "title": "COMMUNICATION RESEARCH",
+      "issn": "1552-3810",
+      "canonical_issn": "0093-6502",
+      "alias_type": "eissn",
+      "eissn": "1552-3810"
+    },
+    {
+      "title": "COMMUNICATION THEORY",
+      "issn": "1050-3293",
+      "canonical_issn": "1050-3293",
+      "alias_type": "issn",
+      "eissn": "1468-2885"
+    },
+    {
+      "title": "COMMUNICATION THEORY",
+      "issn": "1468-2885",
+      "canonical_issn": "1050-3293",
+      "alias_type": "eissn",
+      "eissn": "1468-2885"
+    },
+    {
+      "title": "Communications-European Journal of Communication Research",
+      "issn": "0341-2059",
+      "canonical_issn": "0341-2059",
+      "alias_type": "issn",
+      "eissn": "1613-4087"
+    },
+    {
+      "title": "Communications-European Journal of Communication Research",
+      "issn": "1613-4087",
+      "canonical_issn": "0341-2059",
+      "alias_type": "eissn",
+      "eissn": "1613-4087"
+    },
+    {
+      "title": "Continuum-Journal of Media & Cultural Studies",
+      "issn": "1030-4312",
+      "canonical_issn": "1030-4312",
+      "alias_type": "issn",
+      "eissn": "1469-3666"
+    },
+    {
+      "title": "Continuum-Journal of Media & Cultural Studies",
+      "issn": "1469-3666",
+      "canonical_issn": "1030-4312",
+      "alias_type": "eissn",
+      "eissn": "1469-3666"
+    },
+    {
+      "title": "Convergence-The International Journal of Research into New Media Technologies",
+      "issn": "1354-8565",
+      "canonical_issn": "1354-8565",
+      "alias_type": "issn",
+      "eissn": "1748-7382"
+    },
+    {
+      "title": "Convergence-The International Journal of Research into New Media Technologies",
+      "issn": "1748-7382",
+      "canonical_issn": "1354-8565",
+      "alias_type": "eissn",
+      "eissn": "1748-7382"
+    },
+    {
+      "title": "Critical Discourse Studies",
+      "issn": "1740-5904",
+      "canonical_issn": "1740-5904",
+      "alias_type": "issn",
+      "eissn": "1740-5912"
+    },
+    {
+      "title": "Critical Discourse Studies",
+      "issn": "1740-5912",
+      "canonical_issn": "1740-5904",
+      "alias_type": "eissn",
+      "eissn": "1740-5912"
+    },
+    {
+      "title": "CRITICAL STUDIES IN MEDIA COMMUNICATION",
+      "issn": "1529-5036",
+      "canonical_issn": "1529-5036",
+      "alias_type": "issn",
+      "eissn": "1479-5809"
+    },
+    {
+      "title": "CRITICAL STUDIES IN MEDIA COMMUNICATION",
+      "issn": "1479-5809",
+      "canonical_issn": "1529-5036",
+      "alias_type": "eissn",
+      "eissn": "1479-5809"
+    },
+    {
+      "title": "Cyberpsychology-Journal of Psychosocial Research on Cyberspace",
+      "issn": "1802-7962",
+      "canonical_issn": "1802-7962",
+      "alias_type": "issn",
+      "eissn": "1802-7962"
+    },
+    {
+      "title": "Digital Journalism",
+      "issn": "2167-0811",
+      "canonical_issn": "2167-0811",
+      "alias_type": "issn",
+      "eissn": "2167-082X"
+    },
+    {
+      "title": "Digital Journalism",
+      "issn": "2167-082X",
+      "canonical_issn": "2167-0811",
+      "alias_type": "eissn",
+      "eissn": "2167-082X"
+    },
+    {
+      "title": "Discourse & Communication",
+      "issn": "1750-4813",
+      "canonical_issn": "1750-4813",
+      "alias_type": "issn",
+      "eissn": "1750-4821"
+    },
+    {
+      "title": "Discourse & Communication",
+      "issn": "1750-4821",
+      "canonical_issn": "1750-4813",
+      "alias_type": "eissn",
+      "eissn": "1750-4821"
+    },
+    {
+      "title": "DISCOURSE & SOCIETY",
+      "issn": "0957-9265",
+      "canonical_issn": "0957-9265",
+      "alias_type": "issn",
+      "eissn": "1460-3624"
+    },
+    {
+      "title": "DISCOURSE & SOCIETY",
+      "issn": "1460-3624",
+      "canonical_issn": "0957-9265",
+      "alias_type": "eissn",
+      "eissn": "1460-3624"
+    },
+    {
+      "title": "Discourse Context & Media",
+      "issn": "2211-6958",
+      "canonical_issn": "2211-6958",
+      "alias_type": "issn",
+      "eissn": "2211-6966"
+    },
+    {
+      "title": "Discourse Context & Media",
+      "issn": "2211-6966",
+      "canonical_issn": "2211-6958",
+      "alias_type": "eissn",
+      "eissn": "2211-6966"
+    },
+    {
+      "title": "DISCOURSE STUDIES",
+      "issn": "1461-4456",
+      "canonical_issn": "1461-4456",
+      "alias_type": "issn",
+      "eissn": "1461-7080"
+    },
+    {
+      "title": "DISCOURSE STUDIES",
+      "issn": "1461-7080",
+      "canonical_issn": "1461-4456",
+      "alias_type": "eissn",
+      "eissn": "1461-7080"
+    },
+    {
+      "title": "Environmental Communication-A Journal of Nature and Culture",
+      "issn": "1752-4032",
+      "canonical_issn": "1752-4032",
+      "alias_type": "issn",
+      "eissn": "1752-4040"
+    },
+    {
+      "title": "Environmental Communication-A Journal of Nature and Culture",
+      "issn": "1752-4040",
+      "canonical_issn": "1752-4032",
+      "alias_type": "eissn",
+      "eissn": "1752-4040"
+    },
+    {
+      "title": "EUROPEAN JOURNAL OF COMMUNICATION",
+      "issn": "0267-3231",
+      "canonical_issn": "0267-3231",
+      "alias_type": "issn",
+      "eissn": "1460-3705"
+    },
+    {
+      "title": "EUROPEAN JOURNAL OF COMMUNICATION",
+      "issn": "1460-3705",
+      "canonical_issn": "0267-3231",
+      "alias_type": "eissn",
+      "eissn": "1460-3705"
+    },
+    {
+      "title": "Feminist Media Studies",
+      "issn": "1468-0777",
+      "canonical_issn": "1468-0777",
+      "alias_type": "issn",
+      "eissn": "1471-5902"
+    },
+    {
+      "title": "Feminist Media Studies",
+      "issn": "1471-5902",
+      "canonical_issn": "1468-0777",
+      "alias_type": "eissn",
+      "eissn": "1471-5902"
+    },
+    {
+      "title": "Games and Culture",
+      "issn": "1555-4120",
+      "canonical_issn": "1555-4120",
+      "alias_type": "issn",
+      "eissn": "1555-4139"
+    },
+    {
+      "title": "Games and Culture",
+      "issn": "1555-4139",
+      "canonical_issn": "1555-4120",
+      "alias_type": "eissn",
+      "eissn": "1555-4139"
+    },
+    {
+      "title": "HEALTH COMMUNICATION",
+      "issn": "1041-0236",
+      "canonical_issn": "1041-0236",
+      "alias_type": "issn",
+      "eissn": "1532-7027"
+    },
+    {
+      "title": "HEALTH COMMUNICATION",
+      "issn": "1532-7027",
+      "canonical_issn": "1041-0236",
+      "alias_type": "eissn",
+      "eissn": "1532-7027"
+    },
+    {
+      "title": "HUMAN COMMUNICATION RESEARCH",
+      "issn": "0360-3989",
+      "canonical_issn": "0360-3989",
+      "alias_type": "issn",
+      "eissn": "1468-2958"
+    },
+    {
+      "title": "HUMAN COMMUNICATION RESEARCH",
+      "issn": "1468-2958",
+      "canonical_issn": "0360-3989",
+      "alias_type": "eissn",
+      "eissn": "1468-2958"
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON PROFESSIONAL COMMUNICATION",
+      "issn": "0361-1434",
+      "canonical_issn": "0361-1434",
+      "alias_type": "issn",
+      "eissn": "1558-1500"
+    },
+    {
+      "title": "IEEE TRANSACTIONS ON PROFESSIONAL COMMUNICATION",
+      "issn": "1558-1500",
+      "canonical_issn": "0361-1434",
+      "alias_type": "eissn",
+      "eissn": "1558-1500"
+    },
+    {
+      "title": "Information Communication & Society",
+      "issn": "1369-118X",
+      "canonical_issn": "1369-118X",
+      "alias_type": "issn",
+      "eissn": "1468-4462"
+    },
+    {
+      "title": "Information Communication & Society",
+      "issn": "1468-4462",
+      "canonical_issn": "1369-118X",
+      "alias_type": "eissn",
+      "eissn": "1468-4462"
+    },
+    {
+      "title": "INFORMATION SOCIETY",
+      "issn": "0197-2243",
+      "canonical_issn": "0197-2243",
+      "alias_type": "issn",
+      "eissn": "1087-6537"
+    },
+    {
+      "title": "INFORMATION SOCIETY",
+      "issn": "1087-6537",
+      "canonical_issn": "0197-2243",
+      "alias_type": "eissn",
+      "eissn": "1087-6537"
+    },
+    {
+      "title": "Interaction Studies",
+      "issn": "1572-0373",
+      "canonical_issn": "1572-0373",
+      "alias_type": "issn",
+      "eissn": "1572-0381"
+    },
+    {
+      "title": "Interaction Studies",
+      "issn": "1572-0381",
+      "canonical_issn": "1572-0373",
+      "alias_type": "eissn",
+      "eissn": "1572-0381"
+    },
+    {
+      "title": "International Communication Gazette",
+      "issn": "1748-0485",
+      "canonical_issn": "1748-0485",
+      "alias_type": "issn",
+      "eissn": "1748-0493"
+    },
+    {
+      "title": "International Communication Gazette",
+      "issn": "1748-0493",
+      "canonical_issn": "1748-0485",
+      "alias_type": "eissn",
+      "eissn": "1748-0493"
+    },
+    {
+      "title": "International Journal of Advertising",
+      "issn": "0265-0487",
+      "canonical_issn": "0265-0487",
+      "alias_type": "issn",
+      "eissn": "1759-3948"
+    },
+    {
+      "title": "International Journal of Advertising",
+      "issn": "1759-3948",
+      "canonical_issn": "0265-0487",
+      "alias_type": "eissn",
+      "eissn": "1759-3948"
+    },
+    {
+      "title": "International Journal of Business Communication",
+      "issn": "2329-4884",
+      "canonical_issn": "2329-4884",
+      "alias_type": "issn",
+      "eissn": "2329-4892"
+    },
+    {
+      "title": "International Journal of Business Communication",
+      "issn": "2329-4892",
+      "canonical_issn": "2329-4884",
+      "alias_type": "eissn",
+      "eissn": "2329-4892"
+    },
+    {
+      "title": "International Journal of Communication",
+      "issn": "1932-8036",
+      "canonical_issn": "1932-8036",
+      "alias_type": "issn",
+      "eissn": "1932-8036"
+    },
+    {
+      "title": "INTERNATIONAL JOURNAL OF CONFLICT MANAGEMENT",
+      "issn": "1044-4068",
+      "canonical_issn": "1044-4068",
+      "alias_type": "issn",
+      "eissn": "1758-8545"
+    },
+    {
+      "title": "INTERNATIONAL JOURNAL OF CONFLICT MANAGEMENT",
+      "issn": "1758-8545",
+      "canonical_issn": "1044-4068",
+      "alias_type": "eissn",
+      "eissn": "1758-8545"
+    },
+    {
+      "title": "International Journal of Mobile Communications",
+      "issn": "1470-949X",
+      "canonical_issn": "1470-949X",
+      "alias_type": "issn",
+      "eissn": "1741-5217"
+    },
+    {
+      "title": "International Journal of Mobile Communications",
+      "issn": "1741-5217",
+      "canonical_issn": "1470-949X",
+      "alias_type": "eissn",
+      "eissn": "1741-5217"
+    },
+    {
+      "title": "International Journal of Press-Politics",
+      "issn": "1940-1612",
+      "canonical_issn": "1940-1612",
+      "alias_type": "issn",
+      "eissn": "1940-1620"
+    },
+    {
+      "title": "International Journal of Press-Politics",
+      "issn": "1940-1620",
+      "canonical_issn": "1940-1612",
+      "alias_type": "eissn",
+      "eissn": "1940-1620"
+    },
+    {
+      "title": "INTERNATIONAL JOURNAL OF PUBLIC OPINION RESEARCH",
+      "issn": "0954-2892",
+      "canonical_issn": "0954-2892",
+      "alias_type": "issn",
+      "eissn": "1471-6909"
+    },
+    {
+      "title": "INTERNATIONAL JOURNAL OF PUBLIC OPINION RESEARCH",
+      "issn": "1471-6909",
+      "canonical_issn": "0954-2892",
+      "alias_type": "eissn",
+      "eissn": "1471-6909"
+    },
+    {
+      "title": "JAVNOST-THE PUBLIC",
+      "issn": "1318-3222",
+      "canonical_issn": "1318-3222",
+      "alias_type": "issn",
+      "eissn": "1854-8377"
+    },
+    {
+      "title": "JAVNOST-THE PUBLIC",
+      "issn": "1854-8377",
+      "canonical_issn": "1318-3222",
+      "alias_type": "eissn",
+      "eissn": "1854-8377"
+    },
+    {
+      "title": "JOURNAL OF ADVERTISING",
+      "issn": "0091-3367",
+      "canonical_issn": "0091-3367",
+      "alias_type": "issn",
+      "eissn": "1557-7805"
+    },
+    {
+      "title": "JOURNAL OF ADVERTISING",
+      "issn": "1557-7805",
+      "canonical_issn": "0091-3367",
+      "alias_type": "eissn",
+      "eissn": "1557-7805"
+    },
+    {
+      "title": "JOURNAL OF ADVERTISING RESEARCH",
+      "issn": "0021-8499",
+      "canonical_issn": "0021-8499",
+      "alias_type": "issn",
+      "eissn": "1740-1909"
+    },
+    {
+      "title": "JOURNAL OF ADVERTISING RESEARCH",
+      "issn": "1740-1909",
+      "canonical_issn": "0021-8499",
+      "alias_type": "eissn",
+      "eissn": "1740-1909"
+    },
+    {
+      "title": "Journal of African Media Studies",
+      "issn": "2040-199X",
+      "canonical_issn": "2040-199X",
+      "alias_type": "issn",
+      "eissn": "1751-7974"
+    },
+    {
+      "title": "Journal of African Media Studies",
+      "issn": "1751-7974",
+      "canonical_issn": "2040-199X",
+      "alias_type": "eissn",
+      "eissn": "1751-7974"
+    },
+    {
+      "title": "JOURNAL OF APPLIED COMMUNICATION RESEARCH",
+      "issn": "0090-9882",
+      "canonical_issn": "0090-9882",
+      "alias_type": "issn",
+      "eissn": "1479-5752"
+    },
+    {
+      "title": "JOURNAL OF APPLIED COMMUNICATION RESEARCH",
+      "issn": "1479-5752",
+      "canonical_issn": "0090-9882",
+      "alias_type": "eissn",
+      "eissn": "1479-5752"
+    },
+    {
+      "title": "JOURNAL OF BROADCASTING & ELECTRONIC MEDIA",
+      "issn": "0883-8151",
+      "canonical_issn": "0883-8151",
+      "alias_type": "issn",
+      "eissn": "1550-6878"
+    },
+    {
+      "title": "JOURNAL OF BROADCASTING & ELECTRONIC MEDIA",
+      "issn": "1550-6878",
+      "canonical_issn": "0883-8151",
+      "alias_type": "eissn",
+      "eissn": "1550-6878"
+    },
+    {
+      "title": "JOURNAL OF BUSINESS AND TECHNICAL COMMUNICATION",
+      "issn": "1050-6519",
+      "canonical_issn": "1050-6519",
+      "alias_type": "issn",
+      "eissn": "1552-4574"
+    },
+    {
+      "title": "JOURNAL OF BUSINESS AND TECHNICAL COMMUNICATION",
+      "issn": "1552-4574",
+      "canonical_issn": "1050-6519",
+      "alias_type": "eissn",
+      "eissn": "1552-4574"
+    },
+    {
+      "title": "Journal of Children and Media",
+      "issn": "1748-2798",
+      "canonical_issn": "1748-2798",
+      "alias_type": "issn",
+      "eissn": "1748-2801"
+    },
+    {
+      "title": "Journal of Children and Media",
+      "issn": "1748-2801",
+      "canonical_issn": "1748-2798",
+      "alias_type": "eissn",
+      "eissn": "1748-2801"
+    },
+    {
+      "title": "JOURNAL OF COMMUNICATION",
+      "issn": "0021-9916",
+      "canonical_issn": "0021-9916",
+      "alias_type": "issn",
+      "eissn": "1460-2466"
+    },
+    {
+      "title": "JOURNAL OF COMMUNICATION",
+      "issn": "1460-2466",
+      "canonical_issn": "0021-9916",
+      "alias_type": "eissn",
+      "eissn": "1460-2466"
+    },
+    {
+      "title": "Journal of Computer-Mediated Communication",
+      "issn": "1083-6101",
+      "canonical_issn": "1083-6101",
+      "alias_type": "issn",
+      "eissn": "1083-6101"
+    },
+    {
+      "title": "JOURNAL OF HEALTH COMMUNICATION",
+      "issn": "1081-0730",
+      "canonical_issn": "1081-0730",
+      "alias_type": "issn",
+      "eissn": "1087-0415"
+    },
+    {
+      "title": "JOURNAL OF HEALTH COMMUNICATION",
+      "issn": "1087-0415",
+      "canonical_issn": "1081-0730",
+      "alias_type": "eissn",
+      "eissn": "1087-0415"
+    },
+    {
+      "title": "Journal of Information Technology & Politics",
+      "issn": "1933-1681",
+      "canonical_issn": "1933-1681",
+      "alias_type": "issn",
+      "eissn": "1933-169X"
+    },
+    {
+      "title": "Journal of Information Technology & Politics",
+      "issn": "1933-169X",
+      "canonical_issn": "1933-1681",
+      "alias_type": "eissn",
+      "eissn": "1933-169X"
+    },
+    {
+      "title": "JOURNAL OF LANGUAGE AND SOCIAL PSYCHOLOGY",
+      "issn": "0261-927X",
+      "canonical_issn": "0261-927X",
+      "alias_type": "issn",
+      "eissn": "1552-6526"
+    },
+    {
+      "title": "JOURNAL OF LANGUAGE AND SOCIAL PSYCHOLOGY",
+      "issn": "1552-6526",
+      "canonical_issn": "0261-927X",
+      "alias_type": "eissn",
+      "eissn": "1552-6526"
+    },
+    {
+      "title": "JOURNAL OF MEDIA ECONOMICS",
+      "issn": "0899-7764",
+      "canonical_issn": "0899-7764",
+      "alias_type": "issn",
+      "eissn": "1532-7736"
+    },
+    {
+      "title": "JOURNAL OF MEDIA ECONOMICS",
+      "issn": "1532-7736",
+      "canonical_issn": "0899-7764",
+      "alias_type": "eissn",
+      "eissn": "1532-7736"
+    },
+    {
+      "title": "Journal of Media Ethics",
+      "issn": "2373-6992",
+      "canonical_issn": "2373-6992",
+      "alias_type": "issn",
+      "eissn": "2373-700X"
+    },
+    {
+      "title": "Journal of Media Ethics",
+      "issn": "2373-700X",
+      "canonical_issn": "2373-6992",
+      "alias_type": "eissn",
+      "eissn": "2373-700X"
+    },
+    {
+      "title": "Journal of Media Psychology-Theories Methods and Applications",
+      "issn": "1864-1105",
+      "canonical_issn": "1864-1105",
+      "alias_type": "issn",
+      "eissn": "2151-2388"
+    },
+    {
+      "title": "Journal of Media Psychology-Theories Methods and Applications",
+      "issn": "2151-2388",
+      "canonical_issn": "1864-1105",
+      "alias_type": "eissn",
+      "eissn": "2151-2388"
+    },
+    {
+      "title": "Journal of Public Relations Research",
+      "issn": "1062-726X",
+      "canonical_issn": "1062-726X",
+      "alias_type": "issn",
+      "eissn": "1532-754X"
+    },
+    {
+      "title": "Journal of Public Relations Research",
+      "issn": "1532-754X",
+      "canonical_issn": "1062-726X",
+      "alias_type": "eissn",
+      "eissn": "1532-754X"
+    },
+    {
+      "title": "JOURNAL OF SOCIAL AND PERSONAL RELATIONSHIPS",
+      "issn": "0265-4075",
+      "canonical_issn": "0265-4075",
+      "alias_type": "issn",
+      "eissn": "1460-3608"
+    },
+    {
+      "title": "JOURNAL OF SOCIAL AND PERSONAL RELATIONSHIPS",
+      "issn": "1460-3608",
+      "canonical_issn": "0265-4075",
+      "alias_type": "eissn",
+      "eissn": "1460-3608"
+    },
+    {
+      "title": "Journalism",
+      "issn": "1464-8849",
+      "canonical_issn": "1464-8849",
+      "alias_type": "issn",
+      "eissn": "1741-3001"
+    },
+    {
+      "title": "Journalism",
+      "issn": "1741-3001",
+      "canonical_issn": "1464-8849",
+      "alias_type": "eissn",
+      "eissn": "1741-3001"
+    },
+    {
+      "title": "JOURNALISM & MASS COMMUNICATION QUARTERLY",
+      "issn": "1077-6990",
+      "canonical_issn": "1077-6990",
+      "alias_type": "issn",
+      "eissn": "2161-430X"
+    },
+    {
+      "title": "JOURNALISM & MASS COMMUNICATION QUARTERLY",
+      "issn": "2161-430X",
+      "canonical_issn": "1077-6990",
+      "alias_type": "eissn",
+      "eissn": "2161-430X"
+    },
+    {
+      "title": "Journalism Practice",
+      "issn": "1751-2786",
+      "canonical_issn": "1751-2786",
+      "alias_type": "issn",
+      "eissn": "1751-2794"
+    },
+    {
+      "title": "Journalism Practice",
+      "issn": "1751-2794",
+      "canonical_issn": "1751-2786",
+      "alias_type": "eissn",
+      "eissn": "1751-2794"
+    },
+    {
+      "title": "Journalism Studies",
+      "issn": "1461-670X",
+      "canonical_issn": "1461-670X",
+      "alias_type": "issn",
+      "eissn": "1469-9699"
+    },
+    {
+      "title": "Journalism Studies",
+      "issn": "1469-9699",
+      "canonical_issn": "1461-670X",
+      "alias_type": "eissn",
+      "eissn": "1469-9699"
+    },
+    {
+      "title": "LANGUAGE & COMMUNICATION",
+      "issn": "0271-5309",
+      "canonical_issn": "0271-5309",
+      "alias_type": "issn",
+      "eissn": "1873-3395"
+    },
+    {
+      "title": "LANGUAGE & COMMUNICATION",
+      "issn": "1873-3395",
+      "canonical_issn": "0271-5309",
+      "alias_type": "eissn",
+      "eissn": "1873-3395"
+    },
+    {
+      "title": "Management Communication Quarterly",
+      "issn": "0893-3189",
+      "canonical_issn": "0893-3189",
+      "alias_type": "issn",
+      "eissn": "1552-6798"
+    },
+    {
+      "title": "Management Communication Quarterly",
+      "issn": "1552-6798",
+      "canonical_issn": "0893-3189",
+      "alias_type": "eissn",
+      "eissn": "1552-6798"
+    },
+    {
+      "title": "Mass Communication and Society",
+      "issn": "1520-5436",
+      "canonical_issn": "1520-5436",
+      "alias_type": "issn",
+      "eissn": "1532-7825"
+    },
+    {
+      "title": "Mass Communication and Society",
+      "issn": "1532-7825",
+      "canonical_issn": "1520-5436",
+      "alias_type": "eissn",
+      "eissn": "1532-7825"
+    },
+    {
+      "title": "Media and Communication",
+      "issn": "2183-2439",
+      "canonical_issn": "2183-2439",
+      "alias_type": "issn",
+      "eissn": "2183-2439"
+    },
+    {
+      "title": "MEDIA CULTURE & SOCIETY",
+      "issn": "0163-4437",
+      "canonical_issn": "0163-4437",
+      "alias_type": "issn",
+      "eissn": "1460-3675"
+    },
+    {
+      "title": "MEDIA CULTURE & SOCIETY",
+      "issn": "1460-3675",
+      "canonical_issn": "0163-4437",
+      "alias_type": "eissn",
+      "eissn": "1460-3675"
+    },
+    {
+      "title": "Media International Australia",
+      "issn": "1329-878X",
+      "canonical_issn": "1329-878X",
+      "alias_type": "issn",
+      "eissn": "2200-467X"
+    },
+    {
+      "title": "Media International Australia",
+      "issn": "2200-467X",
+      "canonical_issn": "1329-878X",
+      "alias_type": "eissn",
+      "eissn": "2200-467X"
+    },
+    {
+      "title": "MEDIA PSYCHOLOGY",
+      "issn": "1521-3269",
+      "canonical_issn": "1521-3269",
+      "alias_type": "issn",
+      "eissn": "1532-785X"
+    },
+    {
+      "title": "MEDIA PSYCHOLOGY",
+      "issn": "1532-785X",
+      "canonical_issn": "1521-3269",
+      "alias_type": "eissn",
+      "eissn": "1532-785X"
+    },
+    {
+      "title": "Mobile Media & Communication",
+      "issn": "2050-1579",
+      "canonical_issn": "2050-1579",
+      "alias_type": "issn",
+      "eissn": "2050-1587"
+    },
+    {
+      "title": "Mobile Media & Communication",
+      "issn": "2050-1587",
+      "canonical_issn": "2050-1579",
+      "alias_type": "eissn",
+      "eissn": "2050-1587"
+    },
+    {
+      "title": "NARRATIVE INQUIRY",
+      "issn": "1387-6740",
+      "canonical_issn": "1387-6740",
+      "alias_type": "issn",
+      "eissn": "1569-9935"
+    },
+    {
+      "title": "NARRATIVE INQUIRY",
+      "issn": "1569-9935",
+      "canonical_issn": "1387-6740",
+      "alias_type": "eissn",
+      "eissn": "1569-9935"
+    },
+    {
+      "title": "NEW MEDIA & SOCIETY",
+      "issn": "1461-4448",
+      "canonical_issn": "1461-4448",
+      "alias_type": "issn",
+      "eissn": "1461-7315"
+    },
+    {
+      "title": "NEW MEDIA & SOCIETY",
+      "issn": "1461-7315",
+      "canonical_issn": "1461-4448",
+      "alias_type": "eissn",
+      "eissn": "1461-7315"
+    },
+    {
+      "title": "PERSONAL RELATIONSHIPS",
+      "issn": "1350-4126",
+      "canonical_issn": "1350-4126",
+      "alias_type": "issn",
+      "eissn": "1475-6811"
+    },
+    {
+      "title": "PERSONAL RELATIONSHIPS",
+      "issn": "1475-6811",
+      "canonical_issn": "1350-4126",
+      "alias_type": "eissn",
+      "eissn": "1475-6811"
+    },
+    {
+      "title": "Policy and Internet",
+      "issn": "1944-2866",
+      "canonical_issn": "1944-2866",
+      "alias_type": "issn",
+      "eissn": "1944-2866"
+    },
+    {
+      "title": "POLITICAL COMMUNICATION",
+      "issn": "1058-4609",
+      "canonical_issn": "1058-4609",
+      "alias_type": "issn",
+      "eissn": "1091-7675"
+    },
+    {
+      "title": "POLITICAL COMMUNICATION",
+      "issn": "1091-7675",
+      "canonical_issn": "1058-4609",
+      "alias_type": "eissn",
+      "eissn": "1091-7675"
+    },
+    {
+      "title": "Psychology of Popular Media",
+      "issn": "2689-6567",
+      "canonical_issn": "2689-6567",
+      "alias_type": "issn",
+      "eissn": "2689-6575"
+    },
+    {
+      "title": "Psychology of Popular Media",
+      "issn": "2689-6575",
+      "canonical_issn": "2689-6567",
+      "alias_type": "eissn",
+      "eissn": "2689-6575"
+    },
+    {
+      "title": "PUBLIC OPINION QUARTERLY",
+      "issn": "0033-362X",
+      "canonical_issn": "0033-362X",
+      "alias_type": "issn",
+      "eissn": "1537-5331"
+    },
+    {
+      "title": "PUBLIC OPINION QUARTERLY",
+      "issn": "1537-5331",
+      "canonical_issn": "0033-362X",
+      "alias_type": "eissn",
+      "eissn": "1537-5331"
+    },
+    {
+      "title": "PUBLIC RELATIONS REVIEW",
+      "issn": "0363-8111",
+      "canonical_issn": "0363-8111",
+      "alias_type": "issn",
+      "eissn": "1873-4537"
+    },
+    {
+      "title": "PUBLIC RELATIONS REVIEW",
+      "issn": "1873-4537",
+      "canonical_issn": "0363-8111",
+      "alias_type": "eissn",
+      "eissn": "1873-4537"
+    },
+    {
+      "title": "PUBLIC UNDERSTANDING OF SCIENCE",
+      "issn": "0963-6625",
+      "canonical_issn": "0963-6625",
+      "alias_type": "issn",
+      "eissn": "1361-6609"
+    },
+    {
+      "title": "PUBLIC UNDERSTANDING OF SCIENCE",
+      "issn": "1361-6609",
+      "canonical_issn": "0963-6625",
+      "alias_type": "eissn",
+      "eissn": "1361-6609"
+    },
+    {
+      "title": "QUARTERLY JOURNAL OF SPEECH",
+      "issn": "0033-5630",
+      "canonical_issn": "0033-5630",
+      "alias_type": "issn",
+      "eissn": "1479-5779"
+    },
+    {
+      "title": "QUARTERLY JOURNAL OF SPEECH",
+      "issn": "1479-5779",
+      "canonical_issn": "0033-5630",
+      "alias_type": "eissn",
+      "eissn": "1479-5779"
+    },
+    {
+      "title": "RESEARCH ON LANGUAGE AND SOCIAL INTERACTION",
+      "issn": "0835-1813",
+      "canonical_issn": "0835-1813",
+      "alias_type": "issn",
+      "eissn": "1532-7973"
+    },
+    {
+      "title": "RESEARCH ON LANGUAGE AND SOCIAL INTERACTION",
+      "issn": "1532-7973",
+      "canonical_issn": "0835-1813",
+      "alias_type": "eissn",
+      "eissn": "1532-7973"
+    },
+    {
+      "title": "Rhetoric Society Quarterly",
+      "issn": "0277-3945",
+      "canonical_issn": "0277-3945",
+      "alias_type": "issn",
+      "eissn": "1930-322X"
+    },
+    {
+      "title": "Rhetoric Society Quarterly",
+      "issn": "1930-322X",
+      "canonical_issn": "0277-3945",
+      "alias_type": "eissn",
+      "eissn": "1930-322X"
+    },
+    {
+      "title": "SCIENCE COMMUNICATION",
+      "issn": "1075-5470",
+      "canonical_issn": "1075-5470",
+      "alias_type": "issn",
+      "eissn": "1552-8545"
+    },
+    {
+      "title": "SCIENCE COMMUNICATION",
+      "issn": "1552-8545",
+      "canonical_issn": "1075-5470",
+      "alias_type": "eissn",
+      "eissn": "1552-8545"
+    },
+    {
+      "title": "Signs and Society",
+      "issn": "2326-4489",
+      "canonical_issn": "2326-4489",
+      "alias_type": "issn",
+      "eissn": "2326-4497"
+    },
+    {
+      "title": "Signs and Society",
+      "issn": "2326-4497",
+      "canonical_issn": "2326-4489",
+      "alias_type": "eissn",
+      "eissn": "2326-4497"
+    },
+    {
+      "title": "Social Media + Society",
+      "issn": "2056-3051",
+      "canonical_issn": "2056-3051",
+      "alias_type": "issn",
+      "eissn": "2056-3051"
+    },
+    {
+      "title": "Social Semiotics",
+      "issn": "1035-0330",
+      "canonical_issn": "1035-0330",
+      "alias_type": "issn",
+      "eissn": "1470-1219"
+    },
+    {
+      "title": "Social Semiotics",
+      "issn": "1470-1219",
+      "canonical_issn": "1035-0330",
+      "alias_type": "eissn",
+      "eissn": "1470-1219"
+    },
+    {
+      "title": "TELECOMMUNICATIONS POLICY",
+      "issn": "0308-5961",
+      "canonical_issn": "0308-5961",
+      "alias_type": "issn",
+      "eissn": "1879-3258"
+    },
+    {
+      "title": "TELECOMMUNICATIONS POLICY",
+      "issn": "1879-3258",
+      "canonical_issn": "0308-5961",
+      "alias_type": "eissn",
+      "eissn": "1879-3258"
+    },
+    {
+      "title": "Television & New Media",
+      "issn": "1527-4764",
+      "canonical_issn": "1527-4764",
+      "alias_type": "issn",
+      "eissn": "1552-8316"
+    },
+    {
+      "title": "Television & New Media",
+      "issn": "1552-8316",
+      "canonical_issn": "1527-4764",
+      "alias_type": "eissn",
+      "eissn": "1552-8316"
+    },
+    {
+      "title": "Text & Talk",
+      "issn": "1860-7330",
+      "canonical_issn": "1860-7330",
+      "alias_type": "issn",
+      "eissn": "1860-7349"
+    },
+    {
+      "title": "Text & Talk",
+      "issn": "1860-7349",
+      "canonical_issn": "1860-7330",
+      "alias_type": "eissn",
+      "eissn": "1860-7349"
+    },
+    {
+      "title": "Tijdschrift voor Communicatiewetenschap",
+      "issn": "1384-6930",
+      "canonical_issn": "1384-6930",
+      "alias_type": "issn",
+      "eissn": "1875-7286"
+    },
+    {
+      "title": "Tijdschrift voor Communicatiewetenschap",
+      "issn": "1875-7286",
+      "canonical_issn": "1384-6930",
+      "alias_type": "eissn",
+      "eissn": "1875-7286"
+    },
+    {
+      "title": "Translator",
+      "issn": "1355-6509",
+      "canonical_issn": "1355-6509",
+      "alias_type": "issn",
+      "eissn": "1757-0409"
+    },
+    {
+      "title": "Translator",
+      "issn": "1757-0409",
+      "canonical_issn": "1355-6509",
+      "alias_type": "eissn",
+      "eissn": "1757-0409"
+    },
+    {
+      "title": "Visual Communication",
+      "issn": "1470-3572",
+      "canonical_issn": "1470-3572",
+      "alias_type": "issn",
+      "eissn": "1741-3214"
+    },
+    {
+      "title": "Visual Communication",
+      "issn": "1741-3214",
+      "canonical_issn": "1470-3572",
+      "alias_type": "eissn",
+      "eissn": "1741-3214"
+    },
+    {
+      "title": "WRITTEN COMMUNICATION",
+      "issn": "0741-0883",
+      "canonical_issn": "0741-0883",
+      "alias_type": "issn",
+      "eissn": "1552-8472"
+    },
+    {
+      "title": "WRITTEN COMMUNICATION",
+      "issn": "1552-8472",
+      "canonical_issn": "0741-0883",
+      "alias_type": "eissn",
+      "eissn": "1552-8472"
+    }
+  ],
+  "scope": "All distinct primary/electronic ISSNs in fixed93 roster"
+}

@@ -1,0 +1,21 @@
+{
+  "journals": 20,
+  "source_sets_closed": 17,
+  "retrieved_sets_triaged": 19,
+  "records": 16184,
+  "usable_abstracts": 6413,
+  "missing_abstracts": 9771,
+  "categories": {
+    "E": 6378,
+    "D": 46,
+    "A": 5,
+    "B": 2,
+    "U": 9747,
+    "C": 6
+  },
+  "blocked_journals": [
+    "科技与出版",
+    "新闻记者",
+    "中国科技期刊研究"
+  ]
+}

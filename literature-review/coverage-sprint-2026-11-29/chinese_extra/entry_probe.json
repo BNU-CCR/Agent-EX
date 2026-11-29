@@ -1,0 +1,27 @@
+[
+  {
+    "id": "CNJ012",
+    "url": "https://m.ncpssd.cn/journal/details?gch=80902X&langType=1&nav=1",
+    "status": 200,
+    "title": "国家哲学社会科学文献中心",
+    "bytes": 60749,
+    "gch": [
+      "                            <span data-val=\"7\" dtgch=\"80902X\"\r",
+      "                                  id=\"span_num\" style=\"width:calc(100% - 40px);display:inline-block;text-align:left;\">\r",
+      "                                        <li data-val=\"7\" dtgch=\"80902X\">\r",
+      "                                        <li data-val=\"6\" dtgch=\"80902X\">\r",
+      "                                        <li data-val=\"5\" dtgch=\"80902X\">\r",
+      "                                        <li data-val=\"4\" dtgch=\"80902X\">\r"
+    ],
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\CNJ012_nssd_entry.html"
+  },
+  {
+    "id": "CNJ020",
+    "url": "https://m.ncpssd.cn/journal/details?gch=97176X&langType=1&nav=1",
+    "status": 200,
+    "title": "国家哲学社会科学文献中心",
+    "bytes": 58377,
+    "gch": [],
+    "raw_path": "C:\\Users\\Bai Yuexi\\AppData\\Local\\Temp\\agentex-coverage-20261129\\chinese_extra\\CNJ020_nssd_entry.html"
+  }
+]

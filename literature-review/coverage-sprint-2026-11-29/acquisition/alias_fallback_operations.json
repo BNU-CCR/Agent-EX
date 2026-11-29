@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-29",
+  "operations": [
+    {
+      "at": "2026-11-29T03:40:00+00:00",
+      "issn": "2211-6966",
+      "url": "https://api.crossref.org/works?filter=issn%3A2211-6966%2Cfrom-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-11-29&rows=1000&cursor=%2A&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2CISSN%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Cvolume%2Cissue%2Cpage%2Ctype%2Cabstract%2CURL",
+      "status_code": 200,
+      "attempt": 1,
+      "response_bytes": 189,
+      "response_sha256": "6a1395a2cb709a95005fb16ec82765ecfdba5bbdea872142bd4539b46944da62",
+      "total_results": 0,
+      "items_returned": 0
+    },
+    {
+      "at": "2026-11-29T03:40:03+00:00",
+      "issn": "1081-0730",
+      "url": "https://api.crossref.org/works?filter=issn%3A1081-0730%2Cfrom-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-11-29&rows=1000&cursor=%2A&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2CISSN%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Cvolume%2Cissue%2Cpage%2Ctype%2Cabstract%2CURL",
+      "status_code": 200,
+      "attempt": 1,
+      "response_bytes": 757487,
+      "response_sha256": "0d9326f622808038b4176b9ac8ef77eea393752fdd13cd41ed4a81b3a294aea3",
+      "total_results": 441,
+      "items_returned": 441
+    },
+    {
+      "at": "2026-11-29T03:40:06+00:00",
+      "issn": "1873-3395",
+      "url": "https://api.crossref.org/works?filter=issn%3A1873-3395%2Cfrom-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-11-29&rows=1000&cursor=%2A&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2CISSN%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Cvolume%2Cissue%2Cpage%2Ctype%2Cabstract%2CURL",
+      "status_code": 200,
+      "attempt": 1,
+      "response_bytes": 189,
+      "response_sha256": "6a1395a2cb709a95005fb16ec82765ecfdba5bbdea872142bd4539b46944da62",
+      "total_results": 0,
+      "items_returned": 0
+    },
+    {
+      "at": "2026-11-29T03:40:08+00:00",
+      "issn": "1873-4537",
+      "url": "https://api.crossref.org/works?filter=issn%3A1873-4537%2Cfrom-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-11-29&rows=1000&cursor=%2A&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2CISSN%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Cvolume%2Cissue%2Cpage%2Ctype%2Cabstract%2CURL",
+      "status_code": 200,
+      "attempt": 1,
+      "response_bytes": 189,
+      "response_sha256": "6a1395a2cb709a95005fb16ec82765ecfdba5bbdea872142bd4539b46944da62",
+      "total_results": 0,
+      "items_returned": 0
+    },
+    {
+      "at": "2026-11-29T03:40:11+00:00",
+      "issn": "1879-3258",
+      "url": "https://api.crossref.org/works?filter=issn%3A1879-3258%2Cfrom-pub-date%3A2022-01-01%2Cuntil-pub-date%3A2026-11-29&rows=1000&cursor=%2A&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2CISSN%2Cpublished%2Cpublished-online%2Cpublished-print%2Cissued%2Cvolume%2Cissue%2Cpage%2Ctype%2Cabstract%2CURL",
+      "status_code": 200,
+      "attempt": 1,
+      "response_bytes": 189,
+      "response_sha256": "6a1395a2cb709a95005fb16ec82765ecfdba5bbdea872142bd4539b46944da62",
+      "total_results": 0,
+      "items_returned": 0
+    }
+  ]
+}

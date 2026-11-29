@@ -1,0 +1,22 @@
+{
+  "en": {
+    "journals": 93,
+    "roster_verified": 93,
+    "public_pass_done": 93,
+    "source_result_sets_complete": 93,
+    "retrieved_sets_triaged": 93,
+    "blocked": 0,
+    "retrieved_records": 30469,
+    "title_records_triaged": 30469
+  },
+  "zh": {
+    "journals": 20,
+    "roster_verified": 20,
+    "public_pass_done": 20,
+    "source_result_sets_complete": 17,
+    "retrieved_sets_triaged": 19,
+    "blocked": 3,
+    "retrieved_records": 16184,
+    "title_records_triaged": 16184
+  }
+}

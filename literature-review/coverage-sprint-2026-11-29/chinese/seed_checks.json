@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "checks": [
+    {
+      "seed": "疫情信息ABM",
+      "retrieved": true,
+      "matches": [
+        {
+          "screen_id": "CN-BREADTH-06277",
+          "venue_id": "CNJ007",
+          "title": "疫情信息怎样影响疫情演化：一个计算实验模型",
+          "tier": "A",
+          "evidence_level": "abstract",
+          "existing_master_id": "",
+          "existing_sprint_queue_id": "SPRINT-20261129-022"
+        }
+      ],
+      "scope_note": "Checks known seeds only; not evidence of complete recall. Missing seeds remain in prior discovery queue where relevant."
+    },
+    {
+      "seed": "谁更像人合成被试",
+      "retrieved": true,
+      "matches": [
+        {
+          "screen_id": "CN-BREADTH-02520",
+          "venue_id": "CNJ015",
+          "title": "谁更像“人”?模型类型与人格设定对大语言模型复刻传播学实验准确率的影响",
+          "tier": "B",
+          "evidence_level": "abstract",
+          "existing_master_id": "",
+          "existing_sprint_queue_id": "SPRINT-20261129-023"
+        }
+      ],
+      "scope_note": "Checks known seeds only; not evidence of complete recall. Missing seeds remain in prior discovery queue where relevant."
+    },
+    {
+      "seed": "虚拟代理测试方法边界",
+      "retrieved": false,
+      "matches": [],
+      "scope_note": "Checks known seeds only; not evidence of complete recall. Missing seeds remain in prior discovery queue where relevant.",
+      "method_rule_would_match": true,
+      "prior_queue_ids": [
+        "SPRINT-20261129-026",
+        "SPRINT-20261129-028"
+      ],
+      "method_signal_retrieved": true,
+      "method_signal_matches": [
+        {
+          "screen_id": "CN-BREADTH-02168",
+          "venue_id": "CNJ009",
+          "title": "新闻何以突破“算法隔离”?基于ABT的算法审计研究",
+          "tier": "D",
+          "evidence_level": "abstract"
+        },
+        {
+          "screen_id": "CN-BREADTH-03020",
+          "venue_id": "CNJ017",
+          "title": "陷入与逃脱：“情绪茧房”与平台算法机制间关系的计算实验研究",
+          "tier": "D",
+          "evidence_level": "abstract"
+        }
+      ],
+      "gap": "One bounded raw-HTML check found neither exact old queue title. The virtual-agent-testing signal occurs in two other retrieved 2025 article abstracts and was correctly classified D, so this is not a lexical-screen or parse omission. Old queue26 (International Journalism2026 inferred from author bibliography) still needs formal year/venue confirmation; old queue28 is in News Reporter whose2022-2025 and most2026 issues remain uncovered. Neither old lead deleted or substituted with the two different articles."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-11-29",
+  "coverage_rows": 113,
+  "english_aliases": 180,
+  "english_screened": 30469,
+  "chinese_screened": 16184,
+  "candidate_pool": 219,
+  "longlist": 74,
+  "priority_journals": 12,
+  "master_records": 241,
+  "master_included": 79,
+  "english_seeds_found": true,
+  "chinese_seeds_in_integrated_pool": {
+    "疫情信息怎样影响疫情演化：一个计算实验模型": [
+      "BREADTH-4aec4b14473f"
+    ],
+    "谁更像": [
+      "BREADTH-7182a0655d37"
+    ]
+  },
+  "boundary": "Structural reconciliation and seed retrieval only; no claim of full recall, human double screening, or all-source completeness",
+  "status": "passed"
+}
