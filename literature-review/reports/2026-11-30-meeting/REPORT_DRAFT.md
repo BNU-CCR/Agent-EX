@@ -4,7 +4,7 @@
 
 汇报日期：2026年11月30日  
 材料更新至：2026年11月29日  
-版本：工作稿 v0.7（5.1展示稿已更新；第5节其余专题及第4、6、7节待完善）
+版本：工作稿 v0.7.1（5.1展示稿增加完整书目、摘要与折叠；其余专题及第4、6、7节待完善）
 
 > 第1节沿用用户定稿；第2节保留既有文字并加入概念图；第3节为四类主体文献，第5节为24篇LLM多智能体逐篇讨论，5.1已结合精读更新为展示稿。第7节沿用实际发布N500结果。[写作与续接指引](CONTINUATION_GUIDE.md)
 
@@ -324,9 +324,22 @@ Mou等（2026）在 *ACM Computing Surveys* 发表的综述 *From Individual to 
 
 LLM进入社会模拟，首先改变了主体行为的表示方式：主体可以生成自然语言表达，并根据角色、情境、既有经历和社会反馈作出行动。以下四篇研究分别从社区原型、意见动力学、智能体架构和生成式ABM展开。
 
-#### 1. Park等（2022）｜Social Simulacra
+<details>
+
+<summary><strong>01｜Park 等（2022）· Social Simulacra｜UIST</strong></summary>
 
 **[Social Simulacra: Creating Populated Prototypes for Social Computing Systems](https://doi.org/10.1145/3526113.3545616)** · UIST 2022
+
+| 文章信息 | 内容 |
+|---|---|
+| **作者** | Joon Sung Park; Lindsay Popowski; Carrie J. Cai; Meredith Ringel Morris; Percy Liang; Michael S. Bernstein |
+| **发表期刊／会议** | Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology（UIST 2022，国际学术会议） |
+| **DOI** | [10.1145/3526113.3545616](https://doi.org/10.1145/3526113.3545616) |
+| **原文摘要** | [查看原文摘要](https://hci.stanford.edu/publications/paper.php?id=467) |
+
+**摘要（中文概述）**
+
+社会计算系统在设计阶段通常只能借助少量用户测试，而许多社会行为问题只有在用户规模扩大后才会出现。研究提出 Social Simulacra 原型技术，将社区目标、规则和成员画像转化为模拟帖子、回复及潜在反社会行为，支持设计变化与干预情景的比较。作者发现，生成内容可以在一定程度上呈现真实社区行为的特征，并帮助设计者改进社区方案。
 
 **研究问题：** 社交平台上线之前，设计者能否借助生成式模型观察社区可能出现的讨论、规范冲突与不良互动？
 
@@ -346,11 +359,24 @@ LLM进入社会模拟，首先改变了主体行为的表示方式：主体可�
 
 原文图表：[Fig.4–5（WhatIf / Multiverse）、Table 1、§6 使用研究](https://hci.stanford.edu/publications/2022/Park_SocialSimulacra_UIST22.pdf)。Table 1的无persona组为34%，正文写33%，图按表格重绘；误认率不是预测准确率。
 
----
+</details>
 
-#### 2. Betz（2022）｜自然语言多主体意见动力学
+<details>
+
+<summary><strong>02｜Betz（2022）· 自然语言多主体意见动力学｜JASSS</strong></summary>
 
 **[Natural-Language Multi-Agent Simulations of Argumentative Opinion Dynamics](https://www.jasss.org/25/1/2.html)** · JASSS
+
+| 文章信息 | 内容 |
+|---|---|
+| **作者** | Gregor Betz |
+| **发表期刊／会议** | Journal of Artificial Societies and Social Simulation（JASSS），25(1), Article 2；2022-01-31 |
+| **DOI** | [10.18564/jasss.4725](https://doi.org/10.18564/jasss.4725) |
+| **原文摘要** | [查看原文摘要](https://www.jasss.org/25/1/2.html) |
+
+**摘要（中文概述）**
+
+研究构建直接处理自然语言论据的基于主体的论证模型，使人工论辩主体具有简化的信念系统，并能够生成新的讨论内容。实验以此检验既有符号式论证模型的稳健性。被动交换论据时，确认偏误与同质性更新可以形成极化；允许主体主动生成新论据后，语言生成特征成为讨论演化的重要决定因素。作者据此强调新论据的产生对于理解集体论辩过程的重要性。
 
 **研究问题：** 传统意见动力学通常交换数值意见；如果主体能够生成新论据，原有社会影响机制还会产生相同的群体结果吗？
 
@@ -375,11 +401,24 @@ LLM进入社会模拟，首先改变了主体行为的表示方式：主体可�
 
 原文图表：[Figs.3–5、Experiments / Global consensus](https://www.jasss.org/25/1/2.html)。图为作者结果的简化归纳，不是原始模拟轨迹。
 
----
+</details>
 
-#### 3. Park等（2023）｜Generative Agents
+<details>
+
+<summary><strong>03｜Park 等（2023）· Generative Agents｜UIST</strong></summary>
 
 **[Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/html/2304.03442v2)** · UIST 2023
+
+| 文章信息 | 内容 |
+|---|---|
+| **作者** | Joon Sung Park; Joseph C. O'Brien; Carrie J. Cai; Meredith Ringel Morris; Percy Liang; Michael S. Bernstein |
+| **发表期刊／会议** | Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology（UIST 2023，国际学术会议） |
+| **DOI** | [10.1145/3586183.3606763](https://doi.org/10.1145/3586183.3606763) |
+| **原文摘要** | [查看原文摘要](https://arxiv.org/abs/2304.03442v2) |
+
+**摘要（中文概述）**
+
+研究提出能够表现可信人类行为的生成式智能体，将自然语言形式的经历记录、记忆检索、高层反思和行为规划结合起来。作者在包含25个智能体的交互式虚拟小镇中实现该架构，展示个体日常活动及信息扩散、聚会协调等社会行为，并通过消融比较观察、规划和反思对行为可信度的贡献。该研究为交互应用中的持续性行为模拟提供了主体架构与交互模式。
 
 **研究问题：** 如何使语言主体在持续的社会活动中记住既有经历、理解情境，并形成相互协调的行动？
 
@@ -399,11 +438,24 @@ LLM进入社会模拟，首先改变了主体行为的表示方式：主体可�
 
 原文图表：[Fig.5 主体架构、Fig.8 架构评价、§7 Emergent Social Behaviors](https://arxiv.org/html/2304.03442v2)；本节使用作者v2正文，正式会议DOI为[10.1145/3586183.3606763](https://doi.org/10.1145/3586183.3606763)。TrueSkill μ为排序模型参数，非行为预测准确率。
 
----
+</details>
 
-#### 4. Ghaffarzadegan等（2024）｜Generative Agent-Based Modeling
+<details>
+
+<summary><strong>04｜Ghaffarzadegan 等（2024）· 生成式主体建模（GABM）｜System Dynamics Review</strong></summary>
 
 **[Generative agent-based modeling: an introduction and tutorial](https://doi.org/10.1002/sdr.1761)** · System Dynamics Review
+
+| 文章信息 | 内容 |
+|---|---|
+| **作者** | Navid Ghaffarzadegan; Aritra Majumdar; Ross Williams; Niyousha Hosseinichimeh |
+| **发表期刊／会议** | System Dynamics Review，40(1), e1761；2024-01-10 首次在线发表 |
+| **DOI** | [10.1002/sdr.1761](https://doi.org/10.1002/sdr.1761) |
+| **原文摘要** | [查看原文摘要](https://onlinelibrary.wiley.com/doi/full/10.1002/sdr.1761) |
+
+**摘要（中文概述）**
+
+研究介绍生成式主体建模（GABM），将预训练大语言模型与描述主体互动的机制模型耦合，以表示社会情境中的个体决策。作者通过组织内部着装规范扩散的简化案例说明模型构建过程，并比较不同情景和提示变化下的模拟结果。论文以教学和方法示范为主要目的，为构建包含人类推理与决策的动态社会系统模型提供实现指南。
 
 **研究问题：** 怎样将LLM生成的个体决策嵌入传统ABM的社会反馈结构？
 
@@ -423,7 +475,7 @@ LLM进入社会模拟，首先改变了主体行为的表示方式：主体可�
 
 原文图表：[Fig.1、Table 1、Figs.3–4、Table 2及Appendix A](https://onlinelibrary.wiley.com/doi/full/10.1002/sdr.1761)。图中着装矩阵为原表单次运行的重绘，不是100次运行的平均结果。
 
----
+</details>
 
 #### 小结：从生成社会行为到研究社会互动机制
 
