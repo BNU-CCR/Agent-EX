@@ -221,46 +221,132 @@ LLM多智能体互动与群体演化研究将在第五节作为专题进一步�
 
 其中，**LLM多智能体互动与群体演化**尤其值得关注：它延续了传统社会模拟对于社会影响、群体行为和宏观演化的研究，同时将信息生成、传播内容、意见表达与社会关系纳入更加具体的互动过程。
 
-## 四、不同发表共同体关注怎样的研究贡献？
+## 四、社会模拟研究的主要发表载体与选题分布
 
-同一种计算模拟方法能够进入不同学科，但各学科关注的核心问题、研究证据和理论贡献有所区别。现有正式发表先例表明，社会模拟既可以服务于传播理论研究，也可以作为社会系统、行为表征与方法有效性的研究对象。
+### 4.1 整体发表分布
 
-| 发表共同体与代表期刊／会议 | 主要关注的贡献 | 已有研究先例与研究问题 |
-|---|---|---|
-| **社会模拟与计算社会科学**：*Journal of Artificial Societies and Social Simulation*（JASSS）、*Computational and Mathematical Organization Theory*（CMOT） | 将社会理论转化为可运行的行为与互动机制，解释集体现象形成的条件；关注参数、模型结构与验证 | Betz（2022）用自然语言多主体模型研究论辩中的意见演变；GPLab（2026）将生成式主体与政策模拟子系统结合；THEMP（2026）讨论理论与经验资料如何进入模拟建构 |
-| **传播理论与传播过程**：*Communication Research*、*Human Communication Research*、*Journal of Communication* | 推进传播学问题的解释：社会影响、信息扩散、媒介使用、私人态度与公开表达等 | Foote等（2024，HCR）以ABM考察企业社交媒体功能与持续使用；*Communication Research*（2025）模拟私人态度与公开意见的分化；*Journal of Communication*（2023）比较广播与网络同伴扩散 |
-| **计算传播研究**：*Computational Communication Research*（CCR）、*Information, Communication & Society*、*Media and Communication* | 利用计算模型研究意见形成、信息传播、社会网络及平台环境中的传播机制 | Pogson与Nicholls（2024，CCR）考察新信息、意见多样性与少数群体；*Information, Communication & Society*（2026）讨论过滤机制与网络结构对回音室形成的影响；*Media and Communication*（2025）结合推文分析与反事实ABM |
-| **研究方法与行为效度**：*Political Analysis*、*Communication Methods and Measures*、*EPJ Data Science* | 合成行为与真人资料如何对应；模型评价、测量、复现及经验比较能支持何种结论 | Bisbee等（2024，*Political Analysis*）比较硅基调查与真人调查；Tomašević等（2026，*EPJ Data Science*）比较模拟论坛与真实社区的活动、网络和内容分布 |
-| **人工智能、NLP与跨学科研究**：UIST、NAACL、ICLR、*Nature Communications* | 智能体架构、语言互动与群体行为的生成机制；受控实验如何分离模型偏向及互动效应 | Park等（2023，UIST）提出Generative Agents；Chuang等（2024，NAACL）研究意见演化中的确认偏误；Brockers等（2026，*Nature Communications*）区分模型自身偏向与交互效应 |
-| **中文新闻传播学**：《国际新闻界》《新闻界》《新闻与传播评论》等 | 将计算实验、传播理论与中国媒介环境或具体传播问题联系起来 | 《国际新闻界》（2024）用计算实验讨论疫情信息与疫情过程；《新闻界》（2022）综述计算传播学仿真范式；《新闻与传播评论》（2026）研究竞争传播环境和意见互动阈值下的集体把关 |
+统计范围为主体文献与补充参考文献，合并R012与M051后共250篇。
 
-*说明：上述表格是根据既有正式发表先例与期刊定位归纳的**贡献路径**，不是期刊之间的水平排序、录用概率或统一投稿规范。部分2025—2026年传播学实例当前只取得摘要或方法概览，具体机制细节待全文核对。*
+| 发表类型 | 数量 | 占比 |
+|---|---:|---:|
+| 期刊 | 213 | 85.2% |
+| 会议 | 29 | 11.6% |
+| 预印本及其他 | 8 | 3.2% |
 
-### 4.1 对新闻传播学而言，怎样形成理论贡献？
+专业期刊集中、跨学科期刊分散。JASSS共120篇；CCR和JoC各5篇。频数反映本次专项检索所得，不代表全领域发文份额。
 
-同样研究意见演化，计算机研究可以重点评价语言智能体的交互能力；社会模拟研究可以重点解释哪一种微观机制生成宏观意见结构；传播学研究进一步要求明确传播对象与理论关系，例如**信息如何接触、主体如何回应、哪些意见获得表达与可见性，以及这些过程怎样影响群体讨论**。
+### 4.2 社会模拟研究的主要发表期刊
 
-传播学既有先例展示了不同路径：Foote等（2024）将组织传播问题转化为主体行为规则；*Communication Research*（2025）将私人态度与公开表达加以区分；*Journal of Communication*（2023）把传播扩散机制与真实平台资料联系起来。它们体现出从传播概念、互动规则到社会结果的解释链条。
+<details>
+<summary>展开期刊总表（67种，213篇）</summary>
 
-### 4.2 真实资料在模拟研究中承担不同任务
+| 期刊 | 所属领域 | 收录与分区 | 频数 | 相关研究关注 |
+|---|---|---|---:|---|
+| Journal of Artificial Societies and Social Simulation | 社会模拟、计算社会科学 | SSCI Q1（沿用前稿） | 120 | 意见动力学、社会规范、集体行为、政策模拟、建模与验证 |
+| Computational Communication Research | 传播学及相邻领域 | SJR Q1（JCR待核） | 5 | 少数协调、新信息及长期意见分布；沟通声誉、欺骗与群体冻结；LLM说服网络；不同网络中的假新闻转发与干预；计算传播论文的材料可得与结果重现 |
+| Journal Of Communication | 传播学及相邻领域 | SSCI Q1 | 5 | AI角色对真人材料的真假判断；广播与同伴扩散的公共话语整合；情绪管理与媒体选择；媒体与公众政治极化的双向适应；Bilibili国家内容的推荐转移与自强化 |
+| Media and Communication | 传播学及相邻领域 | SSCI Q1 | 3 | 南非疫苗话语、媒体退出与信息空缺；韩国劳动政策偏好；在线社区的系统研究和跨层机制 |
+| System Dynamics Review | 系统动力学 | 待核 | 3 | 办公室服饰规范的扩散；系统动力学；演练；健康；低收入家庭、房东与租赁住房市场 |
+| Communication Research | 传播学及相邻领域 | SSCI Q1 | 2 | superdiffuser特征与行为扩散；私人态度与公开意见解耦 |
+| Computational and Mathematical Organization Theory | 交叉学科 | 待核 | 2 | ABM参数及非参数程序敏感性；组织管理ABM实践 |
+| Ecological Modelling | 交叉学科 | 待核 | 2 | LLM依据ODD实现规则模型的忠实性；非原作者重建ABM与复制结果 |
+| EPJ Data Science | 计算社会科学、复杂系统 | 待核 | 2 | 哲学命题上的AI群体意见变化；低流量技术论坛的活动/网络/内容 |
+| Human Communication Research | 传播学及相邻领域 | SSCI Q1 | 2 | 组织企业社交媒体的参与和维持；学习、探索/利用和信息觅食中的顺序媒体选择 |
+| Humanities and Social Sciences Communications | 交叉学科 | 待核 | 2 | 社会科学多主体LLM系统的架构与推断主张；LLM赋能ABMS的构件、应用与评价 |
+| Information Processing & Management | 人工智能、信息科学 | 待核 | 2 | 大规模社会传播中的角色异质性；GABM网络友谊悖论 |
+| Interaction Studies | 传播学及相邻领域 | SSCI Q3 | 2 | 多群体信念、转组与心智推理；人机团队中人类信任的数字孪生表示 |
+| Nature Communications | 综合科学 | 待核 | 2 | LLM双人讨论中的立场变化；AI关系网络与政治立场共演 |
+| npj Complexity | 计算社会科学、复杂系统 | 待核 | 2 | 随机模拟分布的复现；城市；活动；经验比较 |
+| Plos One | 综合科学 | 待核 | 2 | 同立场LLM双人回音室与会话偏向；无家可归人口进入和离开住房援助体系 |
+| Political Analysis | 政治学、研究方法 | 待核 | 2 | ChatGPT合成政治调查回答；由真实美国调查人口背景条件化的GPT-3合成受访者 |
+| 国际新闻界 | 新闻传播学 | CSSCI | 2 | 互联网广告市场中的流量欺诈与治理；疫情信息、病毒和防控干预共同演化 |
+| 新闻与传播评论 | 新闻传播学 | CSSCI | 2 | 集体把关与竞争传播；LLM虚拟被试与传播实验复刻 |
+| 新闻大学 | 新闻传播学 | CSSCI | 2 | 双重意见气候、社交机器人与沉默螺旋；pending：民意合成及思维链任务待正式摘要确认 |
+| ACM Computing Surveys | 人工智能、信息科学 | 待核 | 1 | LLM驱动个体、情境和社会层次模拟的文献、构件与评价方法 |
+| ACM Transactions on Intelligent Systems and Technology | 人工智能、信息科学 | 待核 | 1 | 个人日常活动序列生成 |
+| ACM Transactions on Social Computing | 计算社会科学、复杂系统 | 待核 | 1 | 研究者干预投递方式与合作过程 |
+| Advances in Methods and Practices in Psychological Science | 交叉学科 | 待核 | 1 | LLM社会科学应用的评价与报告 |
+| Ai | 交叉学科 | 待核 | 1 | 研究者协议化控制的生成式社会实验 |
+| AI and Ethics | 交叉学科 | 待核 | 1 | 社交媒体推荐信号与转发动态 |
+| Artificial Intelligence Review | 人工智能、信息科学 | 待核 | 1 | 生成式社会模拟验证实践 |
+| Communication Theory | 传播学及相邻领域 | SSCI Q1 | 1 | 消息差异与说服 |
+| Communications Earth & Environment | 交叉学科 | 待核 | 1 | 经济；气候；耦合政策 |
+| Environmental Modelling & Software | 交叉学科 | 待核 | 1 | ODD标准的长期使用、扩展与共同体采纳 |
+| Frontiers in Artificial Intelligence | 人工智能、信息科学 | 待核 | 1 | 生成式社会模拟的微观到宏观效度问题 |
+| Frontiers in Social Psychology | 交叉学科 | 待核 | 1 | 行为理论到数学模型的形式化 |
+| Health Research Policy and Systems | 交叉学科 | 待核 | 1 | 参与式；政策；研究治理 |
+| IEEE Transactions on Computational Social Systems | 人工智能、信息科学 | 待核 | 1 | 可配置网络主体仿真平台 |
+| Ieee Transactions On Professional Communication | 传播学及相邻领域 | SSCI Q2 | 1 | Twitter消息重复与扩散 |
+| Information Communication & Society | 传播学及相邻领域 | SSCI Q1 | 1 | 线上/线下网络、算法过滤与回音室 |
+| International Journal of Business Communication | 传播学及相邻领域 | SSCI Q1 | 1 | 商业组织沟通的微观互动与宏观涌现 |
+| International Journal of Microsimulation | 交叉学科 | 待核 | 1 | 美国联邦税收与福利政策 |
+| International Journal of Press-Politics | 传播学及相邻领域 | SSCI Q1 | 1 | GPT回答中的记者职业文化代表性 |
+| International Journal Of Public Opinion Research | 传播学及相邻领域 | SSCI Q2 | 1 | 问卷理解与框架措辞 |
+| International Journal of Social Research Methodology | 交叉学科 | 待核 | 1 | ABM资料使用透明性 |
+| Journal of Economic Interaction and Coordination | 交叉学科 | 待核 | 1 | 公共品实验中异质合作策略 |
+| Journal of Information Technology & Politics | 传播学及相邻领域 | SSCI Q2 | 1 | 智利政治人物点赞、信号及选民信念 |
+| Journal Of Language And Social Psychology | 传播学及相邻领域 | SSCI Q1 | 1 | 生成AI与真人对材料真假的判断 |
+| Journal of Simulation | 交叉学科 | 待核 | 1 | ABM日志与过程解释 |
+| Journal of Social Computing | 计算社会科学、复杂系统 | 待核 | 1 | 合成主体推断边界 |
+| Journal of the Royal Society Interface | 交叉学科 | 待核 | 1 | 身份偏向与网络聚集共同决定的意见过程 |
+| Nature | 综合科学 | 待核 | 1 | 美国预注册调查实验及megastudy的模拟参与者和处理效应 |
+| New Media & Society | 传播学及相邻领域 | SSCI Q1 | 1 | 职业persona中的阶级、品味和惯习表征 |
+| Public Opinion Quarterly | 传播学及相邻领域 | SSCI Q1 | 1 | LLM合成联合实验参与者 |
+| Public Relations Review | 传播学及相邻领域 | SSCI Q1 | 1 | 灾难期间社交媒体话题的时间增长 |
+| Reviews of Modern Physics | 交叉学科 | 待核 | 1 | 意见动力学的微观规则与宏观现象 |
+| Science Advances | 综合科学 | 待核 | 1 | AI规范与集体偏向 |
+| Scientific Reports | 综合科学 | 待核 | 1 | GPT-4对真实人格特征的问卷仿真 |
+| Social Networks | 计算社会科学、复杂系统 | 待核 | 1 | 组织咨询网络中的地位、认知过载与局部信息 |
+| Social Science Computer Review | 交叉学科 | 待核 | 1 | 选择接触、讨论同质与情感极化 |
+| Social Science Research | 交叉学科 | 待核 | 1 | 教师经验暴露差距 |
+| Transactions of the Association for Computational Linguistics | 交叉学科 | 待核 | 1 | 独立合成问卷回答及响应偏向 |
+| Transportation Research Part C: Emerging Technologies | 交叉学科 | 待核 | 1 | 旅客个体学习与路线调整行为 |
+| 全球传媒学刊 | 新闻传播学 | CSSCI | 1 | LLM传播研究的方法范围 |
+| 山东大学学报（哲学社会科学版） | 交叉学科 | 待核 | 1 | 复杂社会系统及社会治理建模 |
+| 情报杂志 | 交叉学科 | 待核 | 1 | 国产大模型舆情演化 |
+| 新闻界 | 新闻传播学 | CSSCI | 1 | 计算传播仿真的理论转译与经验参照 |
+| 智能社会研究 | 交叉学科 | 待核 | 1 | ABM向GABM的方法转变 |
+| 未来传播 | 新闻传播学 | 待核 | 1 | 城乡互动、知识鸿沟及网络演化 |
+| 知识管理论坛 | 交叉学科 | 待核 | 1 | 网络舆情传播与治理干预 |
+| 系统仿真学报 | 交叉学科 | 待核 | 1 | LLM社交网络仿真文献 |
 
-| 资料用途 | 研究者怎样使用 | 这种证据能够支持什么 |
-|---|---|---|
-| **理论与规则建构** | 访谈、既有研究或行为实验帮助确定主体规则和模型构件 | 说明模型假设具有理论或经验来源，例如Foote等（2024）使用组织访谈辅助构模 |
-| **主体初始化与参数校准** | 使用人口资料、调查、平台记录确定初态、异质性或行为参数 | 建立与特定研究对象的对应关系；例如GPLab（2026）使用CGSS资料初始化部分主体 |
-| **模型结果比较** | 把模拟活动、态度分布、网络特征或文本输出与现实材料逐项对照 | 识别哪些维度匹配、哪些维度偏离；例如Tomašević等（2026）的论坛比较 |
-| **独立机制与预测检验** | 使用未参与构模或校准的任务、时段、人群或外部实验评估特定主张 | 提高模型对于相应真实行为或社会过程的证据力度，具体取决于评价目标和资料独立性 |
+</details>
 
-研究者应当清楚交代数据发挥的具体作用。模型与既有资料吻合能够提供证据，但机制在现实中是否成立，需要根据研究目的进一步评价。
+国际会议也是生成式社会模拟的重要发表渠道，包括ACL、EMNLP、ICML、NeurIPS、ICLR、UIST、ICWSM等。
 
-### 4.3 对当前研究的期刊定位
+### 4.3 新闻传播学期刊的发表情况与选题特征
 
-- **JASSS**：适合围绕社会模拟的理论假设、微观规则、受控条件与群体结果组织解释。
-- **CCR**：适合突出传播过程，包括信息曝光、私人意见更新、公开表达与传播网络的作用。
-- **Communication Research / HCR / JoC**：适合以明确的传播理论问题为中心，提出能够检验的机制判断。
-- **CMM / EPJ Data Science 等**：若主要贡献是方法评价、测量有效性或现实系统对照，需要单独提供对应的评价证据。
+| 期刊 | 所属领域 | 收录与分区 | 频数 | 相关研究关注 |
+|---|---|---|---:|---|
+| Computational Communication Research | 传播学及相邻领域 | SJR Q1（JCR待核） | 5 | 少数协调、新信息及长期意见分布；沟通声誉、欺骗与群体冻结；LLM说服网络；不同网络中的假新闻转发与干预；计算传播论文的材料可得与结果重现 |
+| Journal Of Communication | 传播学及相邻领域 | SSCI Q1 | 5 | AI角色对真人材料的真假判断；广播与同伴扩散的公共话语整合；情绪管理与媒体选择；媒体与公众政治极化的双向适应；Bilibili国家内容的推荐转移与自强化 |
+| Media and Communication | 传播学及相邻领域 | SSCI Q1 | 3 | 南非疫苗话语、媒体退出与信息空缺；韩国劳动政策偏好；在线社区的系统研究和跨层机制 |
+| Communication Research | 传播学及相邻领域 | SSCI Q1 | 2 | superdiffuser特征与行为扩散；私人态度与公开意见解耦 |
+| Human Communication Research | 传播学及相邻领域 | SSCI Q1 | 2 | 组织企业社交媒体的参与和维持；学习、探索/利用和信息觅食中的顺序媒体选择 |
+| Interaction Studies | 传播学及相邻领域 | SSCI Q3 | 2 | 多群体信念、转组与心智推理；人机团队中人类信任的数字孪生表示 |
+| 国际新闻界 | 新闻传播学 | CSSCI | 2 | 互联网广告市场中的流量欺诈与治理；疫情信息、病毒和防控干预共同演化 |
+| 新闻与传播评论 | 新闻传播学 | CSSCI | 2 | 集体把关与竞争传播；LLM虚拟被试与传播实验复刻 |
+| 新闻大学 | 新闻传播学 | CSSCI | 2 | 双重意见气候、社交机器人与沉默螺旋；pending：民意合成及思维链任务待正式摘要确认 |
+| Communication Theory | 传播学及相邻领域 | SSCI Q1 | 1 | 消息差异与说服 |
+| Ieee Transactions On Professional Communication | 传播学及相邻领域 | SSCI Q2 | 1 | Twitter消息重复与扩散 |
+| Information Communication & Society | 传播学及相邻领域 | SSCI Q1 | 1 | 线上/线下网络、算法过滤与回音室 |
+| International Journal of Business Communication | 传播学及相邻领域 | SSCI Q1 | 1 | 商业组织沟通的微观互动与宏观涌现 |
+| International Journal of Press-Politics | 传播学及相邻领域 | SSCI Q1 | 1 | GPT回答中的记者职业文化代表性 |
+| International Journal Of Public Opinion Research | 传播学及相邻领域 | SSCI Q2 | 1 | 问卷理解与框架措辞 |
+| Journal of Information Technology & Politics | 传播学及相邻领域 | SSCI Q2 | 1 | 智利政治人物点赞、信号及选民信念 |
+| Journal Of Language And Social Psychology | 传播学及相邻领域 | SSCI Q1 | 1 | 生成AI与真人对材料真假的判断 |
+| New Media & Society | 传播学及相邻领域 | SSCI Q1 | 1 | 职业persona中的阶级、品味和惯习表征 |
+| Public Opinion Quarterly | 传播学及相邻领域 | SSCI Q1 | 1 | LLM合成联合实验参与者 |
+| Public Relations Review | 传播学及相邻领域 | SSCI Q1 | 1 | 灾难期间社交媒体话题的时间增长 |
+| 全球传媒学刊 | 新闻传播学 | CSSCI | 1 | LLM传播研究的方法范围 |
+| 新闻界 | 新闻传播学 | CSSCI | 1 | 计算传播仿真的理论转译与经验参照 |
+| 未来传播 | 新闻传播学 | 待核 | 1 | 城乡互动、知识鸿沟及网络演化 |
 
-详细期刊依据：[13本期刊按用途分组及证据](../../coverage-sprint-2026-11-29/closing/journals/JOURNAL_PRIORITIES_BY_USE.md)。现有先例只证明相应研究路径曾得到发表，具体选刊还取决于研究的理论贡献与证据范围。
+相关研究主要涉及意见形成与舆论演化、信息扩散与传播网络、传播行为与社会情境、合成样本与模拟有效性。传统ABM与生成式主体研究均已有发表先例。
+
+**[具体发表文章及研究内容（非JASSS期刊，逐篇清单）](JOURNAL_ARTICLE_DETAILS.md)**
+
+*分区依据[JCR目录快照](../../coverage-sprint-2026-11-29/ssci_universe_jcr2025_2026.json)及此前讨论；未核实者标待核。频数依据[分类总表](SCREENING_FOUR_PATHS_2026-11-29.csv)，期刊名称按归一规则合并。选题特征来自实际论文，不代表录用概率。*
 
 ## 五、LLM多智能体互动与群体演化：24篇重点研究
 
