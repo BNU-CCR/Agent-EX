@@ -9,6 +9,8 @@ last-verified: 2026-07-29
 
 ## 五分钟路由
 
+先按任务选入口：现有结果、写作和分析待办从 [研究导航](docs/research/README.md) 进入；批次数据与复现从 [报告索引](reports/README.md) 进入。下面是正式平台与协议的接续顺序，不代表当前分析要重跑这些历史阶段。
+
 1. 先读 `logs/2026-07-29-phase3a-handoff.md`，确认分支、worktree、已完成边界与恢复顺序。
 2. 再读 `docs/project-overview.md`，区分历史证据、Paper 1 和后续研究。
 3. Paper 1 的已批准研究边界先读 `docs/superpowers/specs/2026-07-29-paper1-phase4a-completion-design.md`，再用 `docs/superpowers/specs/2026-07-14-paper1-focused-research-design.md` 补充理论与统计背景。

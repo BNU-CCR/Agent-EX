@@ -5,7 +5,7 @@ supersedes: README.md as the authoritative guide to whether pilot assets may be 
 last-verified: 2026-07-29
 ---
 
-# 历史 Pilot 索引
+# 历史归档索引
 
 冻结含义：旧目录原地保留，只允许安全修复、归档说明或复现旧结果；任何新的正式研究能力进入 `platform/`。
 
@@ -19,9 +19,17 @@ last-verified: 2026-07-29
 
 - `logs/notion-2026-05-31.md`：pilot-3.0 与课程论文的完整交接，已被07-14设计取代为执行来源。
 - `logs/notion-2026-05-23.md`、`design/research_design.md`：RLHF/abliterated 大设计，路由至 Paper 2。
-- `design/methodology_review_2026-05-23.md`、`design/decisions_log.md`、会议笔记：保留研究脉络，不向正式配置提供默认值。
+- `design/methodology_review_2026-05-23.md` 与 `logs/notion-2026-05-23.md` 内容相同，保留两个历史入口，引用时不作为两份独立证据。该文、`design/decisions_log.md` 及会议笔记只用于追溯，不向正式配置提供默认值。
 - `paper-revision/`：独立的理论文章修订线，不属于 Paper 1 平台协议。
 
 ## Git 与外部来源
 
 历史资产盘点基线为 Git `0f9e5ad8a71c8fb8423044504f839bf5b4a24170`；Phase 3A 平台实现基线为 `7e5731b0263a08338c37fbf441b676fb76e1d005`。对应 Notion 页面与外部原始数据 URI 尚未形成可验证的一一映射，记录为 `UNRESOLVED[P1_ARCHIVE_PROVENANCE_MAP]`。
+
+## GitHub 归档标签
+
+- [archive-six-cell-2026-11-30](https://github.com/BNU-CCR/Agent-EX/tree/archive-six-cell-2026-11-30)：原六格实验分支的完整历史，含源码、原始发布说明、回执和文献工作记录。主分支已移入的公开文件及未复制项可查[移入清单](research/2026-12-10-six-cell-import.json)。
+- [legacy-2x2x3-2026-10-01](https://github.com/BNU-CCR/Agent-EX/tree/legacy-2x2x3-2026-10-01)：旧实验独立快照，含旧源码与交接，不作为当前实施入口。
+- [Phase 0 原分支末端](https://github.com/BNU-CCR/Agent-EX/commit/d2613c2b2414dca48b8ce44186c75cc21df91e7c) 已在 `main` 的祖先历史中；旧记录中的分支命令不是当前操作指南。
+
+两个归档标签保留的是原 Git 提交，不代表当时的外置数据、模型权重或私有归档也在 GitHub。

@@ -11,7 +11,8 @@ Agent-EX 研究 LLM-agent 在多轮在线讨论中的意见与理由演化。现
 
 ## 当前阅读入口（2026-12-10）
 
-- [研究导航](research/README.md)：当前材料、按批次整理的结果与复现入口、历史归档标签。
+- [研究导航](research/README.md)：资料分工、文献与维护约定。
+- [报告索引](../reports/README.md)：按批次整理的结果与复现入口。
 - [会前分析进展与待办](research/2026-12-10-analysis-status.md)：Qwen 与 Gemma 的已有结果、理由扩样，以及仍待完成的同质化、改站理由和 Piao 对照。
 - 下文保留正式方案及历史实施记录。已完成的六格探索性设计与原定十二格正式主矩阵是两条不同证据线；本页不改变冻结协议。
 
@@ -21,7 +22,7 @@ Agent-EX 研究 LLM-agent 在多轮在线讨论中的意见与理由演化。现
 |---|---|---|
 | 历史 pilot | pilot-1.0/2.0/3.0，N=20 或参考实现 | 机制线索、迁移回归和失败案例，不能替代正式实验 |
 | Paper 1 | 固定 WS 网络上的生成式意见动力学；12-cell 可识别设计 | 指定模型、议题、persona 操作和暴露条件下的因果对比 |
-| 后续项目 | Paper 2 安全对齐、真实网络外部效度、长期 benchmark | 尚未实施，不得写成已有能力或发现 |
+| 后续项目 | Paper 2 安全对齐、真实网络外部效度、长期 benchmark | 属研究规划；本页不将计划写成已完成的实证能力或发现 |
 
 ## Paper 1 已确认骨架
 
@@ -49,9 +50,11 @@ pilot-3.0 的 weak 条件出现高分端集中，lifelong strong 条件保留较
 - 规范链：07-14 聚焦规格 → 已确认的人类协议 → schema 约束下的冻结机器协议；它规定应当发生什么。
 - 证据链：原始 attempt/event → checkpoint/冻结数据集 → run manifest 与归档 hash → 汇总结果；它记录实际发生了什么。
 - manifest/event 不得覆盖冻结协议；任何不一致均是需要显式标记并排除主分析的协议偏离，而不是新的规范。
-- 历史思路：README、Notion 交接和 `design/`，只作追溯。
+- 历史思路：`design/`、[早期 Notion 交接](https://brook-ceiling-fb4.notion.site/AI-Agent-162a7a6cb77f83e2944181eccac5a519?source=copy_link)和[暑期复盘](2026-09-22-summer-progress-review.md)，只作追溯。根 README 是阅读入口，不是协议或证据。
 
-## 当前实现 checkpoint
+## 历史实现快照
+
+以下是 2026 年 9 月记录的当时状态。历史分支名只用于定位；Phase 0 已并入 `main`，六格实验与旧实验见[归档标签](archive-index.md#github-归档标签)。当前状态看[近期进展](research/2026-12-10-analysis-status.md)。
 
 ### 2026-09-10 Phase 0A-1
 
