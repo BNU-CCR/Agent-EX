@@ -1,0 +1,578 @@
+{
+  "source_commit": "8e3e92723afbf3be1d7a23e0bfa66277a12fb30c",
+  "source_tag": "archive-six-cell-2026-11-30",
+  "files": [
+    {
+      "source_path": "platform/scripts/ica_rq2_rq3/metrics_rq2.py",
+      "bytes": 19803,
+      "sha256": "382a7ab04d36a7d7409c2f7e9f154fd9fffdce8d3daf17a1094c5be8c695dd01",
+      "path": "reproduction/qwen-ica-20261101/metrics_rq2.py"
+    },
+    {
+      "source_path": "platform/scripts/ica_rq2_rq3/metrics_rq3.py",
+      "bytes": 29656,
+      "sha256": "baaec533106cec13041e6cd966b80840871429c0072c41ce055f33ebe335dc6a",
+      "path": "reproduction/qwen-ica-20261101/metrics_rq3.py"
+    },
+    {
+      "source_path": "platform/scripts/ica_rq2_rq3/plot_figures.py",
+      "bytes": 14282,
+      "sha256": "55ad2f82246e2d00306bceae0a352c6e133b077fcd3baa3ef438422f2858b3f5",
+      "path": "reproduction/qwen-ica-20261101/plot_figures.py"
+    },
+    {
+      "source_path": "platform/scripts/ica_rq2_rq3/tests/test_metrics_rq2.py",
+      "bytes": 9271,
+      "sha256": "a54d1aa6491cdd27d636a9a9a9a4f4218fa320fc76a53c4c8cb80fc77ef0c849",
+      "path": "reproduction/qwen-ica-20261101/tests/test_metrics_rq2.py"
+    },
+    {
+      "source_path": "platform/scripts/ica_rq2_rq3/tests/test_metrics_rq3.py",
+      "bytes": 11342,
+      "sha256": "1f8c1ac877c36c6c30941def6150c6f2901917df50296ce5186f605e87b6f70b",
+      "path": "reproduction/qwen-ica-20261101/tests/test_metrics_rq3.py"
+    },
+    {
+      "source_path": "platform/scripts/ica_rq2_rq3/tests/test_plot_figures.py",
+      "bytes": 1724,
+      "sha256": "559906c9c2ba00c9e1b0663effcdd2947c81c1881d2b5869c5c67a81d1296cc3",
+      "path": "reproduction/qwen-ica-20261101/tests/test_plot_figures.py"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/.gitattributes",
+      "bytes": 92,
+      "sha256": "87d7a4463fc3c5cb18fdb7dee0392845f7a56e96a8095df2f8eb66402da152b7",
+      "path": "reports/2026-10-24-n500-results/.gitattributes"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/DATA_DICTIONARY.md",
+      "bytes": 2619,
+      "sha256": "33d679f72f29cddda23011c75f7371e10517f97e50e66657926ee7501d724d70",
+      "path": "reports/2026-10-24-n500-results/DATA_DICTIONARY.md"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/FILE_MANIFEST.json",
+      "bytes": 10296,
+      "sha256": "09b3e38acf4ec6a10d3d1b4cafa017937bdfabdc22b31c25e45ace5df23940e6",
+      "path": "reports/2026-10-24-n500-results/FILE_MANIFEST.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/README.md",
+      "bytes": 7867,
+      "sha256": "b0847830b384218bab6d33ee28bfce47554bec3d704910c63a2db5e55fade6df",
+      "path": "reports/2026-10-24-n500-results/README.md"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261201/summary.json",
+      "bytes": 1014,
+      "sha256": "689a54c10a12c823dc1be12d9f278275ff71ff4da1b89dbd4373e9dd147dfdcb",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261201/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261201/trajectories.csv",
+      "bytes": 28912,
+      "sha256": "2ee3965e7d2af9455d48f3e7bfcab509bf5072bc11604ef9195f2fc421fd9851",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261201/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261201/verification.json",
+      "bytes": 2847,
+      "sha256": "07aa07a59e4b0a9342c0923149d7c92635e29c2f1b1c41e2592fbf86833db40c",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261201/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261202/summary.json",
+      "bytes": 1035,
+      "sha256": "50400883583fb1b596044a182a2fd622cb3a7d3c50ef83ba8dedbdc75d47bad5",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261202/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261202/trajectories.csv",
+      "bytes": 28637,
+      "sha256": "3e459e44ee49713282082e78370e86d5bc8589b27d0ef209fb775e1fae360dfe",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261202/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261202/verification.json",
+      "bytes": 2847,
+      "sha256": "3e6d4ec20fcf77d7379fbb89d7b9d6d0de3f385f6b5f9f5abc46171bc1541795",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261202/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261203/summary.json",
+      "bytes": 1037,
+      "sha256": "e04b06f5f8ae815bfdb524f7613f33f326464b2b97024ac15d88c7152e8a0949",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261203/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261203/trajectories.csv",
+      "bytes": 28616,
+      "sha256": "1a1092c4d271c5d0ca2d7a3dd607e5fa293c489b4b7838765041b3e3c42bcadd",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261203/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261203/verification.json",
+      "bytes": 2847,
+      "sha256": "d6a3f5bd7c0058c08b919d40f9897764831a890f75f73125953e960a53a17455",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261203/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261204/summary.json",
+      "bytes": 1013,
+      "sha256": "252b5066e0f71545726f5a03a3704a936a7761631e2746b34c37a833cff4ecd4",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261204/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261204/trajectories.csv",
+      "bytes": 28937,
+      "sha256": "688a9746936d4b48b2d1186c2ea3e236bc1ba00a86dc5fa0425af4b8a571877a",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261204/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261204/verification.json",
+      "bytes": 2847,
+      "sha256": "a9f2a508663fcf9df181e1abf1b1bf66b76ad3f0eb6225a04c262477507cc721",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261204/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261205/summary.json",
+      "bytes": 1024,
+      "sha256": "d0fbaf871fe585108b2ebf2793de2c46b6d2d8ed7834068d490788b43e8ceb42",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261205/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261205/trajectories.csv",
+      "bytes": 28666,
+      "sha256": "09d1401b1944236473f8ea761288a37c3797bee2bb591086a4566b2b6ff38c95",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261205/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261205/verification.json",
+      "bytes": 2847,
+      "sha256": "a352b469756f2e3fdd96937ac5d7fc9271ff907ff9aa90984ccc907f675e5713",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261205/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261206/summary.json",
+      "bytes": 1035,
+      "sha256": "7327575ae565a2b5120e3db89be1453c638a6c6ea9047d7f9db66a95c4a31cad",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261206/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261206/trajectories.csv",
+      "bytes": 28735,
+      "sha256": "154d9749d70d085fe78b9a3c332a8b567b9739a0b474eb9c6900bf4fcd78d671",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261206/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261206/verification.json",
+      "bytes": 2847,
+      "sha256": "a13d48d4b147a5f3eef4f202738651ed51e9d8b83dfdb4d3abde492188086d95",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261206/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261207/summary.json",
+      "bytes": 1044,
+      "sha256": "192ee4e05026609c154f83f06375659255a10798bf19bc80aab4185dcbf039d1",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261207/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261207/trajectories.csv",
+      "bytes": 28598,
+      "sha256": "c7217c656588536a36ec6ee0f7b831b3ddc51507586b6f687897269ca28baec8",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261207/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261207/verification.json",
+      "bytes": 2847,
+      "sha256": "260dd76a103a2c507f15452226fed30aee54da24dbb2dbf196cb183e75d07f11",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261207/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261208/summary.json",
+      "bytes": 1002,
+      "sha256": "6ff0fa211705cce756f327b6bf3ce176ed9a290848255aad2c4e1cca0a8ac2e4",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261208/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261208/trajectories.csv",
+      "bytes": 28844,
+      "sha256": "e447a69c42f7bfbc3f0dacaf420cb07595513a86dc73245f8917bd15d8ec845b",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261208/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261208/verification.json",
+      "bytes": 2847,
+      "sha256": "93175210eb48fd49ccfac26967b9bdef5ffa0d7015b4ead82e0a06d543e16e92",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261208/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261209/summary.json",
+      "bytes": 938,
+      "sha256": "caf3c2ecd908a66f8a143b01ff86bcca88a4bd3a348aa86e967ec190540fd339",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261209/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261209/trajectories.csv",
+      "bytes": 28736,
+      "sha256": "f30d4a79b93f30abcaab7d2a2c1bc75695d315833537a63fb39e65bf18805597",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261209/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261209/verification.json",
+      "bytes": 2847,
+      "sha256": "4344df40364e78bf6b8b76f8b5a33b3575696794d790390f72cbeb8c30da2833",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261209/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261210/summary.json",
+      "bytes": 1030,
+      "sha256": "82fd525b46a4d9caaf87b28c807d0b62072444608bdae8ec6c867b22ea9d83f9",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261210/summary.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261210/trajectories.csv",
+      "bytes": 28757,
+      "sha256": "03c8adf03dd2ad8fcb19003a3761cead75d7de37372285637552662b427dc886",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261210/trajectories.csv"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/data/seed-20261210/verification.json",
+      "bytes": 2847,
+      "sha256": "a939c8e7af74292240c73f2ffcc7cba06f469e0e12369770cf1770d6689c02f5",
+      "path": "reports/2026-10-24-n500-results/data/seed-20261210/verification.json"
+    },
+    {
+      "source_path": "reports/2026-10-24-n500-results/seed-summaries.json",
+      "bytes": 12215,
+      "sha256": "d6d86fe5a6e87d21b89f1bb4d35bea6e7f10fffbb1fc99f22feda2d707c06eb9",
+      "path": "reports/2026-10-24-n500-results/seed-summaries.json"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/A1_FINDINGS.md",
+      "bytes": 5761,
+      "sha256": "621d2bbe79e5e2dee4612aaf91e4d7fd20a2014c5ee39bf095bf1252096991a2",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/A1_FINDINGS.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/A2_FINDINGS.md",
+      "bytes": 4723,
+      "sha256": "c1b5709750ac4fbd713129d29c1aa15feb6115789f39f43d035cbd9601639837",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/A2_FINDINGS.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/A3_micro_response_coding_framework.md",
+      "bytes": 8871,
+      "sha256": "59fd7655446e945f7e7d7365ec0af9ad719c82142c77a3289dedfe685a848a9c",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/A3_micro_response_coding_framework.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/CORE_FINDINGS.md",
+      "bytes": 9807,
+      "sha256": "3434599466e1301829538e4fee74e0e71443635b37571d97e243e24dadaaa426",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/CORE_FINDINGS.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/DATA_DICTIONARY.md",
+      "bytes": 16114,
+      "sha256": "250c6350dc1c3991165e062c1d768859d6fbc0953082e18d4c88ac09a9ce29e1",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/DATA_DICTIONARY.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/figures/Figure6_Realized_Exposure_Updating.svg",
+      "bytes": 29509,
+      "sha256": "0fcf30bde83ecc2717e810af37b90471418d506bc173bc1a51752b5c11a701c6",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/figures/Figure6_Realized_Exposure_Updating.svg"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/figures/Figure6_Realized_Exposure_Updating_caption.md",
+      "bytes": 682,
+      "sha256": "c1dcd490f3349c3503e2f01d01426d0f8f341c25d1d1d4ae59d10b0225284dd4",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/figures/Figure6_Realized_Exposure_Updating_caption.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/figures/FigureA1_Asymmetric_Flows.svg",
+      "bytes": 172856,
+      "sha256": "228b607bb36d9d9c06de2fff5e951f243a48b26f1de6c7378bbbffb0c93cd63d",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/figures/FigureA1_Asymmetric_Flows.svg"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/figures/FigureA1_Asymmetric_Flows_caption.md",
+      "bytes": 609,
+      "sha256": "15291856f02a1ad3a02a12e74619a955b6ba94439202f6b8e34e58389a63faf7",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/figures/FigureA1_Asymmetric_Flows_caption.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A1_cumulative_flow.csv.gz",
+      "bytes": 188508,
+      "sha256": "7eb7bd6ecf78468c77eb1cd652be6bd2490ac16b52871a35751a42d9d15fbe04",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A1_cumulative_flow.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A1_dominant_stance_round_shares.csv.gz",
+      "bytes": 276094,
+      "sha256": "db191f56d59e21d13522732acf8d39cc5c9f0f8648e22763fddd99ea10467734",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A1_dominant_stance_round_shares.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A1_net_stance_flows.csv.gz",
+      "bytes": 231740,
+      "sha256": "be014c370f4201e2a8e57429e86b10ea7327ad1d7654910d83ed7905dbe3eef0",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A1_net_stance_flows.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A1_round_transition_matrices.csv.gz",
+      "bytes": 668538,
+      "sha256": "f2229c6aa980d9626851858a01fb4d91574c084d14eb32cd756706e2916c006c",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A1_round_transition_matrices.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A2_directional_update_rates.csv.gz",
+      "bytes": 42461,
+      "sha256": "f1bb108f862eadc5f86e1ae88116d77ef471f038b03548a99da4a677808f7503",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A2_directional_update_rates.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A2_seed_level_contrasts.csv.gz",
+      "bytes": 37085,
+      "sha256": "2c7810ac0c2f7740113b5bfc9a341de2ea1de60a5ab31bdca39f4008d4c2140a",
+      "path": "reports/2026-11-01-ica-rq2-micro-macro-v1/tables/A2_seed_level_contrasts.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/GAPS_AND_INTERPRETATION.md",
+      "bytes": 3497,
+      "sha256": "9c4f8fc25ebcf908a9af24c623ef63a67c10e7d21219ae2452b1650aeaed9627",
+      "path": "reports/2026-11-01-ica-rq2-rq3-work/GAPS_AND_INTERPRETATION.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/METHODS.md",
+      "bytes": 8217,
+      "sha256": "672dfbbfede6e7720712536eb3c18b354346f09d70507ffcf151f7cc988fee45",
+      "path": "reports/2026-11-01-ica-rq2-rq3-work/METHODS.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/README.md",
+      "bytes": 768,
+      "sha256": "b2b076f72e53bc8b2b0e5ba9e8d0f6952ff664826169ddb371bfbf588b17f850",
+      "path": "reports/2026-11-01-ica-rq2-rq3-work/README.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/REPRODUCE.md",
+      "bytes": 3752,
+      "sha256": "f2ad917357558b9cc780a894d8d9e6dad8fb95040c6c9f6aaa670a17c91b9cce",
+      "path": "reports/2026-11-01-ica-rq2-rq3-work/REPRODUCE.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/findings.md",
+      "bytes": 2656,
+      "sha256": "76a63f922c3f3e7a0ebe1a45f631877fc425062b0c52d81ba1258899692d7b06",
+      "path": "reports/2026-11-01-ica-rq2-rq3-work/findings.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/p0_context.csv",
+      "bytes": 16775,
+      "sha256": "5b7f46a79b4d951dce6fafa4a4423d58cd431bc3fd0f7ba10ebf8e65123754f9",
+      "path": "reports/2026-11-01-ica-rq2-rq3-work/p0_context.csv"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/progress.md",
+      "bytes": 4163,
+      "sha256": "634a61727a2e61d47a0ab360a69bf25e213e2ed89380f8cfa6ab72b050c07df3",
+      "path": "reports/2026-11-01-ica-rq2-rq3-work/progress.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/task_plan.md",
+      "bytes": 3452,
+      "sha256": "78064311f60f447674a68d14b13387ec22088a6e0fad576a4f1b0c2861e6ba83",
+      "path": "reports/2026-11-01-ica-rq2-rq3-work/task_plan.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/B2_FINDINGS.md",
+      "bytes": 6060,
+      "sha256": "d2dc2464bc3daddaef51d5725acee406479f4c2832d0a07597441bccc28d112d",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/B2_FINDINGS.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/B3_FINDINGS.md",
+      "bytes": 7241,
+      "sha256": "a9849301f58ced97d99c1006733758dc47f9e3f0e59d1b2901fd81de5b51e92e",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/B3_FINDINGS.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/B4_FINDINGS.md",
+      "bytes": 13778,
+      "sha256": "cd0861cf7f71f1463576628706889980803062fdf05bf059d35c30c220acabec",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/B4_FINDINGS.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/CORE_FINDINGS.md",
+      "bytes": 19990,
+      "sha256": "3e03999d1d865aff94380dfb7d7e124bd0cb7775a473acd9d86f135917863285",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/CORE_FINDINGS.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/DATA_DICTIONARY.md",
+      "bytes": 16114,
+      "sha256": "250c6350dc1c3991165e062c1d768859d6fbc0953082e18d4c88ac09a9ce29e1",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/DATA_DICTIONARY.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/figures/Figure5_Communication_Structure.svg",
+      "bytes": 110016,
+      "sha256": "c45941fd20adebc233ed6f9bf54efd9dc69f924ed15f5467a8fa29e3388a37fc",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/figures/Figure5_Communication_Structure.svg"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/figures/Figure5_Communication_Structure_caption.md",
+      "bytes": 1054,
+      "sha256": "b1b7853af1462de3dfe29200671cf900e52d645ab627ed29ac8e7e8423371491",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/figures/Figure5_Communication_Structure_caption.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/figures/FigureS1_Private_to_Visible.svg",
+      "bytes": 153766,
+      "sha256": "60501238286650f978cf1a24bdde81ada9d52969ff229f2be359faedede6500a",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/figures/FigureS1_Private_to_Visible.svg"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/figures/FigureS1_Private_to_Visible_caption.md",
+      "bytes": 670,
+      "sha256": "470e9003db4fbae28bae1f9d75956a261244ca80eff904a8f9e4fb7cb468b916",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/figures/FigureS1_Private_to_Visible_caption.md"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B1_global_convergence_by_run.csv.gz",
+      "bytes": 16368,
+      "sha256": "60f4f280fccba6863c46ebb3de063a5bd0c04f4d9d456dacbec141f17e92cb92",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B1_global_convergence_by_run.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B1_paired_network_effects.csv.gz",
+      "bytes": 6145,
+      "sha256": "fb1c9cebd69ee651e4d1f1e0064c0ce4f4fdc7cf23c1e4a86ab01544d3063d84",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B1_paired_network_effects.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B1_time_trajectories.csv.gz",
+      "bytes": 249631,
+      "sha256": "222eb936f3f1a80560bd159db225fdd20d4d32b6ed76f579785d89f6d2179d94",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B1_time_trajectories.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B1_topology_contrasts.csv.gz",
+      "bytes": 5161,
+      "sha256": "b70c3348e7394e6d3a8369dafd92c2686bfcbeaf62333a2a949085594a487a4e",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B1_topology_contrasts.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B2_edge_opinion_similarity.csv.gz",
+      "bytes": 201810,
+      "sha256": "b373a091ef94b13bf84073d5ddab0633b49f2e8b5d8dcb975740997bbb47a0e8",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B2_edge_opinion_similarity.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B2_local_excess_homophily.csv.gz",
+      "bytes": 417803,
+      "sha256": "a1917236b8b3e03ce6e29c74d6c800b029cbb14eee6366037b9714262879b574",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B2_local_excess_homophily.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B3_identity_effects_by_seed.csv.gz",
+      "bytes": 11878,
+      "sha256": "406787cd2d094b3f7ff978d618beba91df0000eff11506800aa3df46181731b9",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B3_identity_effects_by_seed.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B3_identity_network_interactions.csv.gz",
+      "bytes": 4057,
+      "sha256": "0357dd39d81b289db850bad61d7e89317bbd6d1c7fc467c2a191236945a02f79",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B3_identity_network_interactions.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B4_private_public_distributions.csv.gz",
+      "bytes": 713323,
+      "sha256": "a242876da9e15286af2cd6e5ce8d21252e394d2f53261dd6113e08c26e369a1a",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B4_private_public_distributions.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B4_public_stock_age.csv.gz",
+      "bytes": 28977,
+      "sha256": "241c90c8ba22265abfeff2b535fc438519db8cf1c84199739a657757a5526b1e",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B4_public_stock_age.csv.gz"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B4_visibility_gap_by_round.csv.gz",
+      "bytes": 62718,
+      "sha256": "cfffb8a9b3f5776ddda061006381754cccb82c81c9db741dc1429ef153255638",
+      "path": "reports/2026-11-01-ica-rq3-communication-structure-v1/tables/B4_visibility_gap_by_round.csv.gz"
+    }
+  ],
+  "archive_only_within_listed_batches": [
+    {
+      "source_path": "reports/2026-10-24-n500-results/AI_HANDOFF.md",
+      "bytes": 4431,
+      "sha256": "0cf4adb5b0c0f99908beb0064ef27782d0ab56eba12799905826131c8b842076",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/SOURCE_MANIFEST.json",
+      "bytes": 377976,
+      "sha256": "a67def9be48cb54cffec84d22266c83cb8914ac963389df1debe6f6e481e3917",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/verification/independent-verification.json",
+      "bytes": 75216,
+      "sha256": "dec7bba0ccc73c9af03350a33093655f88aea9127a69209c419e3b0171b9e5e7",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/verification/legacy-endpoint-comparison.json",
+      "bytes": 16448,
+      "sha256": "f065a466f85a9d522d14b7ae0bb9d7a1344489c1fddc1a5c895d781ab41db26b",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-micro-macro-v1/verification/runtime-and-figure-verification.json",
+      "bytes": 6155,
+      "sha256": "d8764f0a5381e814b183a37cacdd020bfce00607ea068c39e3b3e57f6cf34b40",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/DELIVERY_MANIFEST.json",
+      "bytes": 17117,
+      "sha256": "9ee92272b507d1d96b8a1455d6533d02243f72b255917a7ee48e504d934f86b1",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq2-rq3-work/p0_context_verification.json",
+      "bytes": 3729,
+      "sha256": "7b1e294e8a7ed428e635cb92e28849e86cdf6eaefdee480d6273324e72cea6d4",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/SOURCE_MANIFEST.json",
+      "bytes": 377976,
+      "sha256": "a67def9be48cb54cffec84d22266c83cb8914ac963389df1debe6f6e481e3917",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/verification/independent-verification.json",
+      "bytes": 75216,
+      "sha256": "dec7bba0ccc73c9af03350a33093655f88aea9127a69209c419e3b0171b9e5e7",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/verification/legacy-endpoint-comparison.json",
+      "bytes": 16448,
+      "sha256": "f065a466f85a9d522d14b7ae0bb9d7a1344489c1fddc1a5c895d781ab41db26b",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    },
+    {
+      "source_path": "reports/2026-11-01-ica-rq3-communication-structure-v1/verification/runtime-and-figure-verification.json",
+      "bytes": 6155,
+      "sha256": "d8764f0a5381e814b183a37cacdd020bfce00607ea068c39e3b3e57f6cf34b40",
+      "reason": "historical host-specific metadata or handoff; exact bytes retained in archive tag"
+    }
+  ]
+}

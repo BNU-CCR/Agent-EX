@@ -6,6 +6,8 @@ Agent-EX 是一个研究 **LLM-agent 在多轮在线讨论中的意见、理由�
 
 **从这里开始：**[最新进展与未完成项](docs/research/2026-12-10-analysis-status.md) · [研究成果、项目文件与历史分支导航](docs/research/README.md) · [正式协议入口](docs/paper1-protocol.md)
 
+六格研究已按批次收录到 `main`：可直接查看 [Qwen 退休 N500 结果](reports/2026-10-24-n500-results/README.md) 和 [Qwen ICA 分析入口](reports/2026-11-01-ica-rq2-rq3-work/README.md)。实验专用复现材料与 `platform/` 隔离；完整历史版本见[归档标签](docs/research/README.md#历史快照)。
+
 ## 项目定位
 
 本仓库分为三个证据层级：
