@@ -1,0 +1,12 @@
+asset,location,observed_asset,recoverability,relation
+Pilot 1.0,pilot-1.0/results (local workspace),19 files 330952 bytes including 3 JSONL and 3 CSV,Raw-like event traces and outputs locally present; no frozen six-cell provenance or independent rerun,Historical pilot only
+Pilot 2.0,pilot-2.0/output_pol (local workspace),42 files 2251854 bytes including 24 JSON and 18 text; results directory empty,Original saved outputs present; all model calls and design lineage not revalidated,Historical rewire/API prototype only
+Pilot 3.0,pilot-3.0/results (local workspace),202 files 66662963 bytes including 28 JSONL and 135 CSV,Round/event-like inputs importable for separate study; unique commits and policy not revalidated,Historical small synchronized pilot
+October real pilot,2026-10-21/pilot-real-v1,pilot-real-evidence-v3.tar.gz and pilot-cold-verification.json,Recoverable archive present; relied on existing proof not extracted anew,Independent diagnostics not N500 replicate
+October synthetic fixture,2026-10-21/pilot-synthetic-1680-v1,family report and seed reports,Outputs exist; simulation fixture not real observations,Exclude
+October overnight,2026-10-21/overnight-replication-v3,source.zip plus 20 seed tar.gz files,Archived source and original seed payloads exist; no new restore,Independent diagnostics not additional six-cell panel
+P0A-1,Agent-EX reports/2026-09-20-phase0a1-preliminary and 2026-09-21-phase0a1-judge-prefix-preliminary,Local main tracks diagnostic summary reports,Report and tracked inputs if separately frozen; original full raw source not established here,Parser and annotation calibration not main outcomes
+P0 directionality,2026-10-27/p0-directionality-v4,normalized_slots.csv.gz and normalized_events.csv.gz plus input/output manifests,Normalized events and slots present; not a raw-text recovery claim,Separate calibration
+P0B,2026-10-29/p0b-controlled-v1,final-evidence-v1.zip plus restored source/ledgers and public-results archives,Prior restoration present; no current extraction or full fresh SQLite validation,Separate calibration design
+P0C,2026-10-29/p0c-live-20261029-v1 and 2026-10-29/p0c-directionality-v1,Fixture and diagnostic trees plus directionality reports,Do not count test SQLite copies as production and do not infer full raw coverage from test fixtures,Separate calibration
+P0 pause snapshot,2026-10-30/p0-paused-v1,p0-paused-snapshot.zip and receipts,Preserved snapshot documented but not an executed completed research matrix,Separate historical state

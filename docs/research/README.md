@@ -5,6 +5,7 @@
 | 想查什么 | 从哪里读 |
 | --- | --- |
 | 最新结果、会前工作、尚未跑完的分析 | [分析进展与待办](2026-12-10-analysis-status.md) |
+| 第二轮稳健性核验、指标字典与理由匹配统计 | [第二轮结果报告](../../reports/2026-12-10-phase1-round2/README.md) · [指标字典](../../reports/2026-12-10-phase1-round2/metrics_dictionary.csv) · [覆盖表](../../reports/2026-12-10-phase1-round2/coverage.csv) |
 | 网页 GPT 阅读或另开对话接续 | [Agent 交接指南与可复制提示](AGENT_HANDOFF.md) |
 | 批次数字、表图和复现条件 | [报告索引](../../reports/README.md) |
 | 项目范围和证据边界 | [项目总览](../project-overview.md) |
