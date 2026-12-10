@@ -2,12 +2,18 @@
 status: active navigation baseline
 authority: project scope and evidence map; not an execution protocol
 supersedes: README.md and logs/notion-2026-05-31.md as the entry point for work after 2026-07-14
-last-verified: 2026-09-10
+last-verified: 2026-12-10
 ---
 
 # Agent-EX 项目总览
 
 Agent-EX 研究 LLM-agent 在多轮在线讨论中的意见与理由演化。现实背景是生成式 Agent 可能作为新型社交机器人进入公共讨论；Paper 1 的直接证据边界仍是由 LLM-agent 构成的模拟网络，而不是真人平台上的平均社会效应。
+
+## 当前阅读入口（2026-12-10）
+
+- [研究导航](research/README.md)：当前材料、可公开的结果入口与历史分支。
+- [会前分析进展与待办](research/2026-12-10-analysis-status.md)：Qwen 与 Gemma 的已有结果、理由扩样，以及仍待完成的同质化、改站理由和 Piao 对照。
+- 下文保留正式方案及历史实施记录。已完成的六格探索性设计与原定十二格正式主矩阵是两条不同证据线；本页不改变冻结协议。
 
 ## 三层项目状态
 

@@ -2,7 +2,9 @@
 
 Agent-EX 是一个研究 **LLM-agent 在多轮在线讨论中的意见、理由与公开表达如何演化** 的可复现实验平台。当前首要项目是 Paper 1：在固定网络结构中识别人口身份线索、历史立场连续性要求与社会暴露方式对生成式 Agent 意见动力学的影响。
 
-> **截至 2026-09-22：**正式平台的协议、事件执行、持久化、恢复和证据链已经搭建；真实 Qwen 校准与 797 项盲判证据链已经完成并核验。真实 N=20 动力学仍在 Phase 0B 接入阶段，N=1000、T=50 的正式主实验尚未启动。
+> **截至 2026-12-10：**已有 Qwen 退休议题主批、Gemma 三议题 36 个运行、共同两种子的跨模型分析，以及转基因议题 288 条理由的探索性编码。当前重点是补齐同质化指标、改站事件的理由分析和与 Piao 等的同口径比较。以上六格实验与分析并不等于原定 N=1000、T=50 的十二格正式主实验。
+
+**从这里开始：**[最新进展与未完成项](docs/research/2026-12-10-analysis-status.md) · [研究成果、项目文件与历史分支导航](docs/research/README.md) · [正式协议入口](docs/paper1-protocol.md)
 
 ## 项目定位
 
@@ -16,7 +18,9 @@ Agent-EX 是一个研究 **LLM-agent 在多轮在线讨论中的意见、理由�
 
 Paper 1 的直接证据边界是由 LLM-agent 构成的模拟讨论网络，不是真人平台上的平均社会效应。
 
-## 当前状态（2026-09-22）
+## 平台建设阶段记录（2026-09-22）
+
+以下是历史工程快照，不是当前研究待办；近期状态见[会前分析进展](docs/research/2026-12-10-analysis-status.md)。
 
 ### 已完成并核验
 
@@ -92,6 +96,7 @@ Phase 0A-1 的终态事实为：797 个 item states、797 coded、0 unresolved i
 | 路径 | 作用 |
 |---|---|
 | [`platform/`](platform/) | Paper 1 唯一活跃实现 |
+| [`docs/research/`](docs/research/) | 当前研究进展、分析待办与已归档研究入口 |
 | [`docs/project-overview.md`](docs/project-overview.md) | 项目范围和证据地图 |
 | [`docs/paper1-protocol.md`](docs/paper1-protocol.md) | 人类可读 Paper 1 协议 |
 | [`docs/research-qa.md`](docs/research-qa.md) | 未决研究参数及稳定 ID |
@@ -135,18 +140,13 @@ Phase 0A-1 的终态事实为：797 个 item states、797 coded、0 unresolved i
 - 原始回答留在受控归档；Git 只保存脱敏聚合、manifest/hash 和归档定位。
 - 恢复时先检查 durable state、未决 dispatch 和恢复合同，禁止盲目重发。
 
-## 当前阻塞与未来七天
+## 当前分析优先级
 
-当前最短关键路径：
+1. **指标对齐**：区分全局分布收缩、固定图上的边相似度与实际消息曝光的同质化。
+2. **改站事件**：将立场转变前后的理由与该次实际可见帖子对齐，并配对未改站案例。
+3. **论文初稿**：与 Piao 等按可比较的指标和变化基线对照，区分已支持的结果和待验证的机制。
 
-1. 完成安全标签导出器的 Linux-only 验证和独立审查；
-2. 收口 N=20/T=2 materializer，证明精确 20 agents、12 cells、2 events/agent 和 480 events；
-3. 将真实 vLLM event adapter 接入 provider-neutral pipeline 与 SQLite v6；
-4. 执行两个事件的真实 preflight，验证 E0/E1/E2、身份/连续性 persona 和恢复链；
-5. 运行 480-event diagnostic matrix，生成明确标注 `preliminary / diagnostic / not_frozen` 的组会结果；
-6. 根据吞吐、失败率、语义质量和资源观测冻结 Phase 0B，再进入 N=200/500 规模门。
-
-只有真实模型、真实 12-cell event pipeline、冻结参数、完整运行身份和证据链共同通过后，才算具备启动正式主实验的资格。
+本阶段优先使用本地既有数据。详细完成边界和最小交付件见[进展与待办](docs/research/2026-12-10-analysis-status.md)。
 
 ## 历史 pilot 与暑期复盘
 
