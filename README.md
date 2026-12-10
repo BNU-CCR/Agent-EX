@@ -2,6 +2,8 @@
 
 Agent-EX 研究大语言模型智能体在多轮讨论中如何更新私人意见、给出理由并公开表达，以及实际接触到的信息如何与这些变化关联。研究对象是模拟网络，不是真人平台上的社会效应。
 
+> **用网页 GPT 阅读，或另开对话接着做？** 先发 [Agent 交接指南](docs/research/AGENT_HANDOFF.md)，再说这次希望它做什么。指南给出了阅读顺序、不同环境下能核验的材料，以及可直接粘贴的开场提示。新对话不需要依赖旧聊天记忆，也不会仅凭旧记录自动继续实验。
+
 ## 从这里开始
 
 | 想了解什么 | 阅读入口 |
@@ -11,6 +13,7 @@ Agent-EX 研究大语言模型智能体在多轮讨论中如何更新私人意�
 | 项目范围、代码和资料的摆放方式 | [项目总览](docs/project-overview.md) · [研究与文件导航](docs/research/README.md) |
 | 正式研究的设计与决策 | [Paper 1 协议](docs/paper1-protocol.md) · [未决问题](docs/research-qa.md) · [已确认决策](docs/decisions.md) |
 | 接手实现或维护仓库 | [协作规则](AGENTS.md) · [复现约定](docs/reproducibility.md) |
+| 网页 GPT 只读审阅或新对话接续 | [Agent 交接指南](docs/research/AGENT_HANDOFF.md) |
 | 查旧版本与早期记录 | [历史归档索引](docs/archive-index.md) |
 
 ## 当前研究

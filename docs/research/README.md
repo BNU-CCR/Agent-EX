@@ -5,6 +5,7 @@
 | 想查什么 | 从哪里读 |
 | --- | --- |
 | 最新结果、会前工作、尚未跑完的分析 | [分析进展与待办](2026-12-10-analysis-status.md) |
+| 网页 GPT 阅读或另开对话接续 | [Agent 交接指南与可复制提示](AGENT_HANDOFF.md) |
 | 批次数字、表图和复现条件 | [报告索引](../../reports/README.md) |
 | 项目范围和证据边界 | [项目总览](../project-overview.md) |
 | 正式设计、参数、已确认选择 | [人类协议](../paper1-protocol.md) · [未决问题](../research-qa.md) · [决策记录](../decisions.md) |
