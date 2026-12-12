@@ -19,7 +19,7 @@ Agent-EX 研究大语言模型智能体在多轮讨论中如何更新私人意�
 ## 当前研究
 
 - **已经完成**：Qwen/Gemma 六格主批与扩展批的第一轮全量指标分析及第二轮稳健性核验；覆盖宏观意见、网络、实际曝光、更新、表达和理由词面统计。
-- **当前交付**：[A3.1 理由变化与微观—宏观结果](reports/2026-12-10-a31-results/README.md) · [A3.1 正式双 Agent 编码](reports/2026-12-10-a31-formal/README.md) · [第二轮数值报告](reports/2026-12-10-phase1-round2/README.md)。36 对事件的双 Agent 编码、定向盲审和运行级关联已完成，人工双标及下游采纳验证仍待做。Piao S14 是发表图数字化复算，不是原始运行复现。
+- **最新公开汇总（12.12）**：[方向分化的意见集中](reports/2026-12-12-research-synthesis/README.md) · [聚合证据与图](reports/2026-12-12-research-synthesis/evidence.md) · [五篇核心研究对照](reports/2026-12-12-research-synthesis/literature_dialogue.md)。包括原事件更新路径、论据下游复核与论文主线。人工双标和下游效应识别仍待做；Piao S14 是发表图数字化复算。
 - **证据边界**：已完成的是六格研究及其后续分析，不是原定 N=1000、T=50 的十二格正式主实验。两个设计、不同观察时点和不同数据分母不能混用。
 
 ## 12月19日社会模拟会议：已批准的推进计划
@@ -34,6 +34,6 @@ Agent-EX 研究大语言模型智能体在多轮讨论中如何更新私人意�
 | 4 | 12.15–12.17 | 论文初稿与理论整合：研究问题、方法、结果、讨论及核心图表 |
 | 5 | 12.18–12.19 | 会议交流准备：数据核查、汇报 PPT、专家交流问题 |
 
-**下一步：审阅 [A3.1 深化结果](reports/2026-12-10-a31-results/README.md)，确定人工复核与论文主线。** 五阶段验收与动态进度见[分析进展与待办](docs/research/2026-12-10-analysis-status.md)；[第一阶段 Codex 任务书](docs/research/2026-12-10-phase1-results-analysis.md)保留分析范围与验收口径。
+**下一步：依据 [12.12 研究综合](reports/2026-12-12-research-synthesis/README.md)确定人工复核范围并推进论文写作。** 五阶段验收与动态进度见[分析进展与待办](docs/research/2026-12-10-analysis-status.md)；[第一阶段 Codex 任务书](docs/research/2026-12-10-phase1-results-analysis.md)保留原分析范围与验收口径。
 
 `main` 是唯一长期维护分支。历史版本通过归档标签查找；通用实现放在 `platform/`，批次结果在 `reports/`，可单独运行的离线复现材料在 `reproduction/`。GitHub 不存原始回复、大型数据库或凭据。
