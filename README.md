@@ -18,7 +18,8 @@ Agent-EX 研究大语言模型智能体在多轮讨论中如何更新私人意�
 
 ## 当前研究
 
-- **当前讨论｜群体身份与社会影响**　[综合报告](reports/2026-12-27-social-identity-analysis/README.md) · [核心发现](reports/2026-12-27-social-identity-analysis/KEY_FINDINGS.md) · [复算](reports/2026-12-27-social-identity-analysis/evidence.md)。从均质化与极化的张力出发，追踪个体回应如何累积。标签可见时较少改站，对异组的靠近率下降更多；局部差距不等于整体分裂。现有六格探索性结果，待负责人讨论。
+- **第三轮讨论｜传播网络与意见演化**　[中文报告](reports/2026-12-27-network-structure-analysis/README.md) · [组会提要](reports/2026-12-27-network-structure-analysis/KEY_FINDINGS.md) · [Piao 对照](reports/2026-12-27-network-structure-analysis/piao_dialogue.md) · [复核](reports/2026-12-27-network-structure-analysis/evidence.md)。小世界网络中，邻居读过的帖子更相似，但跨侧接触降幅有限。较小一侧主要是少流失，是否意味着局部支持能长期维持少数意见，待负责人和网页 GPT 讨论。
+- **第二轮已认可｜群体身份与社会影响**　[综合报告](reports/2026-12-27-social-identity-analysis/README.md) · [核心发现](reports/2026-12-27-social-identity-analysis/KEY_FINDINGS.md) · [复算](reports/2026-12-27-social-identity-analysis/evidence.md)。群体身份使社会影响呈现来源选择性，却未进一步形成稳定的身份群体意见分化。
 
 - **12.27 汇报讨论**　[六格研究讨论稿](reports/2026-12-27-six-cell-review/README.md)按社会输入、群体身份线索、网络结构和语义论据整理共同发现与反例，附 33 个指标族取舍、配对复算及 Piao 对照。模型配置用于检查结论的适用范围。
 - **接续讨论**　先看[进展与下一项未决问题](docs/research/2026-12-10-analysis-status.md)，新对话使用[交接提示](docs/research/AGENT_HANDOFF.md)。原 12.19 会议计划保留在进展页。
