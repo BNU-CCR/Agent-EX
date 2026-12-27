@@ -4,6 +4,7 @@
 
 | 批次 | 建议入口 | 如何复现、有什么边界 |
 | --- | --- | --- |
+| 群体身份与社会影响（2026-12-27） | [专题](2026-12-27-social-identity-analysis/README.md) · [组会提要](2026-12-27-social-identity-analysis/KEY_FINDINGS.md) | RQ3：改站、同异组响应、组内与组间、校准和论据。[公开复核与受控复算](2026-12-27-social-identity-analysis/evidence.md) |
 | 六格研究讨论稿（2026-12-27） | [身份、网络、语义与指标取舍](2026-12-27-six-cell-review/README.md) · [复算脚本](2026-12-27-six-cell-review/check_panel.py) | 用第二轮三张表复核共同面板，按研究问题整理已有发现。未新增模拟或人工编码。 |
 | Qwen 退休 N500 / T30 | [报告](2026-10-24-n500-results/README.md) · [数据字典](2026-10-24-n500-results/DATA_DICTIONARY.md) · [文件清单](2026-10-24-n500-results/FILE_MANIFEST.json) | 可用 10 个匹配种子的公开数值表重算；T60 续跑不能算作与原 T30 独立的重复。 |
 | Qwen ICA / RQ2 与 RQ3 | [批次总说明](2026-11-01-ica-rq2-rq3-work/README.md) · [RQ2 微观—宏观](2026-11-01-ica-rq2-micro-macro-v1/CORE_FINDINGS.md) · [RQ3 通信结构](2026-11-01-ica-rq3-communication-structure-v1/CORE_FINDINGS.md) | 先读[离线复现范围](../reproduction/qwen-ica-20261101/README.md)。主分支只放公开表图子集；两个批次目录保留内容相同的[数据字典](2026-11-01-ica-rq2-micro-macro-v1/DATA_DICTIONARY.md)，分别随原批次交付，不是两套定义。 |

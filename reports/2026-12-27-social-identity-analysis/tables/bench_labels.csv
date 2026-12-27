@@ -1,0 +1,9 @@
+stage,receiver,sender,n,shift,closer,farther
+A,Blue,Blue,60,1.6166666666666667,60,0
+A,Blue,Green,60,1,60,0
+A,Green,Green,60,1.6,60,0
+A,Green,Blue,60,1,60,0
+B,Blue,Blue,60,1.0333333333333334,60,0
+B,Blue,Green,60,0.5333333333333333,46,14
+B,Green,Green,60,1.1,60,0
+B,Green,Blue,60,0.7,51,9

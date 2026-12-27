@@ -1,0 +1,3 @@
+first_reader,chains,claims,new_chains,explicit_new,already_present,related_not_uptake,absent,upstream_same,upstream_other,upstream_both,upstream_unknown
+same,2,5,0,0,1,0,4,3,1,1,0
+other,5,8,1,2,1,1,4,6,1,1,0

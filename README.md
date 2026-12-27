@@ -18,6 +18,8 @@ Agent-EX 研究大语言模型智能体在多轮讨论中如何更新私人意�
 
 ## 当前研究
 
+- **当前讨论｜群体身份与社会影响**　[综合报告](reports/2026-12-27-social-identity-analysis/README.md) · [核心发现](reports/2026-12-27-social-identity-analysis/KEY_FINDINGS.md) · [复算](reports/2026-12-27-social-identity-analysis/evidence.md)。从均质化与极化的张力出发，追踪个体回应如何累积。标签可见时较少改站，对异组的靠近率下降更多；局部差距不等于整体分裂。现有六格探索性结果，待负责人讨论。
+
 - **12.27 汇报讨论**　[六格研究讨论稿](reports/2026-12-27-six-cell-review/README.md)按社会输入、群体身份线索、网络结构和语义论据整理共同发现与反例，附 33 个指标族取舍、配对复算及 Piao 对照。模型配置用于检查结论的适用范围。
 - **接续讨论**　先看[进展与下一项未决问题](docs/research/2026-12-10-analysis-status.md)，新对话使用[交接提示](docs/research/AGENT_HANDOFF.md)。原 12.19 会议计划保留在进展页。
 - **数据与证据**　[12.12 数值与下游证据](reports/2026-12-12-research-synthesis/evidence.md) · [五篇文献对照](reports/2026-12-12-research-synthesis/literature_dialogue.md) · [第一阶段任务书](docs/research/2026-12-10-phase1-results-analysis.md)。已完成的是六格探索研究，原定 N=1000、T=50 十二格正式协议未变。人工双标和下游因果识别尚未完成。

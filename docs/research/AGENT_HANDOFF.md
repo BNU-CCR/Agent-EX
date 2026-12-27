@@ -4,15 +4,13 @@
 
 ## 12 月 29 日汇报准备与后续接续
 
-[进展页](2026-12-10-analysis-status.md)顶部是当前讨论记录，[六格讨论稿](../../reports/2026-12-27-six-cell-review/README.md)提供指标选择、复算和文献对话。12.12 报告是前一版证据底稿。当前以跨配置共同现象为主，保留反例。勿直接沿用旧的模型方向差异标题。
+**当前进度**：[研究定位和四问](2026-12-10-analysis-status.md)已确定；第二轮[身份专题](../../reports/2026-12-27-social-identity-analysis/README.md)已完成授权范围内的分析，下一步为负责人和网页 GPT 讨论证据，不是重新跑实验。前一版[六格讨论稿](../../reports/2026-12-27-six-cell-review/README.md)用于回看指标。
 
 **新对话直接粘贴**
 
-> 请接续 BNU-CCR/Agent-EX 的六格结果讨论。先核对 main 最新提交，读 [当前进展](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/2026-12-10-analysis-status.md) 顶部和 [六格讨论稿](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-six-cell-review/README.md)，按记录从第一项未决问题开始。我们研究 LLM 智能体社会互动中的共同规律。保留分模型、分议题和种子反例来限定结论，不做型号排名。逐轮讨论原问题与共性、群体身份线索、网络结构和实际曝光、语义论据、Piao 等研究、总结与图表。每轮先给你自己的判断，再列最有力证据、反例、指标分母和文献对应，最后提出一个需要我判断的问题。不要提前把提案写成定论。若尚无新决策，先讨论社会输入、身份、网络和论据四个问题之间的关系，特别是论据承接应独立成问还是只作过程证据。当前只讨论已有六格，不自动运行新实验、修改协议或发布材料。
+> 请接续 BNU-CCR/Agent-EX 第二轮群体身份讨论，核对 main，先读[专题报告](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-social-identity-analysis/README.md)、[竞争解释](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-social-identity-analysis/competing_explanations.md)和[当前进展](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/2026-12-10-analysis-status.md)。从均质化与极化的张力出发，主线是微观社会影响如何累积为趋同与分化。四问依次是意见演化、网络、身份、论据。先判断：同组相对优势由异组降得更多带来，该怎样区别于内群体偏好？局部同档差扩大为何未形成群际阵营？结合两次未通过的操纵检验、共同支持分母、第三种子及语义反例，给出主文建议和需我决定的问题。优先共同规律，保留异质性。后续再讨论网络、语义、文献与论文总结。结论未定稿，不自动启动实验或发布。
 
-**本地 Codex 补核提示（需要补核时使用）**
-
-> 先读 AGENTS.md、当前进展和六格讨论稿，核对工作区与授权范围。用 python3 -B reports/2026-12-27-six-cell-review/check_panel.py 复核共同面板。若本次要求补分析，先查已验收表和受控材料是否可读，优先对齐退休同种子 R30/R60、检查按群体及来源分层的可行性、对齐图边和实际展示时间窗。语义部分分开 C1、旧论据处理、C2、社会支持援引与下游首接，另列人工待核项。保留空分母和反例，标明哪些只来自已发布表。按当前授权交付，缺原件时说明能做到哪一步。不要以机器审计代替人工信度，不上传原文、盲卡、个案索引或数据库。
+**本地补核**：按[证据页](../../reports/2026-12-27-social-identity-analysis/evidence.md)执行公开复核。原始资料另需受控目录；不向网页 GPT 提供原始回答、盲卡或事件索引。
 
 ## 第一次接手：先读这几页
 
