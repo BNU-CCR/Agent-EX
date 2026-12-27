@@ -4,6 +4,7 @@
 
 | 想查什么 | 从哪里读 |
 | --- | --- |
+| 六格研究讨论、指标取舍、文献对话 | [12.27 讨论稿与复算](../../reports/2026-12-27-six-cell-review/README.md) · [新对话提示](AGENT_HANDOFF.md) |
 | 最新结果、会前工作、尚未跑完的分析 | [分析进展与待办](2026-12-10-analysis-status.md) |
 | 第二轮稳健性核验、指标字典与理由匹配统计 | [第二轮结果报告](../../reports/2026-12-10-phase1-round2/README.md) · [指标字典](../../reports/2026-12-10-phase1-round2/metrics_dictionary.csv) · [覆盖表](../../reports/2026-12-10-phase1-round2/coverage.csv) |
 | A3.1 理由语义编码与深化结果 | [论据与微观—宏观结果](../../reports/2026-12-10-a31-results/README.md) · [正式编码公开摘要](../../reports/2026-12-10-a31-formal/README.md) · [冻结手册](../../reports/2026-12-10-a31-formal/A3.1-v1.0.1.md) |
