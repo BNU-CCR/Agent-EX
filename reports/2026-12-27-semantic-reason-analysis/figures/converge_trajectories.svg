@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="960" viewBox="0 0 1320 960" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<rect width="1320" height="960" fill="white"/>
+<text x="32" y="47" fill="#182f48" text-anchor="start" font-size="27" font-weight="700">立场与理由的四个时点</text>
+<text x="32" y="81" fill="#182f48" text-anchor="start" font-size="17" font-weight="400">每点平均 4 次运行（2 种身份 × 2 个种子）。立场方差降低表示收窄；命题重合度 J 升高表示更相似。</text>
+<line x1="654" y1="39" x2="686" y2="39" stroke="#465664" stroke-width="4"/>
+<text x="694" y="45" fill="#465664" text-anchor="start" font-size="16" font-weight="600">B0 仅自身历史</text>
+<line x1="865" y1="39" x2="897" y2="39" stroke="#007970" stroke-width="4"/>
+<text x="905" y="45" fill="#007970" text-anchor="start" font-size="16" font-weight="600">B1 固定保度随机</text>
+<line x1="1076" y1="39" x2="1108" y2="39" stroke="#bc4d18" stroke-width="4"/>
+<text x="1116" y="45" fill="#bc4d18" text-anchor="start" font-size="16" font-weight="600">B2 固定小世界</text>
+<text x="32" y="203" fill="#182f48" text-anchor="start" font-size="20" font-weight="700">Qwen</text>
+<text x="32" y="236" fill="#182f48" text-anchor="start" font-size="17" font-weight="400">方差（档²）</text>
+<text x="353" y="137" fill="#182f48" text-anchor="middle" font-size="19" font-weight="700">延迟退休</text>
+<line x1="204" y1="276" x2="502" y2="276" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="281" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="204" y1="217.0" x2="502" y2="217.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="222.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">2.5</text>
+<line x1="204" y1="158" x2="502" y2="158" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="163" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">5</text>
+<text x="204.0" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="253.66666666666666" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="353.0" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="502.0" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="204.00,181.60 253.67,199.36 353.00,199.86 502.00,200.01" data-values="4 3.247397 3.226427 3.22007"/>
+<circle cx="204.00" cy="181.60" r="4" fill="#465664"/>
+<circle cx="253.67" cy="199.36" r="4" fill="#465664"/>
+<circle cx="353.00" cy="199.86" r="4" fill="#465664"/>
+<circle cx="502.00" cy="200.01" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="204.00,181.60 253.67,224.40 353.00,237.34 502.00,243.61" data-values="4 2.186347 1.638286 1.372285"/>
+<circle cx="204.00" cy="181.60" r="4" fill="#007970"/>
+<circle cx="253.67" cy="224.40" r="4" fill="#007970"/>
+<circle cx="353.00" cy="237.34" r="4" fill="#007970"/>
+<circle cx="502.00" cy="243.61" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="204.00,181.60 253.67,227.35 353.00,238.12 502.00,241.42" data-values="4 2.061278 1.605123 1.465136"/>
+<circle cx="204.00" cy="181.60" r="4" fill="#bc4d18"/>
+<circle cx="253.67" cy="227.35" r="4" fill="#bc4d18"/>
+<circle cx="353.00" cy="238.12" r="4" fill="#bc4d18"/>
+<circle cx="502.00" cy="241.42" r="4" fill="#bc4d18"/>
+<text x="726" y="137" fill="#182f48" text-anchor="middle" font-size="19" font-weight="700">转基因销售</text>
+<line x1="577" y1="276" x2="875" y2="276" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="281" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="577" y1="217.0" x2="875" y2="217.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="222.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">2.5</text>
+<line x1="577" y1="158" x2="875" y2="158" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="163" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">5</text>
+<text x="577.0" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="626.6666666666666" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="726.0" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="875.0" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="577.00,181.60 626.67,210.61 726.00,213.58 875.00,214.11" data-values="4 2.770865 2.645002 2.622561"/>
+<circle cx="577.00" cy="181.60" r="4" fill="#465664"/>
+<circle cx="626.67" cy="210.61" r="4" fill="#465664"/>
+<circle cx="726.00" cy="213.58" r="4" fill="#465664"/>
+<circle cx="875.00" cy="214.11" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="577.00,181.60 626.67,226.81 726.00,242.89 875.00,253.66" data-values="4 2.084265 1.402812 0.946529"/>
+<circle cx="577.00" cy="181.60" r="4" fill="#007970"/>
+<circle cx="626.67" cy="226.81" r="4" fill="#007970"/>
+<circle cx="726.00" cy="242.89" r="4" fill="#007970"/>
+<circle cx="875.00" cy="253.66" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="577.00,181.60 626.67,226.30 726.00,239.19 875.00,242.74" data-values="4 2.105917 1.559554 1.409227"/>
+<circle cx="577.00" cy="181.60" r="4" fill="#bc4d18"/>
+<circle cx="626.67" cy="226.30" r="4" fill="#bc4d18"/>
+<circle cx="726.00" cy="239.19" r="4" fill="#bc4d18"/>
+<circle cx="875.00" cy="242.74" r="4" fill="#bc4d18"/>
+<text x="1099" y="137" fill="#182f48" text-anchor="middle" font-size="19" font-weight="700">AI 就业</text>
+<line x1="950" y1="276" x2="1248" y2="276" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="281" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="950" y1="217.0" x2="1248" y2="217.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="222.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">2.5</text>
+<line x1="950" y1="158" x2="1248" y2="158" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="163" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">5</text>
+<text x="950.0" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="999.6666666666666" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="1099.0" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="1248.0" y="298" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="950.00,181.60 999.67,196.63 1099.00,200.03 1248.00,200.98" data-values="4 3.362942 3.219122 3.178934"/>
+<circle cx="950.00" cy="181.60" r="4" fill="#465664"/>
+<circle cx="999.67" cy="196.63" r="4" fill="#465664"/>
+<circle cx="1099.00" cy="200.03" r="4" fill="#465664"/>
+<circle cx="1248.00" cy="200.98" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="950.00,181.60 999.67,239.09 1099.00,262.67 1248.00,269.23" data-values="4 1.563945 0.564735 0.286761"/>
+<circle cx="950.00" cy="181.60" r="4" fill="#007970"/>
+<circle cx="999.67" cy="239.09" r="4" fill="#007970"/>
+<circle cx="1099.00" cy="262.67" r="4" fill="#007970"/>
+<circle cx="1248.00" cy="269.23" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="950.00,181.60 999.67,239.59 1099.00,260.68 1248.00,265.58" data-values="4 1.54299 0.649257 0.441418"/>
+<circle cx="950.00" cy="181.60" r="4" fill="#bc4d18"/>
+<circle cx="999.67" cy="239.59" r="4" fill="#bc4d18"/>
+<circle cx="1099.00" cy="260.68" r="4" fill="#bc4d18"/>
+<circle cx="1248.00" cy="265.58" r="4" fill="#bc4d18"/>
+<text x="32" y="379" fill="#182f48" text-anchor="start" font-size="20" font-weight="700">Qwen</text>
+<text x="32" y="412" fill="#182f48" text-anchor="start" font-size="17" font-weight="400">J（%）</text>
+<line x1="204" y1="452" x2="502" y2="452" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="457" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="204" y1="393.0" x2="502" y2="393.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="398.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">13.5</text>
+<line x1="204" y1="334" x2="502" y2="334" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="339" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">27</text>
+<text x="204.0" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="253.66666666666666" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="353.0" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="502.0" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="204.00,442.42 253.67,443.57 353.00,443.60 502.00,443.64" data-values="0.0219104565911 0.0192881823625 0.0192108139799 0.0191331106829"/>
+<circle cx="204.00" cy="442.42" r="4" fill="#465664"/>
+<circle cx="253.67" cy="443.57" r="4" fill="#465664"/>
+<circle cx="353.00" cy="443.60" r="4" fill="#465664"/>
+<circle cx="502.00" cy="443.64" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="204.00,442.42 253.67,438.93 353.00,436.48 502.00,436.08" data-values="0.0219104565911 0.0298948173997 0.0355206567768 0.0364251407031"/>
+<circle cx="204.00" cy="442.42" r="4" fill="#007970"/>
+<circle cx="253.67" cy="438.93" r="4" fill="#007970"/>
+<circle cx="353.00" cy="436.48" r="4" fill="#007970"/>
+<circle cx="502.00" cy="436.08" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="204.00,442.42 253.67,436.18 353.00,433.96 502.00,433.58" data-values="0.0219104565911 0.0361967497584 0.0412791370499 0.0421576678841"/>
+<circle cx="204.00" cy="442.42" r="4" fill="#bc4d18"/>
+<circle cx="253.67" cy="436.18" r="4" fill="#bc4d18"/>
+<circle cx="353.00" cy="433.96" r="4" fill="#bc4d18"/>
+<circle cx="502.00" cy="433.58" r="4" fill="#bc4d18"/>
+<line x1="577" y1="452" x2="875" y2="452" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="457" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="577" y1="393.0" x2="875" y2="393.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="398.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">13.5</text>
+<line x1="577" y1="334" x2="875" y2="334" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="339" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">27</text>
+<text x="577.0" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="626.6666666666666" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="726.0" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="875.0" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="577.00,435.96 626.67,419.59 726.00,419.06 875.00,419.06" data-values="0.0367004608295 0.0741647837653 0.0753751219468 0.0753751219468"/>
+<circle cx="577.00" cy="435.96" r="4" fill="#465664"/>
+<circle cx="626.67" cy="419.59" r="4" fill="#465664"/>
+<circle cx="726.00" cy="419.06" r="4" fill="#465664"/>
+<circle cx="875.00" cy="419.06" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="577.00,435.96 626.67,410.74 726.00,401.42 875.00,384.94" data-values="0.0367004608295 0.0944099958742 0.115739366478 0.153434613227"/>
+<circle cx="577.00" cy="435.96" r="4" fill="#007970"/>
+<circle cx="626.67" cy="410.74" r="4" fill="#007970"/>
+<circle cx="726.00" cy="401.42" r="4" fill="#007970"/>
+<circle cx="875.00" cy="384.94" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="577.00,435.96 626.67,410.83 726.00,403.97 875.00,398.74" data-values="0.0367004608295 0.0942131733406 0.109897252916 0.121866645578"/>
+<circle cx="577.00" cy="435.96" r="4" fill="#bc4d18"/>
+<circle cx="626.67" cy="410.83" r="4" fill="#bc4d18"/>
+<circle cx="726.00" cy="403.97" r="4" fill="#bc4d18"/>
+<circle cx="875.00" cy="398.74" r="4" fill="#bc4d18"/>
+<line x1="950" y1="452" x2="1248" y2="452" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="457" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="950" y1="393.0" x2="1248" y2="393.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="398.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">13.5</text>
+<line x1="950" y1="334" x2="1248" y2="334" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="339" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">27</text>
+<text x="950.0" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="999.6666666666666" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="1099.0" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="1248.0" y="474" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="950.00,419.48 999.67,377.44 1099.00,377.06 1248.00,376.90" data-values="0.0744082493555 0.170596728398 0.171482380415 0.171831259469"/>
+<circle cx="950.00" cy="419.48" r="4" fill="#465664"/>
+<circle cx="999.67" cy="377.44" r="4" fill="#465664"/>
+<circle cx="1099.00" cy="377.06" r="4" fill="#465664"/>
+<circle cx="1248.00" cy="376.90" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="950.00,419.48 999.67,379.44 1099.00,352.47 1248.00,341.59" data-values="0.0744082493555 0.166017497401 0.227742240803 0.252640742406"/>
+<circle cx="950.00" cy="419.48" r="4" fill="#007970"/>
+<circle cx="999.67" cy="379.44" r="4" fill="#007970"/>
+<circle cx="1099.00" cy="352.47" r="4" fill="#007970"/>
+<circle cx="1248.00" cy="341.59" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="950.00,419.48 999.67,388.14 1099.00,365.07 1248.00,352.71" data-values="0.0744082493555 0.146124490294 0.198899176382 0.227180457387"/>
+<circle cx="950.00" cy="419.48" r="4" fill="#bc4d18"/>
+<circle cx="999.67" cy="388.14" r="4" fill="#bc4d18"/>
+<circle cx="1099.00" cy="365.07" r="4" fill="#bc4d18"/>
+<circle cx="1248.00" cy="352.71" r="4" fill="#bc4d18"/>
+<text x="32" y="594" fill="#182f48" text-anchor="start" font-size="20" font-weight="700">Gemma</text>
+<text x="32" y="627" fill="#182f48" text-anchor="start" font-size="17" font-weight="400">方差（档²）</text>
+<text x="353" y="528" fill="#182f48" text-anchor="middle" font-size="19" font-weight="700">延迟退休</text>
+<line x1="204" y1="667" x2="502" y2="667" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="672" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="204" y1="608.0" x2="502" y2="608.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="613.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">2.5</text>
+<line x1="204" y1="549" x2="502" y2="549" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="554" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">5</text>
+<text x="204.0" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="253.66666666666666" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="353.0" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="502.0" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="204.00,572.60 253.67,573.74 353.00,574.42 502.00,574.60" data-values="4 3.951742 3.922841 3.915202"/>
+<circle cx="204.00" cy="572.60" r="4" fill="#465664"/>
+<circle cx="253.67" cy="573.74" r="4" fill="#465664"/>
+<circle cx="353.00" cy="574.42" r="4" fill="#465664"/>
+<circle cx="502.00" cy="574.60" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="204.00,572.60 253.67,624.85 353.00,635.79 502.00,636.77" data-values="4 1.785873 1.32243 1.281094"/>
+<circle cx="204.00" cy="572.60" r="4" fill="#007970"/>
+<circle cx="253.67" cy="624.85" r="4" fill="#007970"/>
+<circle cx="353.00" cy="635.79" r="4" fill="#007970"/>
+<circle cx="502.00" cy="636.77" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="204.00,572.60 253.67,624.92 353.00,633.66 502.00,635.01" data-values="4 1.78287 1.412798 1.355697"/>
+<circle cx="204.00" cy="572.60" r="4" fill="#bc4d18"/>
+<circle cx="253.67" cy="624.92" r="4" fill="#bc4d18"/>
+<circle cx="353.00" cy="633.66" r="4" fill="#bc4d18"/>
+<circle cx="502.00" cy="635.01" r="4" fill="#bc4d18"/>
+<text x="726" y="528" fill="#182f48" text-anchor="middle" font-size="19" font-weight="700">转基因销售</text>
+<line x1="577" y1="667" x2="875" y2="667" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="672" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="577" y1="608.0" x2="875" y2="608.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="613.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">2.5</text>
+<line x1="577" y1="549" x2="875" y2="549" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="554" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">5</text>
+<text x="577.0" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="626.6666666666666" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="726.0" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="875.0" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="577.00,572.60 626.67,575.59 726.00,577.60 875.00,578.08" data-values="4 3.873232 3.78793 3.767718"/>
+<circle cx="577.00" cy="572.60" r="4" fill="#465664"/>
+<circle cx="626.67" cy="575.59" r="4" fill="#465664"/>
+<circle cx="726.00" cy="577.60" r="4" fill="#465664"/>
+<circle cx="875.00" cy="578.08" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="577.00,572.60 626.67,624.16 726.00,635.02 875.00,636.79" data-values="4 1.815086 1.355137 1.279965"/>
+<circle cx="577.00" cy="572.60" r="4" fill="#007970"/>
+<circle cx="626.67" cy="624.16" r="4" fill="#007970"/>
+<circle cx="726.00" cy="635.02" r="4" fill="#007970"/>
+<circle cx="875.00" cy="636.79" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="577.00,572.60 626.67,622.51 726.00,633.96 875.00,635.88" data-values="4 1.885133 1.399914 1.318726"/>
+<circle cx="577.00" cy="572.60" r="4" fill="#bc4d18"/>
+<circle cx="626.67" cy="622.51" r="4" fill="#bc4d18"/>
+<circle cx="726.00" cy="633.96" r="4" fill="#bc4d18"/>
+<circle cx="875.00" cy="635.88" r="4" fill="#bc4d18"/>
+<text x="1099" y="528" fill="#182f48" text-anchor="middle" font-size="19" font-weight="700">AI 就业</text>
+<line x1="950" y1="667" x2="1248" y2="667" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="672" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="950" y1="608.0" x2="1248" y2="608.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="613.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">2.5</text>
+<line x1="950" y1="549" x2="1248" y2="549" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="554" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">5</text>
+<text x="950.0" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="999.6666666666666" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="1099.0" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="1248.0" y="689" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="950.00,572.60 999.67,575.23 1099.00,576.61 1248.00,576.84" data-values="4 3.888537 3.82998 3.820486"/>
+<circle cx="950.00" cy="572.60" r="4" fill="#465664"/>
+<circle cx="999.67" cy="575.23" r="4" fill="#465664"/>
+<circle cx="1099.00" cy="576.61" r="4" fill="#465664"/>
+<circle cx="1248.00" cy="576.84" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="950.00,572.60 999.67,635.45 1099.00,644.15 1248.00,644.15" data-values="4 1.336854 0.968409 0.968062"/>
+<circle cx="950.00" cy="572.60" r="4" fill="#007970"/>
+<circle cx="999.67" cy="635.45" r="4" fill="#007970"/>
+<circle cx="1099.00" cy="644.15" r="4" fill="#007970"/>
+<circle cx="1248.00" cy="644.15" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="950.00,572.60 999.67,635.59 1099.00,643.70 1248.00,644.58" data-values="4 1.330734 0.987111 0.949866"/>
+<circle cx="950.00" cy="572.60" r="4" fill="#bc4d18"/>
+<circle cx="999.67" cy="635.59" r="4" fill="#bc4d18"/>
+<circle cx="1099.00" cy="643.70" r="4" fill="#bc4d18"/>
+<circle cx="1248.00" cy="644.58" r="4" fill="#bc4d18"/>
+<text x="32" y="770" fill="#182f48" text-anchor="start" font-size="20" font-weight="700">Gemma</text>
+<text x="32" y="803" fill="#182f48" text-anchor="start" font-size="17" font-weight="400">J（%）</text>
+<line x1="204" y1="843" x2="502" y2="843" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="848" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="204" y1="784.0" x2="502" y2="784.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="789.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">13.5</text>
+<line x1="204" y1="725" x2="502" y2="725" stroke="#dce1e5" stroke-width="1"/>
+<text x="193" y="730" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">27</text>
+<text x="204.0" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="253.66666666666666" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="353.0" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="502.0" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="204.00,833.42 253.67,832.91 353.00,833.53 502.00,833.94" data-values="0.0219104565911 0.0230784215943 0.0216764651739 0.0207267296387"/>
+<circle cx="204.00" cy="833.42" r="4" fill="#465664"/>
+<circle cx="253.67" cy="832.91" r="4" fill="#465664"/>
+<circle cx="353.00" cy="833.53" r="4" fill="#465664"/>
+<circle cx="502.00" cy="833.94" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="204.00,833.42 253.67,831.54 353.00,833.55 502.00,835.64" data-values="0.0219104565911 0.0262310068413 0.0216318131893 0.016841144678"/>
+<circle cx="204.00" cy="833.42" r="4" fill="#007970"/>
+<circle cx="253.67" cy="831.54" r="4" fill="#007970"/>
+<circle cx="353.00" cy="833.55" r="4" fill="#007970"/>
+<circle cx="502.00" cy="835.64" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="204.00,833.42 253.67,833.33 353.00,832.33 502.00,833.43" data-values="0.0219104565911 0.0221267967423 0.0244099418044 0.0218909463224"/>
+<circle cx="204.00" cy="833.42" r="4" fill="#bc4d18"/>
+<circle cx="253.67" cy="833.33" r="4" fill="#bc4d18"/>
+<circle cx="353.00" cy="832.33" r="4" fill="#bc4d18"/>
+<circle cx="502.00" cy="833.43" r="4" fill="#bc4d18"/>
+<line x1="577" y1="843" x2="875" y2="843" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="848" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="577" y1="784.0" x2="875" y2="784.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="789.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">13.5</text>
+<line x1="577" y1="725" x2="875" y2="725" stroke="#dce1e5" stroke-width="1"/>
+<text x="566" y="730" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">27</text>
+<text x="577.0" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="626.6666666666666" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="726.0" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="875.0" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="577.00,826.96 626.67,806.36 726.00,808.74 875.00,808.91" data-values="0.0367004608295 0.0838263877683 0.0783922955782 0.0779971949571"/>
+<circle cx="577.00" cy="826.96" r="4" fill="#465664"/>
+<circle cx="626.67" cy="806.36" r="4" fill="#465664"/>
+<circle cx="726.00" cy="808.74" r="4" fill="#465664"/>
+<circle cx="875.00" cy="808.91" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="577.00,826.96 626.67,804.43 726.00,796.07 875.00,787.40" data-values="0.0367004608295 0.0882499012357 0.107372545608 0.12722735937"/>
+<circle cx="577.00" cy="826.96" r="4" fill="#007970"/>
+<circle cx="626.67" cy="804.43" r="4" fill="#007970"/>
+<circle cx="726.00" cy="796.07" r="4" fill="#007970"/>
+<circle cx="875.00" cy="787.40" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="577.00,826.96 626.67,805.41 726.00,798.73 875.00,796.52" data-values="0.0367004608295 0.08601836714 0.101298865275 0.10635382469"/>
+<circle cx="577.00" cy="826.96" r="4" fill="#bc4d18"/>
+<circle cx="626.67" cy="805.41" r="4" fill="#bc4d18"/>
+<circle cx="726.00" cy="798.73" r="4" fill="#bc4d18"/>
+<circle cx="875.00" cy="796.52" r="4" fill="#bc4d18"/>
+<line x1="950" y1="843" x2="1248" y2="843" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="848" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">0</text>
+<line x1="950" y1="784.0" x2="1248" y2="784.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="789.0" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">13.5</text>
+<line x1="950" y1="725" x2="1248" y2="725" stroke="#dce1e5" stroke-width="1"/>
+<text x="939" y="730" fill="#182f48" text-anchor="end" font-size="14" font-weight="400">27</text>
+<text x="950.0" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R0</text>
+<text x="999.6666666666666" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R10</text>
+<text x="1099.0" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R30</text>
+<text x="1248.0" y="865" fill="#182f48" text-anchor="middle" font-size="13" font-weight="400">R60</text>
+<polyline stroke="#465664" stroke-width="3" fill="none" points="950.00,810.48 999.67,774.12 1099.00,766.45 1248.00,767.83" data-values="0.0744082493555 0.157604152537 0.175162555687 0.171994432873"/>
+<circle cx="950.00" cy="810.48" r="4" fill="#465664"/>
+<circle cx="999.67" cy="774.12" r="4" fill="#465664"/>
+<circle cx="1099.00" cy="766.45" r="4" fill="#465664"/>
+<circle cx="1248.00" cy="767.83" r="4" fill="#465664"/>
+<polyline stroke="#007970" stroke-width="3" fill="none" points="950.00,810.48 999.67,787.53 1099.00,782.91 1248.00,768.30" data-values="0.0744082493555 0.126921261567 0.137500470604 0.170926952924"/>
+<circle cx="950.00" cy="810.48" r="4" fill="#007970"/>
+<circle cx="999.67" cy="787.53" r="4" fill="#007970"/>
+<circle cx="1099.00" cy="782.91" r="4" fill="#007970"/>
+<circle cx="1248.00" cy="768.30" r="4" fill="#007970"/>
+<polyline stroke="#bc4d18" stroke-width="3" fill="none" points="950.00,810.48 999.67,785.28 1099.00,780.20 1248.00,784.01" data-values="0.0744082493555 0.132076688231 0.143701740714 0.134976151483"/>
+<circle cx="950.00" cy="810.48" r="4" fill="#bc4d18"/>
+<circle cx="999.67" cy="785.28" r="4" fill="#bc4d18"/>
+<circle cx="1099.00" cy="780.20" r="4" fill="#bc4d18"/>
+<circle cx="1248.00" cy="784.01" r="4" fill="#bc4d18"/>
+<text x="32" y="936" fill="#182f48" text-anchor="start" font-size="16" font-weight="400">私人状态，主版编码。每运行 500 人；J 对不同人取无序对均值，排除双空。连线仅连接观测时点。</text>
+</svg>

@@ -1,0 +1,13 @@
+level,key,cards,claims,active_cards,active_claims,eligible_cards,eligible_claims,first_cards,first_claims,any_cards,any_claims,continuous_cards,continuous_claims,pending_cards,pending_claims,exact_only_cards,exact_only_claims
+all,all,18,26,18,26,10,13,8,9,8,10,8,9,0,0,12,13
+model,Gemma,8,11,8,11,5,8,3,4,3,5,3,4,0,0,5,6
+model,Qwen,10,15,10,15,5,5,5,5,5,5,5,5,0,0,7,7
+topic,genai-net-job-loss,7,9,7,9,4,4,4,4,4,4,4,4,0,0,5,5
+topic,gm-market-support,7,11,7,11,5,7,3,3,3,4,3,3,0,0,4,5
+topic,retirement,4,6,4,6,1,2,1,2,1,2,1,2,0,0,3,3
+seed,20261201,9,13,9,13,4,6,3,4,3,4,3,4,0,0,7,8
+seed,20261202,9,13,9,13,6,7,5,5,5,6,5,5,0,0,5,5
+identity,A0,7,9,7,9,5,6,5,5,5,6,5,5,0,0,3,3
+identity,A1,11,17,11,17,5,7,3,4,3,4,3,4,0,0,9,10
+network,B1,11,15,11,15,6,8,5,6,5,7,5,6,0,0,7,7
+network,B2,7,11,7,11,4,5,3,3,3,3,3,3,0,0,5,6

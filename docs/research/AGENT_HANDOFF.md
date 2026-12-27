@@ -4,13 +4,13 @@
 
 ## 12 月 29 日汇报准备与后续接续
 
-**当前进度**：第一轮[定位和四问](2026-12-10-analysis-status.md)已确定。第二轮[身份专题](../../reports/2026-12-27-social-identity-analysis/README.md)已获负责人认可：社会影响有来源选择性，未进一步形成稳定的身份群体分化。第三轮[网络专题](../../reports/2026-12-27-network-structure-analysis/README.md)已授权并完成离线分析，待负责人和网页 GPT 共同讨论，未定稿。
+**当前进度**：第一轮[定位和四问](2026-12-10-analysis-status.md)已确定。第二轮[身份专题](../../reports/2026-12-27-social-identity-analysis/README.md)已获负责人认可：社会影响有来源选择性，未进一步形成稳定的身份群体分化。第三轮[网络专题](../../reports/2026-12-27-network-structure-analysis/README.md)已讨论收口。第四轮[语义理由](../../reports/2026-12-27-semantic-reason-analysis/README.md)完成离线分析，待负责人讨论。随后进入文献对话与全文总结。
 
 **新对话直接粘贴**
 
-> 请接续 BNU-CCR/Agent-EX 第三轮传播网络讨论，核对 main，先读[专题报告](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-network-structure-analysis/README.md)、[六种解释](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-network-structure-analysis/competing_explanations.md)和[研究进展](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/2026-12-10-analysis-status.md)。从均质化与极化的理论矛盾出发，主线是微观社会影响如何形成群体共识。四问依次是意见演化、网络、身份、论据。身份专题已认可来源选择性未进一步形成稳定的身份群体分化。请和我一起判断：小世界网络是否为全局少数意见提供局部维持条件？区分相邻、展示、退出与后续保持；结合两对网络、十种子退休主批、初始社群差异和反例，解释为什么局部相似没有累积为宏观极化。提出主文取舍，勿预设最终结论。下一轮独立讨论 RQ4，随后整合 Piao 等文献、理论贡献、论文和汇报。不要自动重跑、扩样或发布。
+> 请接续 BNU-CCR/Agent-EX 第四轮 RQ4 讨论。核对 main，先读[专题报告](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-semantic-reason-analysis/README.md)、[一页提要](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md)、[与 Piao 对话](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-semantic-reason-analysis/piao_dialogue.md)和[研究进展](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/2026-12-10-analysis-status.md)。身份与网络已讨论收口。请区分原 36 对与新增 240 对、规则对应与严格采纳、展示与接续、档位构成与理由集中。讨论：历史重现使真实展示优势缩小意味着什么？内移时加入反向考虑，能否说明为何集中不必伴随共同理由？保留两种子、识别覆盖和未回收的人工复核边界。论文结论由负责人决定，随后做文献对话及全文总结。不要自动启动实验或发布。
 
-**本地补核**：按[证据页](../../reports/2026-12-27-network-structure-analysis/evidence.md)执行公开复核。原始资料另需受控目录；不向网页 GPT 提供原始回答、盲卡或事件索引。
+**本地补核**：按[证据页](../../reports/2026-12-27-semantic-reason-analysis/evidence.md)执行公开复核。原始资料另需受控目录；不向网页 GPT 提供原始回答、盲卡或事件索引。
 
 ## 第一次接手：先读这几页
 

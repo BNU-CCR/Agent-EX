@@ -1,0 +1,17 @@
+task,unit,observed,boundary
+P0-1,legacy_cards,72,all archived unit quotes checked in both codings
+P0-1,audited_claims,39,14 polarity unresolved
+P0-2,old_new_cards,13,connectors are not verified integration
+P0-2,C4_cards,8,2 overlap old-new
+P0-3,public_records,1500,upstream author selection unresolved
+P0-3,updates,2160000,restricted grammar only
+P0-4,original_displays,22,42 claim-event readings
+P0-4,next_displays,4,8 claim-event readings
+P0-4,unpublished_cards,18,8 right censored
+P0-5,blind_cards_per_packet,170,independent human results pending
+P1-1,legacy_candidates,60,37 eligible events
+P1-1,new_candidates,338,230 eligible events
+P1-2,private_states,144000,limited semantic coverage
+P1-3,new_pairs,240,matched not prevalence sample
+P1-4,eligible_events,480,9576 global background sets
+P1-4,neighbor_events,12,109 neighbor alternatives

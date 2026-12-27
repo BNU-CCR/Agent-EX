@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="512" viewBox="0 0 1050 512">
+<rect width="1050" height="512" fill="#f7f8fa"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183043">
+<text x="36" y="47" font-size="29" font-weight="700">展示之后，同一命题还会进入下一份理由吗？</text>
+<text x="36" y="82" font-size="18" font-weight="400">原 7 帖 · 每格为一项命题在一个接收事件中的判读，非独立样本。跨社群行是后续展示的子集。</text>
+<rect x="36" y="111" width="17" height="17" fill="#00796d"/>
+<text x="61" y="127" font-size="18" font-weight="400">新出现</text>
+<rect x="194" y="111" width="17" height="17" fill="#54739b"/>
+<text x="219" y="127" font-size="18" font-weight="400">此前已有</text>
+<rect x="352" y="111" width="17" height="17" fill="#b17a27"/>
+<text x="377" y="127" font-size="18" font-weight="400">回应</text>
+<rect x="510" y="111" width="17" height="17" fill="#b84949"/>
+<text x="535" y="127" font-size="18" font-weight="400">反驳</text>
+<rect x="668" y="111" width="17" height="17" fill="#c5acdd"/>
+<text x="693" y="127" font-size="18" font-weight="400">待核</text>
+<rect x="826" y="111" width="17" height="17" fill="#d5dde4"/>
+<text x="851" y="127" font-size="18" font-weight="400">未检出</text>
+<text x="36" y="183" font-size="19" font-weight="600">首接</text>
+<text x="172" y="183" font-size="18" font-weight="400">7 槽</text>
+<rect x="254" y="163" width="18" height="26" rx="3" fill="#00796d"/>
+<rect x="275" y="163" width="18" height="26" rx="3" fill="#00796d"/>
+<rect x="296" y="163" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="317" y="163" width="18" height="26" rx="3" fill="#c5acdd"/>
+<rect x="338" y="163" width="18" height="26" rx="3" fill="#c5acdd"/>
+<rect x="359" y="163" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="380" y="163" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="401" y="163" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="422" y="163" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="443" y="163" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="464" y="163" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="485" y="163" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="506" y="163" width="18" height="26" rx="3" fill="#d5dde4"/>
+<text x="911" y="183" font-size="18" font-weight="600">2/13 新</text>
+<text x="36" y="237" font-size="19" font-weight="600">后续</text>
+<text x="172" y="237" font-size="18" font-weight="400">15 槽</text>
+<rect x="254" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="275" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="296" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="317" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="338" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="359" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="380" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="401" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="422" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="443" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="464" y="217" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="485" y="217" width="18" height="26" rx="3" fill="#b17a27"/>
+<rect x="506" y="217" width="18" height="26" rx="3" fill="#c5acdd"/>
+<rect x="527" y="217" width="18" height="26" rx="3" fill="#c5acdd"/>
+<rect x="548" y="217" width="18" height="26" rx="3" fill="#c5acdd"/>
+<rect x="569" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="590" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="611" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="632" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="653" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="674" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="695" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="716" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="737" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="758" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="779" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="800" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="821" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="842" y="217" width="18" height="26" rx="3" fill="#d5dde4"/>
+<text x="911" y="237" font-size="18" font-weight="600">0/29 新</text>
+<text x="36" y="291" font-size="19" font-weight="600">其中跨社群</text>
+<text x="172" y="291" font-size="18" font-weight="400">3 槽</text>
+<rect x="254" y="271" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="275" y="271" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="296" y="271" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="317" y="271" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="338" y="271" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="359" y="271" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="380" y="271" width="18" height="26" rx="3" fill="#d5dde4"/>
+<text x="911" y="291" font-size="18" font-weight="600">0/7 新</text>
+<text x="36" y="345" font-size="19" font-weight="600">下一跳</text>
+<text x="172" y="345" font-size="18" font-weight="400">4 槽</text>
+<rect x="254" y="325" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="275" y="325" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="296" y="325" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="317" y="325" width="18" height="26" rx="3" fill="#54739b"/>
+<rect x="338" y="325" width="18" height="26" rx="3" fill="#c5acdd"/>
+<rect x="359" y="325" width="18" height="26" rx="3" fill="#c5acdd"/>
+<rect x="380" y="325" width="18" height="26" rx="3" fill="#d5dde4"/>
+<rect x="401" y="325" width="18" height="26" rx="3" fill="#d5dde4"/>
+<text x="911" y="345" font-size="18" font-weight="600">0/8 新</text>
+<text x="36" y="401" font-size="19" font-weight="600">首接新出现的 2 项集中在 1 次事件；当次再发 2 项。下一跳与原 7 帖分开计。</text>
+<text x="36" y="445" font-size="18" font-weight="400">另有 18 卡当次未发布：10 卡后有发布机会，其中 8 卡检出至少一项；8 卡至 R60 截尾。</text>
+<text x="36" y="480" font-size="16" font-weight="400">RD1 离线规则 · 未检出不排除转述，后理由新增也不能证明具体来源的因果作用。</text>
+</g></svg>

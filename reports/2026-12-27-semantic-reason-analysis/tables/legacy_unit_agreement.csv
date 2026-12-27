@@ -1,0 +1,13 @@
+indicator,scope,n,both,a_only,b_only,neither,positive,agreement,kappa
+coexist,all,72,19,8,1,44,0.80851064,0.875,0.71875
+coexist,held,13,13,0,0,0,1,1,
+connector,all,72,6,1,0,65,0.92307692,0.98611111,0.91549296
+connector,held,13,6,0,0,7,1,1,1
+new_argument,all,72,32,6,1,33,0.90140845,0.90277778,0.80645161
+new_argument,held,13,13,0,0,0,1,1,
+retained,all,72,25,1,5,41,0.89285714,0.91666667,0.82524272
+retained,held,13,1,0,0,12,1,1,
+paraphrased,all,72,21,7,1,43,0.84,0.88888889,0.75675676
+paraphrased,held,13,5,1,0,7,0.90909091,0.92307692,0.84337349
+reweighted,all,72,9,3,1,59,0.81818182,0.94444444,0.78571429
+reweighted,held,13,6,0,1,6,0.92307692,0.92307692,0.84705882
