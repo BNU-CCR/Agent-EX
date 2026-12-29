@@ -1,0 +1,9 @@
+path,cards,strict,claims,hit,recovered,missed,rule_only,negative_both,source_slot,linked,rule_only_nonassert,rule_only_split
+all,72,25,39,14,11,14,3,44,8,8,0,3
+cross_equal,4,3,5,2,2,1,0,1,1,1,0,0
+cross_in,4,4,4,2,2,2,0,0,0,0,0,0
+from_mid,9,8,15,7,6,2,1,0,6,6,0,1
+in,13,8,13,1,0,8,1,4,0,0,0,1
+out,2,1,1,0,0,1,0,1,0,0,0,0
+stay,36,0,0,1,0,0,1,35,0,0,0,1
+to_mid,4,1,1,1,1,0,0,3,1,1,0,0

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="766" viewBox="0 0 1120 766">
+<title>06    旧支持是否还在？新增反向考虑与展示有多大对应？</title><desc>左：有旧同向支持码的全部更新。右：有合法全网背景的有帖更新，扣历史后运行等权。</desc>
+<rect width="100%" height="100%" fill="#FAFBFA"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="40" y="50" font-size="29" fill="#143146" text-anchor="start" font-weight="700">06    旧支持是否还在？新增反向考虑与展示有多大对应？</text>
+<text x="40" y="87" font-size="18" fill="#506679" text-anchor="start" font-weight="400">左：有旧同向支持码的全部更新。右：有合法全网背景的有帖更新，扣历史后运行等权。</text>
+<text x="40" y="146" font-size="17" fill="#506679" text-anchor="start" font-weight="600">路径</text>
+<text x="241" y="146" font-size="17" fill="#506679" text-anchor="end" font-weight="600">有旧支持</text>
+<text x="450" y="146" font-size="17" fill="#506679" text-anchor="end" font-weight="600">保留 %</text>
+<text x="586" y="146" font-size="17" fill="#506679" text-anchor="end" font-weight="600">有对照</text>
+<text x="685" y="146" font-size="17" fill="#506679" text-anchor="end" font-weight="600">运行</text>
+<text x="800" y="146" font-size="17" fill="#506679" text-anchor="end" font-weight="600">真实 %</text>
+<text x="932" y="146" font-size="17" fill="#506679" text-anchor="end" font-weight="600">背景 %</text>
+<text x="1065" y="146" font-size="17" fill="#506679" text-anchor="end" font-weight="600">差 / 点</text>
+<line x1="40" y1="159" x2="1070" y2="159" stroke="#D3DFE3" stroke-width="2"/>
+<text x="40" y="204" font-size="19" fill="#143146" text-anchor="start" font-weight="400">维持</text>
+<line x1="263" y1="198" x2="377.05780828368074" y2="198" stroke="#006F70" stroke-width="9"/>
+<text x="241" y="204" font-size="19" fill="#143146" text-anchor="end" font-weight="400">552,170</text>
+<text x="450" y="204" font-size="19" fill="#143146" text-anchor="end" font-weight="400">98.3</text>
+<text x="586" y="204" font-size="19" fill="#143146" text-anchor="end" font-weight="400">19,852</text>
+<text x="685" y="204" font-size="19" fill="#143146" text-anchor="end" font-weight="400">48</text>
+<text x="800" y="204" font-size="19" fill="#143146" text-anchor="end" font-weight="400">0.67</text>
+<text x="932" y="204" font-size="19" fill="#143146" text-anchor="end" font-weight="400">0.33</text>
+<text x="1065" y="204" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">+0.34</text>
+<text x="40" y="263" font-size="19" fill="#143146" text-anchor="start" font-weight="400">原侧缓和</text>
+<line x1="263" y1="257" x2="343.8745367919534" y2="257" stroke="#006F70" stroke-width="9"/>
+<text x="241" y="263" font-size="19" fill="#143146" text-anchor="end" font-weight="400">5,667</text>
+<text x="450" y="263" font-size="19" fill="#143146" text-anchor="end" font-weight="400">69.7</text>
+<text x="586" y="263" font-size="19" fill="#143146" text-anchor="end" font-weight="400">12,546</text>
+<text x="685" y="263" font-size="19" fill="#143146" text-anchor="end" font-weight="400">48</text>
+<text x="800" y="263" font-size="19" fill="#143146" text-anchor="end" font-weight="400">5.04</text>
+<text x="932" y="263" font-size="19" fill="#143146" text-anchor="end" font-weight="400">2.59</text>
+<text x="1065" y="263" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">+2.44</text>
+<text x="40" y="322" font-size="19" fill="#143146" text-anchor="start" font-weight="400">转中</text>
+<line x1="263" y1="316" x2="303.67532467532465" y2="316" stroke="#006F70" stroke-width="9"/>
+<text x="241" y="322" font-size="19" fill="#143146" text-anchor="end" font-weight="400">2,464</text>
+<text x="450" y="322" font-size="19" fill="#143146" text-anchor="end" font-weight="400">35.1</text>
+<text x="586" y="322" font-size="19" fill="#143146" text-anchor="end" font-weight="400">5,580</text>
+<text x="685" y="322" font-size="19" fill="#143146" text-anchor="end" font-weight="400">48</text>
+<text x="800" y="322" font-size="19" fill="#143146" text-anchor="end" font-weight="400">3.55</text>
+<text x="932" y="322" font-size="19" fill="#143146" text-anchor="end" font-weight="400">1.60</text>
+<text x="1065" y="322" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">+1.95</text>
+<text x="40" y="381" font-size="19" fill="#143146" text-anchor="start" font-weight="400">原侧强化</text>
+<line x1="263" y1="375" x2="357.15985790408524" y2="375" stroke="#006F70" stroke-width="9"/>
+<text x="241" y="381" font-size="19" fill="#143146" text-anchor="end" font-weight="400">1,689</text>
+<text x="450" y="381" font-size="19" fill="#143146" text-anchor="end" font-weight="400">81.2</text>
+<text x="586" y="381" font-size="19" fill="#143146" text-anchor="end" font-weight="400">3,165</text>
+<text x="685" y="381" font-size="19" fill="#143146" text-anchor="end" font-weight="400">48</text>
+<text x="800" y="381" font-size="19" fill="#143146" text-anchor="end" font-weight="400">0.16</text>
+<text x="932" y="381" font-size="19" fill="#143146" text-anchor="end" font-weight="400">0.04</text>
+<text x="1065" y="381" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">+0.12</text>
+<text x="40" y="440" font-size="19" fill="#143146" text-anchor="start" font-weight="400">跨侧内移</text>
+<line x1="263" y1="434" x2="293.99072356215214" y2="434" stroke="#006F70" stroke-width="9"/>
+<text x="241" y="440" font-size="19" fill="#143146" text-anchor="end" font-weight="400">539</text>
+<text x="450" y="440" font-size="19" fill="#143146" text-anchor="end" font-weight="400">26.7</text>
+<text x="586" y="440" font-size="19" fill="#143146" text-anchor="end" font-weight="400">986</text>
+<text x="685" y="440" font-size="19" fill="#143146" text-anchor="end" font-weight="400">35</text>
+<text x="800" y="440" font-size="19" fill="#143146" text-anchor="end" font-weight="400">12.41</text>
+<text x="932" y="440" font-size="19" fill="#143146" text-anchor="end" font-weight="400">4.63</text>
+<text x="1065" y="440" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">+7.77</text>
+<text x="40" y="499" font-size="19" fill="#143146" text-anchor="start" font-weight="400">跨侧等距</text>
+<line x1="263" y1="493" x2="301.3829787234042" y2="493" stroke="#006F70" stroke-width="9"/>
+<text x="241" y="499" font-size="19" fill="#143146" text-anchor="end" font-weight="400">1,363</text>
+<text x="450" y="499" font-size="19" fill="#143146" text-anchor="end" font-weight="400">33.1</text>
+<text x="586" y="499" font-size="19" fill="#143146" text-anchor="end" font-weight="400">2,701</text>
+<text x="685" y="499" font-size="19" fill="#143146" text-anchor="end" font-weight="400">46</text>
+<text x="800" y="499" font-size="19" fill="#143146" text-anchor="end" font-weight="400">9.33</text>
+<text x="932" y="499" font-size="19" fill="#143146" text-anchor="end" font-weight="400">2.87</text>
+<text x="1065" y="499" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">+6.46</text>
+<text x="40" y="558" font-size="19" fill="#143146" text-anchor="start" font-weight="400">跨侧外移 *</text>
+<line x1="263" y1="552" x2="263.0" y2="552" stroke="#006F70" stroke-width="9"/>
+<text x="241" y="558" font-size="19" fill="#143146" text-anchor="end" font-weight="400">2</text>
+<text x="450" y="558" font-size="19" fill="#143146" text-anchor="end" font-weight="400">0.0</text>
+<text x="586" y="558" font-size="19" fill="#143146" text-anchor="end" font-weight="400">4</text>
+<text x="685" y="558" font-size="19" fill="#143146" text-anchor="end" font-weight="400">3</text>
+<text x="800" y="558" font-size="19" fill="#143146" text-anchor="end" font-weight="400">0.00</text>
+<text x="932" y="558" font-size="19" fill="#143146" text-anchor="end" font-weight="400">0.00</text>
+<text x="1065" y="558" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">+0.00</text>
+<text x="40" y="617" font-size="19" fill="#143146" text-anchor="start" font-weight="400">从中点离开</text>
+<text x="241" y="617" font-size="18" fill="#506679" text-anchor="start" font-weight="400">无原侧参照，不作方向判读</text>
+<line x1="40" y1="647" x2="1070" y2="647" stroke="#D3DFE3" stroke-width="2"/>
+<text x="40" y="688" font-size="18" fill="#506679" text-anchor="start" font-weight="400">* 跨侧外移仅 4 次。右栏维持为分层设计加权，改档全取。两栏的分母不同，不能相乘。</text>
+<text x="40" y="724" font-size="17" fill="#506679" text-anchor="start" font-weight="400">v1 的码对应不等于采纳。先逐事件平均背景，再在运行内求均值，最后运行等权。差按未舍入值计算。</text>
+</g></svg>

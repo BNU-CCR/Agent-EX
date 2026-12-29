@@ -19,6 +19,7 @@ Agent-EX 研究大语言模型智能体在多轮讨论中如何更新私人意�
 ## 当前研究
 
 - **12 月 30 日汇报**　[写作交接](docs/research/AGENT_HANDOFF.md) · [补充发现与汇报框架](reports/2026-12-29-report-brief/README.md) · [第八轮本地任务书](reports/2026-12-29-report-brief/ROUND8_CODEX.md)
+- **第八轮实算｜信息接触与论据重构**　[两问与三图](reports/2026-12-29-exposure-argument-validation/README.md) · [一页结论](reports/2026-12-29-exposure-argument-validation/KEY_FINDINGS.md) · [复核与数据字典](reports/2026-12-29-exposure-argument-validation/evidence.md)。离线计算已完成，人工验证待回收。
 - **第七轮实算｜保留立场方向时，分歧怎样缩小？**　[三问与图 4–6](reports/2026-12-29-social-influence-analysis/README.md) · [一页提要](reports/2026-12-29-social-influence-analysis/KEY_FINDINGS.md) · [复核与字典](reports/2026-12-29-social-influence-analysis/evidence.md) · [讨论原稿](reports/2026-12-29-social-influence/README.md)。
 - **第五轮综合｜选择性社会影响何以形成群体共识？——大语言模型智能体意见演化的多智能体实验**　[综合稿与复算](reports/2026-12-28-research-synthesis/README.md)
 - **第四轮已讨论｜立场与理由是否一起趋同**　[报告](reports/2026-12-27-semantic-reason-analysis/README.md) · [提要](reports/2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md) · [实际与虚拟展示](reports/2026-12-27-semantic-reason-analysis/placebo.md)。新增理由与实际接触有额外对应；不能从立场收窄直接推出共享论证基础。

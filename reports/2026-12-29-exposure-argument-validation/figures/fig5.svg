@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="930" viewBox="0 0 1120 930">
+<title>05    起点与距离限制能改变两侧同现的比较结果</title><desc>T 减 O 的原侧缓和次数差，每千次机会。横线从零出发；右侧为两侧同现更多。</desc>
+<rect width="100%" height="100%" fill="#FAFBFA"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="40" y="50" font-size="29" fill="#143146" text-anchor="start" font-weight="700">05    起点与距离限制能改变两侧同现的比较结果</text>
+<text x="40" y="87" font-size="18" fill="#506679" text-anchor="start" font-weight="400">T 减 O 的原侧缓和次数差，每千次机会。横线从零出发；右侧为两侧同现更多。</text>
+<text x="40" y="139" font-size="17" fill="#506679" text-anchor="start" font-weight="600">比较范围</text>
+<text x="375" y="139" font-size="17" fill="#506679" text-anchor="end" font-weight="600">T / O 权重</text>
+<text x="765" y="139" font-size="17" fill="#506679" text-anchor="end" font-weight="600">差值 / 千次</text>
+<text x="1060" y="139" font-size="17" fill="#506679" text-anchor="end" font-weight="600">改档中比例差 / 点</text>
+<line x1="40" y1="152" x2="1070" y2="152" stroke="#D3DFE3" stroke-width="2"/>
+<line x1="565" y1="155" x2="565" y2="585" stroke="#D3DFE3" stroke-width="2"/>
+<text x="40" y="193" font-size="18" fill="#143146" text-anchor="start" font-weight="400">全部合格</text>
+<text x="375" y="193" font-size="18" fill="#506679" text-anchor="end" font-weight="400">12628 / 4165</text>
+<line x1="565" y1="187" x2="560.8469720482423" y2="187" stroke="#B34321" stroke-width="6"/>
+<circle cx="560.8469720482423" cy="187" r="6" fill="#B34321"/>
+<text x="765" y="193" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">−5.13</text>
+<text x="1060" y="193" font-size="19" fill="#143146" text-anchor="end" font-weight="400">+28.87</text>
+<text x="40" y="240" font-size="18" fill="#143146" text-anchor="start" font-weight="400">共同层原数</text>
+<text x="375" y="240" font-size="18" fill="#506679" text-anchor="end" font-weight="400">9038 / 2172</text>
+<line x1="565" y1="234" x2="553.738955472196" y2="234" stroke="#B34321" stroke-width="6"/>
+<circle cx="553.738955472196" cy="234" r="6" fill="#B34321"/>
+<text x="765" y="240" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">−13.90</text>
+<text x="1060" y="240" font-size="19" fill="#143146" text-anchor="end" font-weight="400">+28.91</text>
+<text x="40" y="287" font-size="18" fill="#143146" text-anchor="start" font-weight="400">主匹配</text>
+<text x="375" y="287" font-size="18" fill="#506679" text-anchor="end" font-weight="400">1973 / 1973</text>
+<line x1="565" y1="281" x2="562.1422802339167" y2="281" stroke="#B34321" stroke-width="6"/>
+<circle cx="562.1422802339167" cy="281" r="6" fill="#B34321"/>
+<text x="765" y="287" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">−3.53</text>
+<text x="1060" y="287" font-size="19" fill="#143146" text-anchor="end" font-weight="400">+28.06</text>
+<text x="40" y="334" font-size="18" fill="#143146" text-anchor="start" font-weight="400">其中：起点 2</text>
+<text x="375" y="334" font-size="18" fill="#506679" text-anchor="end" font-weight="400">1122 / 1122</text>
+<line x1="565" y1="328" x2="635.521535894572" y2="328" stroke="#006F70" stroke-width="6"/>
+<circle cx="635.521535894572" cy="328" r="6" fill="#006F70"/>
+<text x="765" y="334" font-size="19" fill="#006F70" text-anchor="end" font-weight="600">+87.06</text>
+<text x="1060" y="334" font-size="19" fill="#143146" text-anchor="end" font-weight="400">+17.54</text>
+<text x="40" y="381" font-size="18" fill="#143146" text-anchor="start" font-weight="400">其中：起点 6</text>
+<text x="375" y="381" font-size="18" fill="#506679" text-anchor="end" font-weight="400">851 / 851</text>
+<line x1="565" y1="375" x2="465.39548252386" y2="375" stroke="#B34321" stroke-width="6"/>
+<circle cx="465.39548252386" cy="375" r="6" fill="#B34321"/>
+<text x="765" y="381" font-size="19" fill="#B34321" text-anchor="end" font-weight="600">−122.97</text>
+<text x="1060" y="381" font-size="19" fill="#143146" text-anchor="end" font-weight="400">+31.33</text>
+<text x="40" y="428" font-size="18" fill="#143146" text-anchor="start" font-weight="400">精确对齐带符号位置</text>
+<text x="375" y="428" font-size="18" fill="#506679" text-anchor="end" font-weight="400">209 / 209</text>
+<line x1="565" y1="422" x2="637.279904306248" y2="422" stroke="#006F70" stroke-width="6"/>
+<circle cx="637.279904306248" cy="422" r="6" fill="#006F70"/>
+<text x="765" y="428" font-size="19" fill="#006F70" text-anchor="end" font-weight="600">+89.23</text>
+<text x="1060" y="428" font-size="19" fill="#143146" text-anchor="end" font-weight="400">+37.25</text>
+<text x="40" y="475" font-size="18" fill="#143146" text-anchor="start" font-weight="400">半档位置窗</text>
+<text x="375" y="475" font-size="18" fill="#506679" text-anchor="end" font-weight="400">278 / 278</text>
+<line x1="565" y1="469" x2="600.061151079106" y2="469" stroke="#006F70" stroke-width="6"/>
+<circle cx="600.061151079106" cy="469" r="6" fill="#006F70"/>
+<text x="765" y="475" font-size="19" fill="#006F70" text-anchor="end" font-weight="600">+43.29</text>
+<text x="1060" y="475" font-size="19" fill="#143146" text-anchor="end" font-weight="400">+30.84</text>
+<text x="40" y="522" font-size="18" fill="#143146" text-anchor="start" font-weight="400">仅两帖</text>
+<text x="375" y="522" font-size="18" fill="#506679" text-anchor="end" font-weight="400">594 / 594</text>
+<line x1="565" y1="516" x2="584.363047313554" y2="516" stroke="#006F70" stroke-width="6"/>
+<circle cx="584.363047313554" cy="516" r="6" fill="#006F70"/>
+<text x="765" y="522" font-size="19" fill="#006F70" text-anchor="end" font-weight="600">+23.90</text>
+<text x="1060" y="522" font-size="19" fill="#143146" text-anchor="end" font-weight="400">+23.10</text>
+<text x="40" y="569" font-size="18" fill="#143146" text-anchor="start" font-weight="400">同作者跨侧（稀少）</text>
+<text x="375" y="569" font-size="18" fill="#506679" text-anchor="end" font-weight="400">82 / 82</text>
+<line x1="565" y1="563" x2="686.23329871312" y2="563" stroke="#006F70" stroke-width="6"/>
+<circle cx="686.23329871312" cy="563" r="6" fill="#006F70"/>
+<text x="765" y="569" font-size="19" fill="#006F70" text-anchor="end" font-weight="600">+149.67</text>
+<text x="1060" y="569" font-size="19" fill="#143146" text-anchor="end" font-weight="400">+23.12</text>
+<line x1="40" y1="600" x2="1070" y2="600" stroke="#D3DFE3" stroke-width="2"/>
+<text x="40" y="642" font-size="21" fill="#143146" text-anchor="start" font-weight="600">展示均值离起点多远？  2 / 6 档，2–4 帖，按绝对距离画点</text>
+<text x="40" y="693" font-size="20" fill="#143146" text-anchor="start" font-weight="400">M</text>
+<line x1="132" y1="686" x2="992" y2="686" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="304.0" cy="686" r="6" fill="#006F70"/>
+<text x="40" y="744" font-size="20" fill="#143146" text-anchor="start" font-weight="400">T</text>
+<line x1="132" y1="737" x2="992" y2="737" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="132.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="175.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="189.33333333333334" cy="737" r="6" fill="#006F70"/>
+<circle cx="218.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="246.66666666666669" cy="737" r="6" fill="#006F70"/>
+<circle cx="261.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="304.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="347.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="361.33333333333337" cy="737" r="6" fill="#006F70"/>
+<circle cx="390.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="418.6666666666667" cy="737" r="6" fill="#006F70"/>
+<circle cx="433.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="476.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="519.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="533.3333333333333" cy="737" r="6" fill="#006F70"/>
+<circle cx="562.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="590.6666666666667" cy="737" r="6" fill="#006F70"/>
+<circle cx="605.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="648.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="691.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="705.3333333333334" cy="737" r="6" fill="#006F70"/>
+<circle cx="734.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="762.6666666666666" cy="737" r="6" fill="#006F70"/>
+<circle cx="777.0" cy="737" r="6" fill="#006F70"/>
+<circle cx="820.0" cy="737" r="6" fill="#006F70"/>
+<text x="40" y="795" font-size="20" fill="#143146" text-anchor="start" font-weight="400">O</text>
+<line x1="132" y1="788" x2="992" y2="788" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="648.0" cy="788" r="6" fill="#006F70"/>
+<circle cx="691.0" cy="788" r="6" fill="#006F70"/>
+<circle cx="705.3333333333334" cy="788" r="6" fill="#006F70"/>
+<circle cx="734.0" cy="788" r="6" fill="#006F70"/>
+<circle cx="762.6666666666666" cy="788" r="6" fill="#006F70"/>
+<circle cx="777.0" cy="788" r="6" fill="#006F70"/>
+<circle cx="820.0" cy="788" r="6" fill="#006F70"/>
+<circle cx="863.0" cy="788" r="6" fill="#006F70"/>
+<circle cx="877.3333333333334" cy="788" r="6" fill="#006F70"/>
+<circle cx="906.0" cy="788" r="6" fill="#006F70"/>
+<circle cx="934.6666666666666" cy="788" r="6" fill="#006F70"/>
+<circle cx="949.0" cy="788" r="6" fill="#006F70"/>
+<circle cx="992.0" cy="788" r="6" fill="#006F70"/>
+<text x="132" y="836" font-size="17" fill="#506679" text-anchor="middle" font-weight="400">0</text>
+<text x="304" y="836" font-size="17" fill="#506679" text-anchor="middle" font-weight="400">1</text>
+<text x="476" y="836" font-size="17" fill="#506679" text-anchor="middle" font-weight="400">2</text>
+<text x="648" y="836" font-size="17" fill="#506679" text-anchor="middle" font-weight="400">3</text>
+<text x="820" y="836" font-size="17" fill="#506679" text-anchor="middle" font-weight="400">4</text>
+<text x="992" y="836" font-size="17" fill="#506679" text-anchor="middle" font-weight="400">5</text>
+<text x="40" y="887" font-size="17" fill="#506679" text-anchor="start" font-weight="400">绿点有记录，灰点仅理论可行。O 与 M 等距支持为零；有距离交集也未必在同一运行、同层出现。</text>
+</g></svg>

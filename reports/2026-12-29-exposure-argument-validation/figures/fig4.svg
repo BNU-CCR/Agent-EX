@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="695" viewBox="0 0 1120 695">
+<title>04    改档机会与改档去向给出不同答案</title><desc>起点 2 或 6，至少两帖。每个区块只比较同一组共同层，柱长表示每千次接触的次数。</desc>
+<rect width="100%" height="100%" fill="#FAFBFA"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="40" y="50" font-size="29" fill="#143146" text-anchor="start" font-weight="700">04    改档机会与改档去向给出不同答案</text>
+<text x="40" y="87" font-size="18" fill="#506679" text-anchor="start" font-weight="400">起点 2 或 6，至少两帖。每个区块只比较同一组共同层，柱长表示每千次接触的次数。</text>
+<text x="40" y="142" font-size="17" fill="#506679" text-anchor="start" font-weight="600">两类主比较  ·  各 1,973</text>
+<text x="633" y="142" font-size="17" fill="#506679" text-anchor="end" font-weight="600">改档 / 千次</text>
+<text x="832" y="142" font-size="17" fill="#506679" text-anchor="end" font-weight="600">原侧缓和 / 千次</text>
+<text x="1070" y="142" font-size="17" fill="#506679" text-anchor="end" font-weight="600">改档中原侧缓和 %</text>
+<line x1="40" y1="155" x2="1070" y2="155" stroke="#D3DFE3" stroke-width="2"/>
+<text x="40" y="203" font-size="20" fill="#143146" text-anchor="start" font-weight="400">T   两侧同现</text>
+<line x1="235" y1="189" x2="426.63050560600004" y2="189" stroke="#B34321" stroke-width="10"/>
+<line x1="235" y1="205" x2="415.302681335" y2="205" stroke="#006F70" stroke-width="10"/>
+<text x="633" y="203" font-size="21" fill="#B34321" text-anchor="end" font-weight="600">191.63</text>
+<text x="832" y="203" font-size="21" fill="#006F70" text-anchor="end" font-weight="600">180.30</text>
+<text x="1070" y="203" font-size="21" fill="#143146" text-anchor="end" font-weight="600">94.09</text>
+<text x="40" y="268" font-size="20" fill="#143146" text-anchor="start" font-weight="400">O   仅见异侧</text>
+<line x1="235" y1="254" x2="513.395426165" y2="254" stroke="#B34321" stroke-width="10"/>
+<line x1="235" y1="270" x2="418.830730429" y2="270" stroke="#006F70" stroke-width="10"/>
+<text x="633" y="268" font-size="21" fill="#B34321" text-anchor="end" font-weight="600">278.40</text>
+<text x="832" y="268" font-size="21" fill="#006F70" text-anchor="end" font-weight="600">183.83</text>
+<text x="1070" y="268" font-size="21" fill="#143146" text-anchor="end" font-weight="600">66.03</text>
+<text x="40" y="374" font-size="17" fill="#506679" text-anchor="start" font-weight="600">三类共同支持  ·  各 636</text>
+<text x="633" y="374" font-size="17" fill="#506679" text-anchor="end" font-weight="600">改档 / 千次</text>
+<text x="832" y="374" font-size="17" fill="#506679" text-anchor="end" font-weight="600">原侧缓和 / 千次</text>
+<text x="1070" y="374" font-size="17" fill="#506679" text-anchor="end" font-weight="600">改档中原侧缓和 %</text>
+<line x1="40" y1="387" x2="1070" y2="387" stroke="#D3DFE3" stroke-width="2"/>
+<text x="40" y="435" font-size="20" fill="#143146" text-anchor="start" font-weight="400">T   两侧同现</text>
+<line x1="235" y1="421" x2="418.720942766" y2="421" stroke="#B34321" stroke-width="10"/>
+<line x1="235" y1="437" x2="407.086735416" y2="437" stroke="#006F70" stroke-width="10"/>
+<text x="633" y="435" font-size="21" fill="#B34321" text-anchor="end" font-weight="600">183.72</text>
+<text x="832" y="435" font-size="21" fill="#006F70" text-anchor="end" font-weight="600">172.09</text>
+<text x="1070" y="435" font-size="21" fill="#143146" text-anchor="end" font-weight="600">93.67</text>
+<text x="40" y="500" font-size="20" fill="#143146" text-anchor="start" font-weight="400">O   仅见异侧</text>
+<line x1="235" y1="486" x2="461.760198222" y2="486" stroke="#B34321" stroke-width="10"/>
+<line x1="235" y1="502" x2="375.840084531" y2="502" stroke="#006F70" stroke-width="10"/>
+<text x="633" y="500" font-size="21" fill="#B34321" text-anchor="end" font-weight="600">226.76</text>
+<text x="832" y="500" font-size="21" fill="#006F70" text-anchor="end" font-weight="600">140.84</text>
+<text x="1070" y="500" font-size="21" fill="#143146" text-anchor="end" font-weight="600">62.11</text>
+<text x="40" y="565" font-size="20" fill="#143146" text-anchor="start" font-weight="400">M   同侧较温和</text>
+<line x1="235" y1="551" x2="440.229211944" y2="551" stroke="#B34321" stroke-width="10"/>
+<line x1="235" y1="567" x2="440.229211944" y2="567" stroke="#006F70" stroke-width="10"/>
+<text x="633" y="565" font-size="21" fill="#B34321" text-anchor="end" font-weight="600">205.23</text>
+<text x="832" y="565" font-size="21" fill="#006F70" text-anchor="end" font-weight="600">205.23</text>
+<text x="1070" y="565" font-size="21" fill="#143146" text-anchor="end" font-weight="600">100.00</text>
+<line x1="40" y1="603" x2="1070" y2="603" stroke="#D3DFE3" stroke-width="2"/>
+<text x="40" y="645" font-size="18" fill="#506679" text-anchor="start" font-weight="400">M 中的 100% 只指发生改档者。三类共同支持仅 47 个运行，权重与上方不同。</text>
+</g></svg>
