@@ -2,13 +2,13 @@
 
 更新于 2026-12-29。先核对 `main`，以当前用户的要求为准。这里记录研究进度，不授予实验、发布或改动权限。无需假定能读取上一段聊天、此前附件或本地磁盘。
 
-## 现在从第六轮接续
+## 现在从第七轮接续
 
 **已选论文题目**　《选择性社会影响何以形成群体共识？——大语言模型智能体意见演化的多智能体实验》
 
-第一轮确定研究问题。第二轮群体身份、第三轮网络结构、第四轮语义理由均已讨论收口。第五轮完成理论整合并选定题目。**下一步先讨论研究发现的呈现顺序、主文与附录取舍、组会汇报和论文共用的图表。** 六图三表是建议方案，尚待负责人决定。不要假定汇报已经完成，也不要按历史日期恢复旧任务。
+第一轮确定研究问题。第二轮群体身份、第三轮网络结构、第四轮语义理由均已讨论收口。第五轮完成理论整合并选定题目。第六轮已认可结果章的整体顺序和六图三表思路。第七轮已复算两种更新路径与 Piao 图 3，新增解释及 P0 方案待讨论。未绘正式主图、未重放本地事件。
 
-1. 必读[第五轮综合稿](../../reports/2026-12-28-research-synthesis/README.md)。先看第一至五节的四个 RQ、核心发现、与 Piao 的对话及三项贡献，再看第六节的主图草案和附录复算。
+1. 先读[第七轮讨论与 P0](../../reports/2026-12-29-social-influence/README.md)、[图表分工](../../reports/2026-12-29-social-influence/FIGURES.md)和[复算说明](../../reports/2026-12-29-social-influence/CHECKS.md)。需要原始问题与理论框架再读[第五轮综合稿](../../reports/2026-12-28-research-synthesis/README.md)。早期图表草案以第六、七轮更新为准。
 2. 核对[当前进展](2026-12-10-analysis-status.md)与[报告索引](../../reports/README.md)。专题依据为[身份](../../reports/2026-12-27-social-identity-analysis/README.md)、[网络](../../reports/2026-12-27-network-structure-analysis/README.md)和[语义](../../reports/2026-12-27-semantic-reason-analysis/README.md)。旧稿中的“待讨论”沿用当时语境。
 3. 分清事实与待办。六格共同面板有 72 次运行、48 次社会运行、两枚共同图种子。保留 RQ4 独立位置。跨模型、跨议题的共同规律优先，配置差异与反例放附录，避免以型号审计组织全文。
 
@@ -16,11 +16,13 @@
 
 **最易混淆的数字**　有帖且改档的 28,689 次更新中，95.62% 向所见均值靠近。仅见异侧与两侧同现合计 167,340 次，占有帖更新的 25.73%，对应全部社会条件方差总收缩的 70.41% 和净下降的 81.95%。这是第五轮从[事件分类表](../../reports/2026-12-27-network-structure-analysis/tables/flow_direction.csv)复算的轨迹分解，不能当作移除相应帖子的因果效应。复算脚本随综合稿入库，独立主图和起始调整空间检查待做。
 
+**第七轮的关键区分**　原侧缓和（未到中点、未跨侧）占总收缩量 73.97%，48/48 次运行均过半。它与上述 70.41% 按不同维度分类，共同覆盖总收缩量的 44.38%–69.06% 是上下界。精确交集、对称机会和置换基准需本地核查。强化、朝目标移动、最终离目标更近和方差下降分别判断。Piao 图 3 五步窗口只做描述性对读。
+
 **语义边界**　旧 36 对严格机器审计和新 240 对固定规则对应分开。真实相对未见帖的命题对应率差为 +7.45 个百分点，扣除历史重现后 +2.24 点。两套 170 张的本地人工盲审包待回收，随机快照的语义效度待检验。不能把内容对应写成说服，也不将理由多样性写成既定结论。见[证据页](../../reports/2026-12-27-semantic-reason-analysis/evidence.md)。
 
 ### 新对话直接粘贴
 
-> 请接续 BNU-CCR/Agent-EX 第六轮。先读 [Agent 交接指南](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/AGENT_HANDOFF.md)、[第五轮综合稿](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-28-research-synthesis/README.md)和[进展记录](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/2026-12-10-analysis-status.md)。沿用已选题目，以跨模型、跨议题的共同发现为主线。直接讨论论文结果章和组会汇报的顺序，建议六张主图、三张表及附录取舍，逐项列出研究问题、结论、数据出处和分母。先讨论，不自动启动新实验。
+> 请接续 BNU-CCR/Agent-EX 第七轮。先读 [第七轮讨论](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-29-social-influence/README.md)、[第六轮图表](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-29-social-influence/FIGURES.md)和[进展记录](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/2026-12-10-analysis-status.md)。围绕保留原立场方向的缓和如何累积为共识，复核 Piao 的可比口径、交集限度与待补分析。先确认用户本次要讨论、准备本地 Codex 指令还是复核新结果，不自动启动仿真。
 
 ## 第一次接手：先读这几页
 
