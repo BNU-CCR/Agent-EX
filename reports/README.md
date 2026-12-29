@@ -4,7 +4,8 @@
 
 | 批次 | 建议入口 | 如何复现、有什么边界 |
 | --- | --- | --- |
-| 第七轮实算（2026-12-29） | [接触、移动、方差与理由](2026-12-29-social-influence-analysis/README.md) · [讨论提要](2026-12-29-social-influence-analysis/KEY_FINDINGS.md) | [复核与数据字典](2026-12-29-social-influence-analysis/evidence.md) · [Piao 与十种子](2026-12-29-social-influence-analysis/compare.md)；结果待研究者讨论 |
+| 汇报写作与第八轮安排（2026-12-29） | [第七轮后续讨论与补充发现](2026-12-29-report-brief/README.md) · [第八轮任务书](2026-12-29-report-brief/ROUND8_CODEX.md) | [聚合复算](2026-12-29-report-brief/check_brief.py) · 第八轮匹配与语义验证待回传 |
+| 第七轮实算（2026-12-29） | [接触、移动、方差与理由](2026-12-29-social-influence-analysis/README.md) · [讨论提要](2026-12-29-social-influence-analysis/KEY_FINDINGS.md) | [复核与数据字典](2026-12-29-social-influence-analysis/evidence.md) · [Piao 与十种子](2026-12-29-social-influence-analysis/compare.md) |
 | 第六、七轮（2026-12-29） | [微观趋近与宏观共识](2026-12-29-social-influence/README.md) · [六图三表](2026-12-29-social-influence/FIGURES.md) | [聚合表与 Piao 图 3 复算](2026-12-29-social-influence/CHECKS.md)，保留当时方案 |
 | 第五轮研究综合（2026-12-28） | [论文框架、四项发现与理论贡献](2026-12-28-research-synthesis/README.md) | 附录含九类情境、六组合和最小复算脚本。分清方差总收缩与净下降 |
 | 语义理由与共识（2026-12-27） | [专题](2026-12-27-semantic-reason-analysis/README.md) · [提要](2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md) · [Piao 对读](2026-12-27-semantic-reason-analysis/piao_dialogue.md) | RQ4：240 新匹配对、全量方向、传播与理由重合。[复核](2026-12-27-semantic-reason-analysis/evidence.md)。已讨论收口，人工效度待核 |

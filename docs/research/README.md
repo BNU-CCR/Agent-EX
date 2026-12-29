@@ -4,7 +4,8 @@
 
 | 想查什么 | 从哪里读 |
 | --- | --- |
-| 当前进度与第七轮接续 | [第七轮讨论](../../reports/2026-12-29-social-influence/README.md) · [图表分工](../../reports/2026-12-29-social-influence/FIGURES.md) · [第五轮综合稿](../../reports/2026-12-28-research-synthesis/README.md) · [进展](2026-12-10-analysis-status.md) · [交接提示](AGENT_HANDOFF.md) |
+| 12 月 30 日汇报与第八轮 | [写作交接](AGENT_HANDOFF.md) · [补充复算与框架](../../reports/2026-12-29-report-brief/README.md) · [第八轮任务书](../../reports/2026-12-29-report-brief/ROUND8_CODEX.md) |
+| 第七轮与前期材料 | [第七轮实算](../../reports/2026-12-29-social-influence-analysis/README.md) · [第七轮讨论](../../reports/2026-12-29-social-influence/README.md) · [图表分工](../../reports/2026-12-29-social-influence/FIGURES.md) · [第五轮综合稿](../../reports/2026-12-28-research-synthesis/README.md) · [进展](2026-12-10-analysis-status.md) · [交接提示](AGENT_HANDOFF.md) |
 | 第四轮语义专题（已讨论收口） | [报告](../../reports/2026-12-27-semantic-reason-analysis/README.md) · [提要](../../reports/2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md) · [证据](../../reports/2026-12-27-semantic-reason-analysis/evidence.md) · [新对话](AGENT_HANDOFF.md) |
 | 第三轮网络专题（已讨论收口） | [专题报告](../../reports/2026-12-27-network-structure-analysis/README.md) · [竞争解释](../../reports/2026-12-27-network-structure-analysis/competing_explanations.md) · [口径与复核](../../reports/2026-12-27-network-structure-analysis/evidence.md) · [新对话](AGENT_HANDOFF.md) |
 | 第二轮群体身份（已认可） | [专题报告](../../reports/2026-12-27-social-identity-analysis/README.md) · [竞争解释](../../reports/2026-12-27-social-identity-analysis/competing_explanations.md) · [四问与进度](2026-12-10-analysis-status.md) |
