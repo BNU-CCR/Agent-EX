@@ -1,6 +1,6 @@
 # Agent-EX｜研究进展与讨论记录
 
-更新于 2026-12-29。**第六轮已讨论，第七轮新增复算与解释待确认。** 先读[第七轮讨论稿](../../reports/2026-12-29-social-influence/README.md)、[第五轮综合稿](../../reports/2026-12-28-research-synthesis/README.md)和[新对话交接](AGENT_HANDOFF.md)。第四轮材料见[语义理由专题](../../reports/2026-12-27-semantic-reason-analysis/README.md)、[组会提要](../../reports/2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md)和[证据](../../reports/2026-12-27-semantic-reason-analysis/evidence.md)。此前[网络专题](../../reports/2026-12-27-network-structure-analysis/README.md)、[六格讨论稿](../../reports/2026-12-27-six-cell-review/README.md)与[12.12 研究综合](../../reports/2026-12-12-research-synthesis/README.md)保留。[新对话提示](AGENT_HANDOFF.md)
+更新于 2026-12-29。**第六轮已讨论，第七轮 P0/P1 已完成离线实算，本轮结果待研究者讨论。** 先读[第七轮报告](../../reports/2026-12-29-social-influence-analysis/README.md)与[提要](../../reports/2026-12-29-social-influence-analysis/KEY_FINDINGS.md)，再读[第七轮讨论稿](../../reports/2026-12-29-social-influence/README.md)、[第五轮综合稿](../../reports/2026-12-28-research-synthesis/README.md)和[新对话交接](AGENT_HANDOFF.md)。第四轮材料见[语义理由专题](../../reports/2026-12-27-semantic-reason-analysis/README.md)、[组会提要](../../reports/2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md)和[证据](../../reports/2026-12-27-semantic-reason-analysis/evidence.md)。此前[网络专题](../../reports/2026-12-27-network-structure-analysis/README.md)、[六格讨论稿](../../reports/2026-12-27-six-cell-review/README.md)与[12.12 研究综合](../../reports/2026-12-12-research-synthesis/README.md)保留。[新对话提示](AGENT_HANDOFF.md)
 
 ## 当前决策与工作边界
 
@@ -11,7 +11,8 @@
 - **第 4 轮：[语义理由](../../reports/2026-12-27-semantic-reason-analysis/README.md)已讨论收口，人工效度核验另列。** 新 240 对的真实展示比未见历史帖高 7.45 个百分点，排除历史重现后高 2.24 点。原 7 帖的两项明确新增集中在一次接收。全程立场收窄，固定档位构成后的理由趋同并不普遍。规则只覆盖部分主张，人工盲审未回收。未启动新仿真或改协议。原会议排期不驱动新工作。
 - **第 5 轮已完成（2026-12-28）。** 负责人选定题目《选择性社会影响何以形成群体共识？——大语言模型智能体意见演化的多智能体实验》。[研究综合稿](../../reports/2026-12-28-research-synthesis/README.md)归纳四项发现、三项贡献和 Piao 对照。首要解释是将改档概率与调整方向分开，按实际接触追踪变化如何累积。仅见异侧与两侧同现占有帖更新的 25.73%，对应方差总收缩的 70.41%、净下降的 81.95%。这是聚合数据复算，不是干预效应。
 - **第 6 轮已讨论。** 已认可研究发现按分布、接触、来源、微观累积、理由组织。[六图三表与附录](../../reports/2026-12-29-social-influence/FIGURES.md)为制作方案，图 4、5 为重点。
-- **第 7 轮讨论稿（2026-12-29）。** [趋近、强化和缓和](../../reports/2026-12-29-social-influence/README.md)及[脚本](../../reports/2026-12-29-social-influence/CHECKS.md)已复算。48 次运行都存在趋近且强化和趋近且原侧缓和的事件。原侧缓和占总收缩 73.97%，单列端点后剩余更新仍全部净收缩。与两类接触的交集占总收缩 44.38%–69.06%（界限）。待议本地事件交叉、可比机会及置换基准，人工语义效度核验另列。未新跑实验。
+- **第 7 轮讨论稿（2026-12-29）。** [趋近、强化和缓和](../../reports/2026-12-29-social-influence/README.md)及[脚本](../../reports/2026-12-29-social-influence/CHECKS.md)已复算。48 次运行都存在趋近且强化和趋近且原侧缓和的事件。原侧缓和占总收缩 73.97%，单列端点后剩余更新仍全部净收缩。与两类接触的交集占总收缩 44.38%–69.06%（界限）。以下实算替代区间估计，人工效度仍待回收。
+- **第 7 轮新增证据。** 交集占 G 的 49.74%，同时趋近占 49.65%（占 D 的 58.19%）；改档者实际趋近 95.62%，重配全池 59.15%，只重配改档者 86.79%。缓和样本新增反向码对应差 +2.50 点，扣历史后 0 点，规则漏检严重。[方法与复核](../../reports/2026-12-29-social-influence-analysis/evidence.md) · [语义](../../reports/2026-12-29-social-influence-analysis/semantic.md)。没有新增仿真或变更协议。
 
 ## 讨论顺序
 
@@ -23,7 +24,7 @@
 | 4 语义理由（已收口） | 哪些命题与实际展示对应？是否延续到下一跳和群体？ | [原卡与新样本](../../reports/2026-12-27-semantic-reason-analysis/argument_change.md)、[历史背景](../../reports/2026-12-27-semantic-reason-analysis/placebo.md)、[群体重合](../../reports/2026-12-27-semantic-reason-analysis/convergence.md)。保留规则漏检和替代解释 |
 | 5 文献对话与综合（已完成） | 如何用微观影响的累积解释宏观共识？ | [综合稿与复算](../../reports/2026-12-28-research-synthesis/README.md)，含 Piao Figure 3、S14、Note 8 及社会影响理论对话 |
 | 6 结果呈现（已讨论） | 四个问题如何连接？ | 结果章五节，六图三表，语义理由独立一节 |
-| 7 趋近与累积（讨论中） | 为什么同样靠近所见意见会有不同结果？ | 两种分解、量表端点、时间阶段、Piao 图 3、P0 分析次序 |
+| 7 趋近与累积（讨论中） | 为什么同样靠近所见意见会有不同结果？ | 交集实算、对称机会、重配、阶段累积、独立 RQ4 与 Piao 图 3 |
 
 **每轮收尾**记录日期、负责人已确认的判断、仍有异议的解释、材料链接及下一轮。分歧保留在表中，不能把建议写成已获批准的结论。原始语料与个案索引留在受控环境。
 

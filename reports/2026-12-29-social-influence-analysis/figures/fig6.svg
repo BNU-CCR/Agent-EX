@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="758" viewBox="0 0 1260 758">
+<title>图6　新增反向命题的真实与未见帖对应率</title>
+<rect width="1260" height="758" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="32" y="47" fill="#122c42" font-size="30" font-weight="700" text-anchor="start">图 6　原侧缓和时，扣除历史后未见新增反向命题的对应优势</text>
+<text x="32" y="87" fill="#475d70" font-size="19" font-weight="400" text-anchor="start">按有效运行等权，点位与数字为对应率（%）；括号为真实命中事件数。</text>
+<circle cx="903.000" cy="80" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<text x="919" y="87" fill="#006b75" font-size="19" font-weight="600" text-anchor="start">真实展示</text>
+<circle cx="1060.000" cy="80" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="1076" y="87" fill="#b74a1b" font-size="19" font-weight="600" text-anchor="start">历史未见帖</text>
+<text x="32" y="142" fill="#122c42" font-size="19" font-weight="600" text-anchor="start">更新路径</text>
+<text x="166" y="142" fill="#475d70" font-size="18" font-weight="400" text-anchor="start">事件 / 运行</text>
+<rect x="20" y="168" width="1215" height="116" fill="#ecf6f6"/>
+<text x="303" y="131" fill="#122c42" font-size="21" font-weight="600" text-anchor="start">前理由未出现</text>
+<path d="M 303 168 V 582" stroke="#cbd6de" stroke-dasharray="4 4"/>
+<text x="303" y="158" fill="#475d70" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M 383 168 V 582" stroke="#cbd6de" stroke-dasharray="4 4"/>
+<text x="383" y="158" fill="#475d70" font-size="15" font-weight="400" text-anchor="middle">20</text>
+<path d="M 463 168 V 582" stroke="#cbd6de" stroke-dasharray="4 4"/>
+<text x="463" y="158" fill="#475d70" font-size="15" font-weight="400" text-anchor="middle">40</text>
+<path d="M 543 168 V 582" stroke="#cbd6de" stroke-dasharray="4 4"/>
+<text x="543" y="158" fill="#475d70" font-size="15" font-weight="400" text-anchor="middle">60</text>
+<text x="32" y="204" fill="#122c42" font-size="19" font-weight="600" text-anchor="start">原侧缓和</text>
+<text x="167" y="204" fill="#475d70" font-size="18" font-weight="400" text-anchor="start">51 / 40</text>
+<circle cx="333.000" cy="187" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="323.000" cy="209" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="570" y="193" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">7.50  (3)</text>
+<text x="570" y="215" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">5.00</text>
+<text x="32" y="263" fill="#122c42" font-size="19" font-weight="600" text-anchor="start">同对维持</text>
+<text x="167" y="263" fill="#475d70" font-size="18" font-weight="400" text-anchor="start">51 / 40</text>
+<circle cx="313.000" cy="246" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="303.000" cy="268" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="570" y="252" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">2.50  (1)</text>
+<text x="570" y="274" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">0.00</text>
+<text x="32" y="322" fill="#122c42" font-size="19" font-weight="400" text-anchor="start">全部维持¹</text>
+<text x="167" y="322" fill="#475d70" font-size="18" font-weight="400" text-anchor="start">219 / 48</text>
+<circle cx="313.833" cy="305" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="306.500" cy="327" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="570" y="311" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">2.71  (6)</text>
+<text x="570" y="333" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">0.88</text>
+<text x="32" y="381" fill="#122c42" font-size="19" font-weight="400" text-anchor="start">原侧强化</text>
+<text x="167" y="381" fill="#475d70" font-size="18" font-weight="400" text-anchor="start">68 / 48</text>
+<circle cx="311.333" cy="364" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="310.917" cy="386" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="570" y="370" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">2.08  (1)</text>
+<text x="570" y="392" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">1.98</text>
+<text x="32" y="440" fill="#122c42" font-size="19" font-weight="400" text-anchor="start">到中点</text>
+<text x="167" y="440" fill="#475d70" font-size="18" font-weight="400" text-anchor="start">34 / 24</text>
+<circle cx="328.000" cy="423" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="320.083" cy="445" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="570" y="429" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">6.25  (2)</text>
+<text x="570" y="451" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">4.27</text>
+<text x="32" y="499" fill="#122c42" font-size="19" font-weight="400" text-anchor="start">跨侧等距</text>
+<text x="167" y="499" fill="#475d70" font-size="18" font-weight="400" text-anchor="start">48 / 37</text>
+<circle cx="450.748" cy="482" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="378.495" cy="504" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="570" y="488" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">36.94  (17)</text>
+<text x="570" y="510" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">18.87</text>
+<text x="32" y="558" fill="#122c42" font-size="19" font-weight="400" text-anchor="start">跨侧内移</text>
+<text x="167" y="558" fill="#475d70" font-size="18" font-weight="400" text-anchor="start">17 / 15</text>
+<circle cx="516.333" cy="541" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="355.667" cy="563" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="570" y="547" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">53.33  (9)</text>
+<text x="570" y="569" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">13.17</text>
+<text x="770" y="131" fill="#122c42" font-size="21" font-weight="600" text-anchor="start">再扣此前写过或见过的内容</text>
+<path d="M 770 168 V 582" stroke="#cbd6de" stroke-dasharray="4 4"/>
+<text x="770" y="158" fill="#475d70" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M 850 168 V 582" stroke="#cbd6de" stroke-dasharray="4 4"/>
+<text x="850" y="158" fill="#475d70" font-size="15" font-weight="400" text-anchor="middle">20</text>
+<path d="M 930 168 V 582" stroke="#cbd6de" stroke-dasharray="4 4"/>
+<text x="930" y="158" fill="#475d70" font-size="15" font-weight="400" text-anchor="middle">40</text>
+<path d="M 1010 168 V 582" stroke="#cbd6de" stroke-dasharray="4 4"/>
+<text x="1010" y="158" fill="#475d70" font-size="15" font-weight="400" text-anchor="middle">60</text>
+<circle cx="780.000" cy="187" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="780.000" cy="209" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="1037" y="193" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">2.50  (1)</text>
+<text x="1037" y="215" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">2.50</text>
+<circle cx="780.000" cy="246" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="770.000" cy="268" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="1037" y="252" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">2.50  (1)</text>
+<text x="1037" y="274" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">0.00</text>
+<circle cx="773.750" cy="305" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="770.167" cy="327" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="1037" y="311" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">0.94  (2)</text>
+<text x="1037" y="333" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">0.04</text>
+<circle cx="770.000" cy="364" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="770.000" cy="386" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="1037" y="370" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">0.00  (0)</text>
+<text x="1037" y="392" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">0.00</text>
+<circle cx="770.000" cy="423" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="770.000" cy="445" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="1037" y="429" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">0.00  (0)</text>
+<text x="1037" y="451" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">0.00</text>
+<circle cx="800.631" cy="482" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="779.369" cy="504" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="1037" y="488" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">7.66  (4)</text>
+<text x="1037" y="510" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">2.34</text>
+<circle cx="850.000" cy="541" r="5.7" fill="#006b75" stroke="#006b75" stroke-width="2.5"/>
+<circle cx="780.667" cy="563" r="5.7" fill="white" stroke="#b74a1b" stroke-width="2.5"/>
+<text x="1037" y="547" fill="#006b75" font-size="17" font-weight="600" text-anchor="start">20.00  (3)</text>
+<text x="1037" y="569" fill="#b74a1b" font-size="17" font-weight="400" text-anchor="start">2.67</text>
+<text x="32" y="620" fill="#122c42" font-size="20" font-weight="600" text-anchor="start">原侧缓和的 3 次真实命中均在 AI 就业题。扣历史后剩 1 次，真实与未见帖均为 2.50%。</text>
+<text x="32" y="658" fill="#475d70" font-size="17" font-weight="400" text-anchor="start">¹ 全部维持限前档非中点，含同对维持。跨侧外移仅 1 次，未绘；中点出发无方向参照。</text>
+<text x="32" y="690" fill="#475d70" font-size="17" font-weight="400" text-anchor="start">未识别新增时两边均记零。规则会漏检，不能据此判定是否首次学习、说服或有意识权衡。</text>
+<text x="32" y="724" fill="#475d70" font-size="17" font-weight="400" text-anchor="start">来源：Agent-EX 共同面板独立扩样 240 对、9,576 组历史未见帖；sem_sample.csv。</text>
+</g></svg>

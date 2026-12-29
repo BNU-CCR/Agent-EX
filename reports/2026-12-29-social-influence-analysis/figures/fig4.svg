@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="820" viewBox="0 0 1120 820">
+<title>图 4    改档时更接近哪批帖子？有机会时又向哪边改？</title><desc>A    有帖且改档为分母，比较最终距离缩短率。重配保持起点与实际改档不变。</desc>
+<rect width="100%" height="100%" fill="#FAFBFA"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="40" y="50" font-size="29" fill="#143146" text-anchor="start" font-weight="700">图 4    改档时更接近哪批帖子？有机会时又向哪边改？</text>
+<text x="40" y="87" font-size="18" fill="#506679" text-anchor="start" font-weight="400">A    有帖且改档为分母，比较最终距离缩短率。重配保持起点与实际改档不变。</text>
+<text x="38" y="130" font-size="17" fill="#506679" text-anchor="start" font-weight="400">展示池或起点</text>
+<text x="295" y="130" font-size="17" fill="#506679" text-anchor="end" font-weight="400">改档数</text>
+<text x="795" y="130" font-size="17" fill="#506679" text-anchor="end" font-weight="400">精确重配</text>
+<text x="913" y="130" font-size="17" fill="#506679" text-anchor="end" font-weight="400">真实</text>
+<text x="1070" y="130" font-size="17" fill="#506679" text-anchor="end" font-weight="400">相差 / 点</text>
+<text x="38" y="470" font-size="17" fill="#506679" text-anchor="start" font-weight="400">起点 2 或 6</text>
+<text x="295" y="470" font-size="17" fill="#506679" text-anchor="end" font-weight="400">每向权重</text>
+<text x="795" y="470" font-size="17" fill="#506679" text-anchor="end" font-weight="400">外移目标</text>
+<text x="913" y="470" font-size="17" fill="#506679" text-anchor="end" font-weight="400">内移目标</text>
+<text x="1070" y="470" font-size="17" fill="#506679" text-anchor="end" font-weight="400">相差 / 点</text>
+<text x="38" y="170" font-size="18" fill="#143146" text-anchor="start" font-weight="400">全部有帖池</text>
+<text x="295" y="170" font-size="18" fill="#143146" text-anchor="end" font-weight="400">28,689</text>
+<line x1="335" y1="164" x2="680" y2="164" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="539.0517110724836" cy="160" r="6" fill="#B34321"/>
+<text x="795" y="170" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">59.15%</text>
+<circle cx="664.8959531527763" cy="168" r="6" fill="#006F70"/>
+<text x="913" y="170" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">95.62%</text>
+<text x="1070" y="170" font-size="19" fill="#143146" text-anchor="end" font-weight="700">+36.48</text>
+<text x="38" y="209" font-size="18" fill="#143146" text-anchor="start" font-weight="400">仅改档者池</text>
+<text x="295" y="209" font-size="18" fill="#143146" text-anchor="end" font-weight="400">28,689</text>
+<line x1="335" y1="203" x2="680" y2="203" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="634.4227577392057" cy="199" r="6" fill="#B34321"/>
+<text x="795" y="209" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">86.79%</text>
+<circle cx="664.8959531527763" cy="207" r="6" fill="#006F70"/>
+<text x="913" y="209" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">95.62%</text>
+<text x="1070" y="209" font-size="19" fill="#143146" text-anchor="end" font-weight="700">+8.83</text>
+<text x="38" y="248" font-size="18" fill="#143146" text-anchor="start" font-weight="400">端点出发</text>
+<text x="295" y="248" font-size="18" fill="#143146" text-anchor="end" font-weight="400">6,450</text>
+<line x1="335" y1="242" x2="680" y2="242" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="640.1113910653073" cy="238" r="6" fill="#B34321"/>
+<text x="795" y="248" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">88.44%</text>
+<circle cx="676.7906976744187" cy="246" r="6" fill="#006F70"/>
+<text x="913" y="248" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">99.07%</text>
+<text x="1070" y="248" font-size="19" fill="#143146" text-anchor="end" font-weight="700">+10.63</text>
+<text x="38" y="287" font-size="18" fill="#143146" text-anchor="start" font-weight="400">非端点出发</text>
+<text x="295" y="287" font-size="18" fill="#143146" text-anchor="end" font-weight="400">22,239</text>
+<line x1="335" y1="281" x2="680" y2="281" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="509.74126833883065" cy="277" r="6" fill="#B34321"/>
+<text x="795" y="287" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">50.65%</text>
+<circle cx="661.4461081883178" cy="285" r="6" fill="#006F70"/>
+<text x="913" y="287" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">94.62%</text>
+<text x="1070" y="287" font-size="19" fill="#143146" text-anchor="end" font-weight="700">+43.97</text>
+<text x="38" y="326" font-size="18" fill="#143146" text-anchor="start" font-weight="400">仅更早批次</text>
+<text x="295" y="326" font-size="18" fill="#143146" text-anchor="end" font-weight="400">27,529</text>
+<line x1="335" y1="320" x2="680" y2="320" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="537.5095558091346" cy="316" r="6" fill="#B34321"/>
+<text x="795" y="326" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">58.70%</text>
+<circle cx="664.7357332267791" cy="324" r="6" fill="#006F70"/>
+<text x="913" y="326" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">95.58%</text>
+<text x="1070" y="326" font-size="19" fill="#143146" text-anchor="end" font-weight="700">+36.88</text>
+<text x="335" y="365" font-size="16" fill="#506679" text-anchor="start" font-weight="400">0%</text>
+<text x="680" y="365" font-size="16" fill="#506679" text-anchor="end" font-weight="400">100%</text>
+<line x1="40" y1="385" x2="1070" y2="385" stroke="#D3DFE3" stroke-width="2"/>
+<text x="40" y="425" font-size="18" fill="#506679" text-anchor="start" font-weight="400">B    各运行内匹配后，以所有可比展示为分母，比较改档概率。各帖都在同一相邻档。</text>
+<text x="38" y="506" font-size="18" fill="#143146" text-anchor="start" font-weight="400">全体</text>
+<text x="295" y="506" font-size="18" fill="#143146" text-anchor="end" font-weight="400">2,260</text>
+<line x1="335" y1="500" x2="680" y2="500" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="380.16921119775714" cy="496" r="6" fill="#B34321"/>
+<text x="795" y="506" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">4.58%</text>
+<circle cx="420.20112691983286" cy="504" r="6" fill="#006F70"/>
+<text x="913" y="506" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">8.64%</text>
+<text x="1070" y="506" font-size="19" fill="#143146" text-anchor="end" font-weight="700">+4.06</text>
+<text x="38" y="543" font-size="18" fill="#143146" text-anchor="start" font-weight="400">Qwen · 退休</text>
+<text x="295" y="543" font-size="18" fill="#143146" text-anchor="end" font-weight="400">328</text>
+<line x1="335" y1="537" x2="680" y2="537" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="358.3739837398657" cy="533" r="6" fill="#B34321"/>
+<text x="795" y="543" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">2.37%</text>
+<circle cx="479.8699340957429" cy="541" r="6" fill="#006F70"/>
+<text x="913" y="543" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">14.70%</text>
+<text x="1070" y="543" font-size="19" fill="#143146" text-anchor="end" font-weight="700">+12.33</text>
+<text x="38" y="580" font-size="18" fill="#143146" text-anchor="start" font-weight="400">Qwen · 转基因</text>
+<text x="295" y="580" font-size="18" fill="#143146" text-anchor="end" font-weight="400">188</text>
+<line x1="335" y1="574" x2="680" y2="574" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="366.4589665653286" cy="570" r="6" fill="#B34321"/>
+<text x="795" y="580" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">3.19%</text>
+<circle cx="525.5261788817" cy="578" r="6" fill="#006F70"/>
+<text x="913" y="580" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">19.33%</text>
+<text x="1070" y="580" font-size="19" fill="#143146" text-anchor="end" font-weight="700">+16.14</text>
+<text x="38" y="617" font-size="18" fill="#143146" text-anchor="start" font-weight="400">Qwen · AI 就业</text>
+<text x="295" y="617" font-size="18" fill="#143146" text-anchor="end" font-weight="400">232</text>
+<line x1="335" y1="611" x2="680" y2="611" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="353.4113300492214" cy="607" r="6" fill="#B34321"/>
+<text x="795" y="617" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">1.87%</text>
+<circle cx="638.6032777789571" cy="615" r="6" fill="#006F70"/>
+<text x="913" y="617" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">30.80%</text>
+<text x="1070" y="617" font-size="19" fill="#143146" text-anchor="end" font-weight="700">+28.93</text>
+<text x="38" y="654" font-size="18" fill="#143146" text-anchor="start" font-weight="400">Gemma · 退休</text>
+<text x="295" y="654" font-size="18" fill="#143146" text-anchor="end" font-weight="400">311</text>
+<line x1="335" y1="648" x2="680" y2="648" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="389.51422716011" cy="644" r="6" fill="#B34321"/>
+<text x="795" y="654" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">5.53%</text>
+<circle cx="375.23232394616" cy="652" r="6" fill="#006F70"/>
+<text x="913" y="654" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">4.08%</text>
+<text x="1070" y="654" font-size="19" fill="#143146" text-anchor="end" font-weight="700">-1.45</text>
+<text x="38" y="691" font-size="18" fill="#143146" text-anchor="start" font-weight="400">Gemma · 转基因</text>
+<text x="295" y="691" font-size="18" fill="#143146" text-anchor="end" font-weight="400">717</text>
+<line x1="335" y1="685" x2="680" y2="685" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="365.8652683711829" cy="681" r="6" fill="#B34321"/>
+<text x="795" y="691" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">3.13%</text>
+<circle cx="361.2618640076514" cy="689" r="6" fill="#006F70"/>
+<text x="913" y="691" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">2.66%</text>
+<text x="1070" y="691" font-size="19" fill="#143146" text-anchor="end" font-weight="700">-0.47</text>
+<text x="38" y="728" font-size="18" fill="#143146" text-anchor="start" font-weight="400">Gemma · AI 就业</text>
+<text x="295" y="728" font-size="18" fill="#143146" text-anchor="end" font-weight="400">484</text>
+<line x1="335" y1="722" x2="680" y2="722" stroke="#D3DFE3" stroke-width="2"/>
+<circle cx="428.27626918540574" cy="718" r="6" fill="#B34321"/>
+<text x="795" y="728" font-size="18" fill="#B34321" text-anchor="end" font-weight="400">9.46%</text>
+<circle cx="350.37255607544" cy="726" r="6" fill="#006F70"/>
+<text x="913" y="728" font-size="18" fill="#006F70" text-anchor="end" font-weight="400">1.56%</text>
+<text x="1070" y="728" font-size="19" fill="#143146" text-anchor="end" font-weight="700">-7.90</text>
+<text x="335" y="764" font-size="16" fill="#506679" text-anchor="start" font-weight="400">0%</text>
+<text x="680" y="764" font-size="16" fill="#506679" text-anchor="end" font-weight="400">35%</text>
+<text x="40" y="798" font-size="16" fill="#506679" text-anchor="start" font-weight="400">来源：共同面板 48 次社会运行，perm_summary / core_sym。橙、青分别对应右侧第一、第二列百分数。</text>
+</g></svg>
