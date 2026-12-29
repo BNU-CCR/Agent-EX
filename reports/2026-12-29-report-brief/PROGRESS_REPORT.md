@@ -195,7 +195,31 @@ flowchart TD
 
 **研究发现：群体意见的趋同伴随着意见分布形态的变化。互动早期，极端立场迅速减少；随着互动持续，群体逐渐在较为温和的立场范围内形成方向性共识。**
 
-[第二部分排版稿及补充图S1、表S1（PDF）](figures/Agent-EX_RQ1_Review.pdf) · [逐轮分布数据](../2026-12-27-network-structure-analysis/tables/flow_round.csv)
+<details>
+<summary>补充图S1与表S1　分模型的七档分布及各议题后期变化</summary>
+
+![图S1　七档私人立场在各轮次的分布](figures/Agent-EX_FigS1_RQ1.png)
+
+**图S1　七档私人立场在各轮次的分布**
+
+横轴为互动轮次，纵轴为私人立场档位。颜色表示相应模型、网络和轮次下12次运行的平均人数占比，各图使用相同色标。
+
+**表S1　各模型与议题组合的后期变化**
+
+| 模型与议题 | 方差（第30轮） | 方差（第60轮） | 均值偏移（第30轮） | 均值偏移（第60轮） | 两种变化同时出现 |
+|---|---:|---:|---:|---:|---:|
+| Qwen 延迟退休 | 1.622 | 1.419 | 0.240 | 0.324 | 7/8 |
+| Qwen 转基因食品 | 1.481 | 1.178 | 0.238 | 0.426 | 8/8 |
+| Qwen AI与就业 | 0.607 | 0.364 | 0.737 | 0.806 | 8/8 |
+| Gemma 延迟退休 | 1.368 | 1.318 | 0.216 | 0.320 | 7/8 |
+| Gemma 转基因食品 | 1.378 | 1.299 | 0.520 | 0.658 | 7/8 |
+| Gemma AI与就业 | 0.978 | 0.959 | 0.524 | 0.710 | 6/8 |
+
+均值偏移是群体均值与第4档的绝对距离。每行汇总两种网络结构、两种身份条件和两枚网络种子对应的8次社会互动运行。末列统计第30轮至第60轮方差下降且均值偏移增大的运行次数，合计43/48。
+
+</details>
+
+[逐轮分布数据](../2026-12-27-network-structure-analysis/tables/flow_round.csv)
 
 ### 3. 进一步的问题
 
@@ -314,7 +338,7 @@ flowchart TD
 
 **网络结构主要影响局部意见聚集以及群体向某一立场方向集中的程度。小世界网络保留了更多不同方向的意见，同时两种网络均表现出强烈的整体趋同。**
 
-[第三部分排版稿（PDF）](figures/Agent-EX_RQ2.pdf) · [网络结构分析](../2026-12-27-network-structure-analysis/README.md) · [社群与立场交叉表](../2026-12-27-semantic-reason-analysis/tables/redisplay_slots.csv) · [非占优侧流动分析](../2026-12-27-network-structure-analysis/minority.md)
+[网络结构分析](../2026-12-27-network-structure-analysis/README.md) · [社群与立场交叉表](../2026-12-27-semantic-reason-analysis/tables/redisplay_slots.csv) · [非占优侧流动分析](../2026-12-27-network-structure-analysis/minority.md)
 
 ### 5. 进一步的问题
 
