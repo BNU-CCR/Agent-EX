@@ -1,16 +1,26 @@
 # Agent-EX｜给网页 GPT 与新对话的交接指南
 
-更新时间：2026-12-27。本页用于恢复上下文和定位证据，不是运行授权。**从 `main` 开始，以当前对话的用户请求为准；不假定能读取上一段聊天、先前上传的文件或本地磁盘。**
+更新于 2026-12-29。先核对 `main`，以当前用户的要求为准。这里记录研究进度，不授予实验、发布或改动权限。无需假定能读取上一段聊天、此前附件或本地磁盘。
 
-## 12 月 29 日汇报准备与后续接续
+## 现在从第六轮接续
 
-**当前进度**：第一轮[定位和四问](2026-12-10-analysis-status.md)已确定。第二轮[身份专题](../../reports/2026-12-27-social-identity-analysis/README.md)已获负责人认可：社会影响有来源选择性，未进一步形成稳定的身份群体分化。第三轮[网络专题](../../reports/2026-12-27-network-structure-analysis/README.md)已讨论收口。第四轮[语义理由](../../reports/2026-12-27-semantic-reason-analysis/README.md)完成离线分析，待负责人讨论。随后进入文献对话与全文总结。
+**已选论文题目**　《选择性社会影响何以形成群体共识？——大语言模型智能体意见演化的多智能体实验》
 
-**新对话直接粘贴**
+第一轮确定研究问题。第二轮群体身份、第三轮网络结构、第四轮语义理由均已讨论收口。第五轮完成理论整合并选定题目。**下一步先讨论研究发现的呈现顺序、主文与附录取舍、组会汇报和论文共用的图表。** 六图三表是建议方案，尚待负责人决定。不要假定汇报已经完成，也不要按历史日期恢复旧任务。
 
-> 请接续 BNU-CCR/Agent-EX 第四轮 RQ4 讨论。核对 main，先读[专题报告](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-semantic-reason-analysis/README.md)、[一页提要](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md)、[与 Piao 对话](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-27-semantic-reason-analysis/piao_dialogue.md)和[研究进展](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/2026-12-10-analysis-status.md)。身份与网络已讨论收口。请区分原 36 对与新增 240 对、规则对应与严格采纳、展示与接续、档位构成与理由集中。讨论：历史重现使真实展示优势缩小意味着什么？内移时加入反向考虑，能否说明为何集中不必伴随共同理由？保留两种子、识别覆盖和未回收的人工复核边界。论文结论由负责人决定，随后做文献对话及全文总结。不要自动启动实验或发布。
+1. 必读[第五轮综合稿](../../reports/2026-12-28-research-synthesis/README.md)。先看第一至五节的四个 RQ、核心发现、与 Piao 的对话及三项贡献，再看第六节的主图草案和附录复算。
+2. 核对[当前进展](2026-12-10-analysis-status.md)与[报告索引](../../reports/README.md)。专题依据为[身份](../../reports/2026-12-27-social-identity-analysis/README.md)、[网络](../../reports/2026-12-27-network-structure-analysis/README.md)和[语义](../../reports/2026-12-27-semantic-reason-analysis/README.md)。旧稿中的“待讨论”沿用当时语境。
+3. 分清事实与待办。六格共同面板有 72 次运行、48 次社会运行、两枚共同图种子。保留 RQ4 独立位置。跨模型、跨议题的共同规律优先，配置差异与反例放附录，避免以型号审计组织全文。
 
-**本地补核**：按[证据页](../../reports/2026-12-27-semantic-reason-analysis/evidence.md)执行公开复核。原始资料另需受控目录；不向网页 GPT 提供原始回答、盲卡或事件索引。
+**论文主线**　以共识与极化的张力提出问题，解释选择性社会影响如何累积为群体趋同。网络影响接触机会，身份线索主要关联是否靠近异组。智能体多维持原有立场，改变时高度趋近所见意见。讨论中将实际接触的内容对应、理由重现和反向考虑与立场更新联系起来。与 Piao 对照时区分局部聚集、实际异见、响应方向与累积结果。
+
+**最易混淆的数字**　有帖且改档的 28,689 次更新中，95.62% 向所见均值靠近。仅见异侧与两侧同现合计 167,340 次，占有帖更新的 25.73%，对应全部社会条件方差总收缩的 70.41% 和净下降的 81.95%。这是第五轮从[事件分类表](../../reports/2026-12-27-network-structure-analysis/tables/flow_direction.csv)复算的轨迹分解，不能当作移除相应帖子的因果效应。复算脚本随综合稿入库，独立主图和起始调整空间检查待做。
+
+**语义边界**　旧 36 对严格机器审计和新 240 对固定规则对应分开。真实相对未见帖的命题对应率差为 +7.45 个百分点，扣除历史重现后 +2.24 点。两套 170 张的本地人工盲审包待回收，随机快照的语义效度待检验。不能把内容对应写成说服，也不将理由多样性写成既定结论。见[证据页](../../reports/2026-12-27-semantic-reason-analysis/evidence.md)。
+
+### 新对话直接粘贴
+
+> 请接续 BNU-CCR/Agent-EX 第六轮。先读 [Agent 交接指南](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/AGENT_HANDOFF.md)、[第五轮综合稿](https://github.com/BNU-CCR/Agent-EX/blob/main/reports/2026-12-28-research-synthesis/README.md)和[进展记录](https://github.com/BNU-CCR/Agent-EX/blob/main/docs/research/2026-12-10-analysis-status.md)。沿用已选题目，以跨模型、跨议题的共同发现为主线。直接讨论论文结果章和组会汇报的顺序，建议六张主图、三张表及附录取舍，逐项列出研究问题、结论、数据出处和分母。先讨论，不自动启动新实验。
 
 ## 第一次接手：先读这几页
 
@@ -29,7 +39,7 @@
 | 新开 Codex 对话 | 在已打开的项目中读 `README.md`、`AGENTS.md` 和本页，核对当前工作目录、提交及本地改动；按用户指令复用已验收资料。 | 仓库可读不等于本地归档已挂载，历史成功记录也不等于这次已核验。不要覆盖现有改动，或从历史日志恢复未经本次授权的运行。 |
 | 回看历史实验源码 | 从[归档标签](../archive-index.md#github-归档标签)定位原代码、材料清单和批次。 | 不用当前 `platform/` 冒充历史批次的源码，也不把归档计划当作当前执行指令。 |
 
-上轮证据入口是 [12.12 研究综合](../../reports/2026-12-12-research-synthesis/README.md)及其[聚合证据](../../reports/2026-12-12-research-synthesis/evidence.md)：先分清退休十种子、共同 T60 两种子和 A3.1 定向案例的分母。网页端也可检查 **Qwen 退休 N500／T30 数值包**、**ICA 公开表图**及[第二轮公开数值](../../reports/2026-12-10-phase1-round2/evidence/README.md)。若要区分原 A/B 与严格盲审门槛，查 [A3.1 正式编码汇总](../../reports/2026-12-10-a31-formal/README.md)和[深化配对表](../../reports/2026-12-10-a31-results/README.md)。机器审查不是人工信度；原始理由、帖子、盲卡和追溯索引只留受控本地。公开汇总可以核对分母和方法，不等于能重放完整面板或读到语料。接续仍以当前授权为准。
+更早的证据入口是 [12.12 研究综合](../../reports/2026-12-12-research-synthesis/README.md)及其[聚合证据](../../reports/2026-12-12-research-synthesis/evidence.md)：先分清退休十种子、共同 T60 两种子和 A3.1 定向案例的分母。网页端也可检查 **Qwen 退休 N500／T30 数值包**、**ICA 公开表图**及[第二轮公开数值](../../reports/2026-12-10-phase1-round2/evidence/README.md)。若要区分原 A/B 与严格盲审门槛，查 [A3.1 正式编码汇总](../../reports/2026-12-10-a31-formal/README.md)和[深化配对表](../../reports/2026-12-10-a31-results/README.md)。机器审查不是人工信度；原始理由、帖子、盲卡和追溯索引只留受控本地。公开汇总可以核对分母和方法，不等于能重放完整面板或读到语料。接续仍以当前授权为准。
 
 ## 讨论结果时记住
 

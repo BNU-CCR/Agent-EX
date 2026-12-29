@@ -4,7 +4,8 @@
 
 | 批次 | 建议入口 | 如何复现、有什么边界 |
 | --- | --- | --- |
-| 语义理由与共识（2026-12-27） | [专题](2026-12-27-semantic-reason-analysis/README.md) · [提要](2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md) · [Piao 对读](2026-12-27-semantic-reason-analysis/piao_dialogue.md) | RQ4：240 新匹配对、全量方向、传播与理由重合。[复核](2026-12-27-semantic-reason-analysis/evidence.md)；待讨论 |
+| 第五轮研究综合（2026-12-28） | [论文框架、四项发现与理论贡献](2026-12-28-research-synthesis/README.md) · [第六轮接续](../docs/research/AGENT_HANDOFF.md) | 附录含九类情境、六组合和最小复算脚本。分清方差总收缩与净下降 |
+| 语义理由与共识（2026-12-27） | [专题](2026-12-27-semantic-reason-analysis/README.md) · [提要](2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md) · [Piao 对读](2026-12-27-semantic-reason-analysis/piao_dialogue.md) | RQ4：240 新匹配对、全量方向、传播与理由重合。[复核](2026-12-27-semantic-reason-analysis/evidence.md)。已讨论收口，人工效度待核 |
 | 传播网络与意见演化（2026-12-27） | [专题](2026-12-27-network-structure-analysis/README.md) · [提要](2026-12-27-network-structure-analysis/KEY_FINDINGS.md) · [文献对照](2026-12-27-network-structure-analysis/piao_dialogue.md) | RQ2：结构与实际接触、少数留侧、方差贡献及反例。[复核](2026-12-27-network-structure-analysis/evidence.md)；已讨论收口 |
 | 群体身份与社会影响（2026-12-27） | [专题](2026-12-27-social-identity-analysis/README.md) · [组会提要](2026-12-27-social-identity-analysis/KEY_FINDINGS.md) | RQ3：改站、同异组响应、组内与组间、校准和论据。[公开复核与受控复算](2026-12-27-social-identity-analysis/evidence.md) |
 | 六格研究讨论稿（2026-12-27） | [身份、网络、语义与指标取舍](2026-12-27-six-cell-review/README.md) · [复算脚本](2026-12-27-six-cell-review/check_panel.py) | 用第二轮三张表复核共同面板，按研究问题整理已有发现。未新增模拟或人工编码。 |

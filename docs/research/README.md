@@ -4,7 +4,8 @@
 
 | 想查什么 | 从哪里读 |
 | --- | --- |
-| 当前：第四轮语义专题（待负责人讨论） | [报告](../../reports/2026-12-27-semantic-reason-analysis/README.md) · [提要](../../reports/2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md) · [证据](../../reports/2026-12-27-semantic-reason-analysis/evidence.md) · [新对话](AGENT_HANDOFF.md) |
+| 当前进度与第六轮接续 | [第五轮综合稿](../../reports/2026-12-28-research-synthesis/README.md) · [进展](2026-12-10-analysis-status.md) · [交接提示](AGENT_HANDOFF.md) |
+| 第四轮语义专题（已讨论收口） | [报告](../../reports/2026-12-27-semantic-reason-analysis/README.md) · [提要](../../reports/2026-12-27-semantic-reason-analysis/KEY_FINDINGS.md) · [证据](../../reports/2026-12-27-semantic-reason-analysis/evidence.md) · [新对话](AGENT_HANDOFF.md) |
 | 第三轮网络专题（已讨论收口） | [专题报告](../../reports/2026-12-27-network-structure-analysis/README.md) · [竞争解释](../../reports/2026-12-27-network-structure-analysis/competing_explanations.md) · [口径与复核](../../reports/2026-12-27-network-structure-analysis/evidence.md) · [新对话](AGENT_HANDOFF.md) |
 | 第二轮群体身份（已认可） | [专题报告](../../reports/2026-12-27-social-identity-analysis/README.md) · [竞争解释](../../reports/2026-12-27-social-identity-analysis/competing_explanations.md) · [四问与进度](2026-12-10-analysis-status.md) |
 | 六格研究讨论、指标取舍、文献对话 | [12.27 讨论稿与复算](../../reports/2026-12-27-six-cell-review/README.md) · [新对话提示](AGENT_HANDOFF.md) |
